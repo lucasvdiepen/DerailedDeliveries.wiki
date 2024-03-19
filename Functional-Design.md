@@ -6,8 +6,8 @@ The user can control their character with some simple input actions using a game
 
 ## Interactables
 * [Train Coal Oven](#train-coal-oven)
-* [Train Controls](TrainControls)
-* [Window Shutters](WindowShutters)
+* [Train Controls](#train-controls)
+* [Window Shutters](#window-shutters)
 * [Box Shelves](BoxShelves)
 * [Stool](Stool)
 
@@ -15,12 +15,12 @@ The user can control their character with some simple input actions using a game
 The coal oven of the train powers the train and keeps it warm. The oven needs to be replenished in order for the train to keep moving and to avoid the train freezing. For example in BronzeBeard's Tavern where the tavern is powered and needs to be replenished or the power will cut.
 ![BronzeBeards Tavern inspiration](https://media.rawg.io/media/resize/1280/-/screenshots/f3c/f3c2c954bbbd69a64a04881ff1ba2d72.jpg)
 
-### [Train Controls](TrainControls)
+### Train Controls
 The train controls consists of 2 buttons and a lever. The 2 buttons are for inputting power for forward and backward, much like the controls for train in Rust. When the forwards button is held we add throttle forwards and it is not changed unless the backwards button is held to reduce throttle. When there is no throttle and the backwards button is held it will add throttle to go backwards.
 
 ![Rust Train](https://media.discordapp.net/attachments/1219565954254639175/1219578757208215622/image.png?ex=660bd03a&is=65f95b3a&hm=3e09d501612afb42e540d4dcc9a3e7af71ccfd8c5ae777651193b239a43a5d80&=&format=webp&quality=lossless&width=507&height=350)
 
-### [Window Shutters](WindowShutters)
+### Window Shutters
 The train carriage have wooden window shutters, these can be opened and closed by a player and can accidentally open when driving on unstable terrain or by pure chance. When a Shutter is open it will cool down the carriage and freeze the floor making it difficult for a player to navigate on a moving frozen floor. We aim to mimic the effect that is seen and felt by a player in New Super Mario Bros. Wii. 
 
 ![MarioIceSlip](https://github.com/lucasvdiepen/DerailedDeliveries/assets/69904873/0e4b1df1-23f8-493d-a100-ed6389eb0434)
