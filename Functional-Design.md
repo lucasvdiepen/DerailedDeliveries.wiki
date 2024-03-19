@@ -33,7 +33,4 @@ A stool can be used to get a box from the top shelf. Player's are able to pick t
 ![Last Train Outta' Wormtown Stool](https://static.wikia.nocookie.net/lasttrainouttawormtown/images/5/50/Stool.png/revision/latest?cb=20230719052847)
 
 ## Freezing
-When the oven isn't running or the shutters aren't closed, the carriages start to cool down and freeze. If there are more shutters open the process speeds up meaning factors stack. This will eventually effect a player's controls and make the floor slippery. We aim to mimic the effect that is seen and felt by a player walking on ice in New Super Mario Bros. Wii.
-
-![MarioIceSlip](https://github.com/lucasvdiepen/DerailedDeliveries/assets/69904873/0e4b1df1-23f8-493d-a100-ed6389eb0434)
-
+When the oven isn't running or the shutters aren't closed, the carriages start to cool down and freeze. If there are more shutters open the process speeds up meaning factors stack. This will eventually effect a player's controls and make the floor slippery. We take inspiration from Minecraft where a player's movement control on ice is reduced but not gone, aiming for annoying hindering effect while still technically being able to get tasks done.
