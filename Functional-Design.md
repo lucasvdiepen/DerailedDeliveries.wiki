@@ -40,3 +40,7 @@ When the oven isn't running or the shutters aren't closed, the carriages start t
 ![MinecraftIceBehaviour](https://github.com/lucasvdiepen/DerailedDeliveries/assets/69904873/9b852c9b-7e0b-49c2-aff4-31b29dfb838b)
 
 All rights reserved to [Microsoft](https://www.microsoft.com/). Only used for inspiration.
+
+## Train Layout
+The train has 1 control room and 2 compartments. Inside the control room there are controls for moving the train and the coal oven to power the train. Inside the compartements there are interactables like the shelf, map, doors, stool and coal. This is a sketch of the side view and a top down view:
+![20240319_132338](https://github.com/lucasvdiepen/DerailedDeliveries/assets/49072755/b5e59644-83e3-4358-af38-1b0f63cb9de0)
