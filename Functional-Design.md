@@ -12,7 +12,7 @@ The user can control their character with some simple input actions using a game
 * [Stool](#stool)
 
 ### Train Coal Oven
-The coal oven of the train powers the train and keeps it warm. The oven needs to be replenished in order for the train to keep moving and to avoid the train freezing. For example in [BronzeBeard's Tavern](https://store.steampowered.com/app/2422870/Bronzebeards_Tavern/) where the tavern is powered and needs to be replenished or the power will cut.
+The coal oven of the train powers the train and keeps it warm. The oven needs to be replenished in order for the train to keep moving and to avoid the train [Freezing](#freezing). For example in [BronzeBeard's Tavern](https://store.steampowered.com/app/2422870/Bronzebeards_Tavern/) where the tavern is powered and needs to be replenished or the power will cut.
 
 ![BronzeBeards Tavern inspiration](https://media.rawg.io/media/resize/1280/-/screenshots/f3c/f3c2c954bbbd69a64a04881ff1ba2d72.jpg)
 
@@ -22,9 +22,7 @@ The train controls consists of 2 buttons and a lever. The 2 buttons are for inpu
 ![Rust Train](https://media.discordapp.net/attachments/1219565954254639175/1219578757208215622/image.png?ex=660bd03a&is=65f95b3a&hm=3e09d501612afb42e540d4dcc9a3e7af71ccfd8c5ae777651193b239a43a5d80&=&format=webp&quality=lossless&width=507&height=350)
 
 ### Window Shutters
-The train carriage have wooden window shutters, these can be opened and closed by a player and can accidentally open when driving on unstable terrain or by pure chance. When a Shutter is open it will cool down the carriage and freeze the floor making it difficult for a player to navigate on a moving frozen floor. We aim to mimic the effect that is seen and felt by a player walking on ice in New Super Mario Bros. Wii. 
-
-![MarioIceSlip](https://github.com/lucasvdiepen/DerailedDeliveries/assets/69904873/0e4b1df1-23f8-493d-a100-ed6389eb0434)
+The train carriage have wooden window shutters, these can be opened and closed by a player and can accidentally open when driving on unstable terrain or by pure chance. When a Shutter is open it will cool down the carriage and start [Freezing](#freezing)
 
 ### Boxes and shelves
 Boxes can be picked up by a player using the interact button, the box will snap into the player's hands and can be put back down by pressing the interact button once more. When a player is holding a box they can not interact with other interactables. When a player is holding a box and stands infront of a shelf they can drop the box and it will snap into the bottom shelf, when that spot is taken it will snap on the top shelf.
@@ -33,4 +31,9 @@ Boxes can be picked up by a player using the interact button, the box will snap 
 A stool can be used to get a box from the top shelf. Player's are able to pick them up like a box by interacting and placing them. Walking against a stool will cause the player to step up on the stool facing the angle they walked from. Taking inspiration from Last Train Outta' Wormtown's take on the Stool.
 
 ![Last Train Outta' Wormtown Stool](https://static.wikia.nocookie.net/lasttrainouttawormtown/images/5/50/Stool.png/revision/latest?cb=20230719052847)
+
+## Freezing
+We aim to mimic the effect that is seen and felt by a player walking on ice in New Super Mario Bros. Wii. 
+
+![MarioIceSlip](https://github.com/lucasvdiepen/DerailedDeliveries/assets/69904873/0e4b1df1-23f8-493d-a100-ed6389eb0434)
 
