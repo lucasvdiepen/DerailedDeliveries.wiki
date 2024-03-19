@@ -1,4 +1,8 @@
-## Controls
+## Player Controls
+The user can control their character with some simple input actions using a gamepad controller. We want to keep the number of input actions low to make sure it's easy and intuitive to move a player. That's why there are only two different input actions used for gameplay.
+* Both joysticks allow the character to move horizontally
+* The most down button on the gamepad (Xbox A button, playstation X button) is used to interact with the different interactables.
+
 
 ## Interactables
 * [Train Coal Oven](TrainCoalOven)
