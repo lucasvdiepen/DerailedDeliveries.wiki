@@ -32,5 +32,5 @@ Boxes can be picked up by a player using the interact button, the box will snap 
 ### Stool
 A stool can be used to get a box from the top shelf. Player's are able to pick them up like a box by interacting and placing them. Walking against a stool will cause the player to step up on the stool facing the angle they walked from. Taking inspiration from Last Train Outta' Wormtown's take on the Stool.
 
-[Last Train Outta' Wormtown Stool](https://static.wikia.nocookie.net/lasttrainouttawormtown/images/5/50/Stool.png/revision/latest?cb=20230719052847)
+![Last Train Outta' Wormtown Stool](https://static.wikia.nocookie.net/lasttrainouttawormtown/images/5/50/Stool.png/revision/latest?cb=20230719052847)
 
