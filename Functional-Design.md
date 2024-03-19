@@ -37,4 +37,4 @@ When the oven isn't running or the shutters aren't closed, the carriages start t
 
 ![MinecraftIceBehaviour](https://github.com/lucasvdiepen/DerailedDeliveries/assets/69904873/9b852c9b-7e0b-49c2-aff4-31b29dfb838b)
 
-All rights reserved to Microsoft. Only used for inspiration.
+All rights reserved to [Microsoft](https://www.microsoft.com/). Only used for inspiration.
