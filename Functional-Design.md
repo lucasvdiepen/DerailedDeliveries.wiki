@@ -27,4 +27,10 @@ The train carriage have wooden window shutters, these can be opened and closed b
 ![MarioIceSlip](https://github.com/lucasvdiepen/DerailedDeliveries/assets/69904873/0e4b1df1-23f8-493d-a100-ed6389eb0434)
 
 ### Boxes and shelves
-Boxes can be picked up by a player using the interact button, the box will snap into the player's hands and can be put back down by pressing the interact button once more. When a player is holding a box they can not interact with other interactables. When a player is holding a box and stands infront of a shelf they can drop the box and it will snap into the shelf.
+Boxes can be picked up by a player using the interact button, the box will snap into the player's hands and can be put back down by pressing the interact button once more. When a player is holding a box they can not interact with other interactables. When a player is holding a box and stands infront of a shelf they can drop the box and it will snap into the bottom shelf, when that spot is taken it will snap on the top shelf.
+
+### Stool
+A stool can be used to get a box from the top shelf. Player's are able to pick them up like a box by interacting and placing them. Walking against a stool will cause the player to step up on the stool facing the angle they walked from. Taking inspiration from Last Train Outta' Wormtown's take on the Stool.
+
+[Last Train Outta' Wormtown Stool](https://static.wikia.nocookie.net/lasttrainouttawormtown/images/5/50/Stool.png/revision/latest?cb=20230719052847)
+
