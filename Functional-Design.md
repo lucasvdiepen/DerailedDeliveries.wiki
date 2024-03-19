@@ -8,8 +8,8 @@ The user can control their character with some simple input actions using a game
 * [Train Coal Oven](#train-coal-oven)
 * [Train Controls](#train-controls)
 * [Window Shutters](#window-shutters)
-* [Box Shelves](BoxShelves)
-* [Stool](Stool)
+* [Box Shelves](#box-shelves)
+* [Stool](#stool)
 
 ### Train Coal Oven
 The coal oven of the train powers the train and keeps it warm. The oven needs to be replenished in order for the train to keep moving and to avoid the train freezing. For example in BronzeBeard's Tavern where the tavern is powered and needs to be replenished or the power will cut.
