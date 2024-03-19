@@ -21,4 +21,4 @@ The train controls consists of 2 buttons and a lever. The 2 buttons are for inpu
 
 ### [Window Shutters](WindowShutters)
 The train carriage have wooden window shutters, these can be opened and closed by a player and can accidentally open when driving on unstable terrain or by pure chance. When a Shutter is open it will cool down the carriage and freeze the floor making it difficult for a player to navigate on a moving frozen floor. We aim to mimic the effect that is seen and felt by a player in New Super Mario Bros. Wii. 
-![New Super Mario Bros. Wii ice slip](https://c10.patreonusercontent.com/4/patreon-media/p/post/27986742/b0af85dec50f4efa8d02c45c4f737d0b/eyJwIjoxfQ%3D%3D/1.gif?token-time=1712102400&token-hash=fB9Dedr-q2KApWX7OE6oB720HklR2SsOlwph9TlZHHg%3D)
+![MarioIceSlip](https://github.com/lucasvdiepen/DerailedDeliveries/assets/69904873/0e4b1df1-23f8-493d-a100-ed6389eb0434)
