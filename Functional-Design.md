@@ -22,7 +22,7 @@ The train controls consists of 3 levers; from left to right 1 for backwards thro
 ![Rust Train](https://media.discordapp.net/attachments/1219565954254639175/1219578757208215622/image.png?ex=660bd03a&is=65f95b3a&hm=3e09d501612afb42e540d4dcc9a3e7af71ccfd8c5ae777651193b239a43a5d80&=&format=webp&quality=lossless&width=507&height=350)
 
 ### Window Shutters
-The train carriage have wooden window shutters, these can be opened and closed by a player and can accidentally open when driving on unstable terrain or by pure chance. When a Shutter is open it will cool down the carriage and start [Freezing](#freezing)
+The train carriage have wooden window shutters, these can be opened and closed by a player and can accidentally open when driving on unstable terrain or by pure chance. When a Shutter is open it will cool down the carriage and start [Freezing](#freezing).
 
 ### Boxes and shelves
 Boxes can be picked up by a player using the interact button, the box will snap into the player's hands and can be put back down by pressing the interact button once more. When a player is holding a box they can not interact with other interactables. When a player is holding a box and stands infront of a shelf they can drop the box and it will snap into the bottom shelf, when that spot is taken it will snap on the top shelf.
