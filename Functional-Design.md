@@ -24,6 +24,8 @@ The train controls consists of 3 levers; from left to right 1 for backwards thro
 ### Window Shutters
 The train carriage have wooden window shutters, these can be opened and closed by a player and can accidentally open when driving on unstable terrain or by pure chance. When a Shutter is open it will cool down the carriage and start [Freezing](#freezing).
 
+![Old Wooden Shutters Reference](https://i.pinimg.com/736x/8d/8f/54/8d8f54dcbe127e51a3a0de0f63238c5f.jpg)
+
 ### Boxes and shelves
 Boxes can be picked up by a player using the interact button, the box will snap into the player's hands and can be put back down by pressing the interact button once more. When a player is holding a box they can not interact with other interactables. When a player is holding a box and stands infront of a shelf they can drop the box and it will snap into the bottom shelf, when that spot is taken it will snap on the top shelf.
 
