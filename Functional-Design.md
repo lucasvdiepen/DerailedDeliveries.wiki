@@ -17,7 +17,7 @@ The coal oven of the train powers the train and keeps it warm. The oven needs to
 ![BronzeBeards Tavern inspiration](https://media.rawg.io/media/resize/1280/-/screenshots/f3c/f3c2c954bbbd69a64a04881ff1ba2d72.jpg)
 
 ### Train Controls
-The train controls consists of 2 buttons and a lever. The 2 buttons are for inputting power for forward and backward, much like the controls for train in [Rust](https://store.steampowered.com/app/252490/Rust/). When the forwards button is held we add throttle forwards and it is not changed unless the backwards button is held to reduce throttle. When there is no throttle and the backwards button is held it will add throttle to go backwards.
+The train controls consists of 3 levers; from left to right 1 for backwards throttle(vertically placed), 1 for steering(horizontally placed), 1 for forwards throttle. The 2 levers are for adding throttle forward and backward, much like the controls for train in [Rust](https://store.steampowered.com/app/252490/Rust/). All throttle levers are holding interact to add throttle and the steering lever is a toggle lever. When adding throttle forwards it is not changed unless the backwards lever is held to reduce throttle. When there is no throttle and the backwards lever is held it will add throttle to go backwards. This will all be visualised on a small UI either on screen or next to the train inputs.
 
 ![Rust Train](https://media.discordapp.net/attachments/1219565954254639175/1219578757208215622/image.png?ex=660bd03a&is=65f95b3a&hm=3e09d501612afb42e540d4dcc9a3e7af71ccfd8c5ae777651193b239a43a5d80&=&format=webp&quality=lossless&width=507&height=350)
 
