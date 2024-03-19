@@ -2,9 +2,9 @@
 
 ## Interactables
 * [Train Coal Oven](TrainCoalOven)
-* [Train Controls](Train Controls)
-* [Window Shutters](Window Shutters)
-* [Box Shelves](Box Shelves)
+* [Train Controls](TrainControls)
+* [Window Shutters](WindowShutters)
+* [Box Shelves](BoxShelves)
 * [Stool](Stool)
 ### [Train Coal Oven](TrainCoalOven)
 The coal oven of the train powers the train and keeps it warm. The oven needs to be replenished in order for the train to keep moving and to avoid the train freezing. For example in BronzeBeard's Tavern where the tavern is powered and needs to be replenished or the power will cut.
