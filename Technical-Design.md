@@ -1,0 +1,1 @@
+This is the technical design for game mechanics of Derailed Deliveries.
