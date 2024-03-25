@@ -1,7 +1,7 @@
 ## Player Controls
 The user can control their character with some simple input actions using a gamepad controller. We want to keep the number of input actions low to make sure it's easy and intuitive to move a player. That's why there are only two different input actions used for gameplay.
 * Both joysticks allow the character to move horizontally.
-* The south button on the gamepad (Xbox A button, Playstation X button) is used to interact with the different interactables.
+* The south or west button on the gamepad (Xbox A and X button, Playstation X and square button) is used to interact with the different interactables.
 
 
 ## Interactables
