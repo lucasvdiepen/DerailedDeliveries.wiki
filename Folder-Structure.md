@@ -1,4 +1,4 @@
-Always use PascalCase and never use whitespaces for files and folders.
+Always use **PascalCase** and never use whitespaces for files and folders.
 
 ```
 Assets
