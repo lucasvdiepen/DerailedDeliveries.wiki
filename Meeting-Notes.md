@@ -161,3 +161,24 @@ Jill overslept.
 | Jill   | Worked on the map and little popups and home cabinets.
 | Joost  | Worked on box interaction, design meeting and base for new branch of new grabbablles.
 | Piter  | Worked on networking the rail split.
+
+# Sprint planning
+
+## Sprint 1 19-03-2024 15:00 🎳
+
+Player movement - 40 hours estimated. 
+Player model - 40 hours estimated. 
+Train movement - 120 hours estimated. 
+Train model - 40 hours estimated. 
+Train texture - 40 hours estimated. 
+Map blockout - 15 hours estimated. 
+Train rails - 40 hours estimated. 
+Input parser - 16 hours estimated. 
+Player spawning - 40 hours estimated. 
+Packing grab/store system - 32 hours estimated. 
+Character rig - 40 hours estimated. 
+Style guide - 2 hours estimated. 
+Target group - 1 hour estimated. 
+Onepage - 24 hours estimated. 
+Mood board - 8 hours estimated. 
+Generic popup system - 32 hours estimated.
