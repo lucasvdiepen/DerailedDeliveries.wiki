@@ -178,7 +178,7 @@ Jill overslept.
 * Packing grab/store system - 32 hours estimated. 
 * Character rig - 40 hours estimated. 
 * Style guide - 2 hours estimated. 
-* Target group - 1 hour estimated. 
+* Persona - 1 hour estimated. 
 * Onepage - 24 hours estimated. 
 * Mood board - 8 hours estimated. 
 * Generic popup system - 32 hours estimated.
