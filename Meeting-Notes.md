@@ -38,7 +38,7 @@ Lucas, Piter and Joost not present at standup today due to practice CGI meeting.
 | Joost  | N/A
 | Piter  | N/A
 
-### 21-03-2024 09:36 👑
+### 21-03-2024 09:45 👑
 
 #### General notes
 
