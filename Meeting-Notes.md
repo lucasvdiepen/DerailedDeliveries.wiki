@@ -34,4 +34,7 @@ Team agreed that Feline will work a little more strictly as art lead. The rest o
 | Joep   | Worked on the train, the front piece.
 | Jill   | Started working on the folder and made a few things for popup.
 | Joost  | Today player movement drift fix, game design document and meeting with client. Box interaction.
-| Piter  | Finished offline rail split and started networking with Lucas. Also meeting with client. 
+| Piter  | Finished offline rail split and started networking with Lucas. Also meeting with client.
+
+### 27-03-2024 15:45 ⛑️
+
