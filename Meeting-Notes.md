@@ -38,6 +38,101 @@ Lucas, Piter and Joost not present at standup today due to practice CGI meeting.
 | Joost  | N/A
 | Piter  | N/A
 
+### 21-03-2024 09:36 👑
+
+#### General notes
+
+Feline called in sick.
+Amy called in sick.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Yesterday made an Editor Config file and input parser, today I'm working on the  player spawner and processing cgi feedback. 
+| Amy    | N/A
+| Feline | N/A
+| Joep   | Yesterday worked on persona and style guide, today I will continue modeling the character.
+| Jill   | Yesterday worked on persona and style guide, today I will start sketching platform.
+| Joost  | Yesterday had cgi and a work call, today checking pull requests and continue working on player movement. 
+| Piter  | Yesterday had cgi call and started working on train controller, today continuing on that. 
+
+### 25-03-2024 09:45 👘
+
+#### General notes
+
+Amy called in sick, tries to work a little at home.
+Feline absent today.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Last time finished Player manager, today preparation for engles exam. 
+| Amy    | N/A
+| Feline | N/A
+| Joep   | Continuing with retopo, today dutch exam preparation.
+| Jill   | Today preparation for dutch exam and sketching for popups. 
+| Joost  | Last time worked on interactable system and multiplayer implementation, today adding rotation for what you will interact with. 
+| Piter  | Last time worked on the train controller and started a little bit on rail splitting, continue with that today. 
+
+### 26-03-2024 09:45 🎩
+
+#### General notes
+
+Today from 11:00 to 11:30 we have an online introduction meeting with Mr. Geldhof (the client) in 2.13a.
+Amy called in sick.
+Feline absent today.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Yesterday prepared for English exam and bug fix in player manager, looked at networking for interactables with Joost. Today starting work on the popup manager. 
+| Amy    | N/A.
+| Feline | N/A.
+| Joep   | Yesterday retopo character and Dutch exam, today working on train appearance. 
+| Jill   | Yesterday dutch exam and train wall, today continuing with popups and map of Feline. 
+| Joost  | Yesterday I Added rotation to playermovement, today trying to solve the movement drift. 
+| Piter  | Yesterday worked on the rail split, finishing that today. 
+
+### 27-03-2024 09:45 🧤
+
+#### General notes
+
+Next week Tuesday and Wednesday Feline absent. 
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Yesterday did pull request and fixed interaction. Today working on popup manager. 
+| Amy    | Yesterday did retopo, today finish and start weight paint. 
+| Feline | Last two days could not do much stuff, today test terrain work and write internship report. 
+| Joep   | Yesterday worked on front train compartment, continuing that today. 
+| Jill   | Worked on map yesterday and popups, continuing today on map and working on new (real life) cabinets at home. 
+| Joost  | Yesterday playermovement drift fix and meeting, today start working on interaction shelves. 
+| Piter  | Yesterday meeting with customer, worked on rails splitting and train networking. Continuing with networking today. 
+
+### 28-03-2024 09:45 🥕
+
+#### General notes
+
+Amy called in sick, tries to work a little at home.
+Jill overslept.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Yesterday worked on popup mamager, pull request and design meeting, topday find new task and clean up documentation. 
+| Amy    | Yesterday worked on retopo of the main character. Today adjusting the animation standard and hopefully start weightpainting. 
+| Feline | Yesterday I put map of Jill in terrain, today throwing test textures on map. 
+| Joep   | Yesterday worked on train compartment, continuing that today. 
+| Jill   | N/A.
+| Joost  | Yesterday worked on box interaction and pull request feedback. Continuing with that today. 
+| Piter  | Yesterday worked on train networking, today making sure host AND clients can modify the track change.  
+
 # Standdowns
 
 ## Sprint 1
