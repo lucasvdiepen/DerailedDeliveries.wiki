@@ -20,7 +20,7 @@ Team agreed that Feline will work a little more strictly as art lead. The rest o
 | Joost  | Yesterday briefings and references, today functional design and technical design.
 | Piter  | Yesterday contributed to game idea, today functional design and technical design and maybe user stories.
 
-### 20-03-2024 09:45
+### 20-03-2024 09:45 🐸
 
 #### General notes
 
@@ -119,6 +119,7 @@ Next week Tuesday and Wednesday Feline absent.
 #### General notes
 
 Amy called in sick, tries to work a little at home.
+
 Jill overslept.
 
 #### Standup
