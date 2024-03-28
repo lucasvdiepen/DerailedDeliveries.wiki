@@ -21,3 +21,17 @@ Team agreed that Feline will work a little more strictly as art lead. The rest o
 | Piter  | Yesterday contributed to game idea, today functional design and technical design and maybe user stories.
 
 # Standdowns
+
+## Sprint 1
+
+### 26-03-2024 15:45 👏
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Reviewed pull request today, helped Piter with networking, player interaction fixes and meeting with client.
+| Amy    | N/A
+| Feline | N/A
+| Joep   | Worked on the train, the front piece.
+| Jill   | Started working on the folder and made a few things for popup.
+| Joost  | Today player movement drift fix, game design document and meeting with client. Box interaction.
+| Piter  | Finished offline rail split and started networking with Lucas. Also meeting with client. 
