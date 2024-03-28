@@ -162,6 +162,18 @@ Jill overslept.
 | Joost  | Worked on box interaction, design meeting and base for new branch of new grabbablles.
 | Piter  | Worked on networking the rail split.
 
+### 28-03-2024 09:45 
+
+| Name   | Description |
+| ------ | ----------- |
+| Lucas  | Worked on documentation translation, looked at pull request an helped rest of dev team.            
+| Amy    | N/A.            
+| Feline | Today with Lucas fix github, continue with map and joep helped testing map.         
+| Joep   | I worked on train coupes and also compartment.           
+| Jill   | Worked on map and onepage.
+| Joost  | Worked on player interactions, some small annyoung behaviour.        
+| Piter  | Networked last few mechanics of train controller / engine, did some documentation translation and applied MOSCOW to trello board.
+
 # Sprint planning
 
 ## Sprint 1 19-03-2024 15:00 🎳
