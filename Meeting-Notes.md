@@ -20,6 +20,24 @@ Team agreed that Feline will work a little more strictly as art lead. The rest o
 | Joost  | Yesterday briefings and references, today functional design and technical design.
 | Piter  | Yesterday contributed to game idea, today functional design and technical design and maybe user stories.
 
+### 20-03-2024 09:45
+
+#### General notes
+
+Lucas, Piter and Joost not present at standup today due to practice CGI meeting.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | N/A
+| Amy    | Yesterday worked on planning and set up trello whereon userstories etc. Today on style guide and persona. Then sketches for train.
+| Feline | Worked on concept sketches yesterday and planning. Today working on style guide and persona, also on concept sketches.
+| Joep   | Made sketches yesterday and worked on style guide. Today working on style guide, sketches for character model.
+| Jill   | Yesterday concept sketches and planning. Today persona, style guide and moodboards.
+| Joost  | N/A
+| Piter  | N/A
+
 # Standdowns
 
 ## Sprint 1
