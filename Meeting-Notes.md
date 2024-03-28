@@ -38,3 +38,12 @@ Team agreed that Feline will work a little more strictly as art lead. The rest o
 
 ### 27-03-2024 15:45 ⛑️
 
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Finished pupup manager and checked pull requests.
+| Amy    | Retopo finished, working on weight paints.
+| Feline | Finished internship report new terrain with help of Jill.
+| Joep   | Worked on train model.
+| Jill   | Worked on the map and little popups and home cabinets.
+| Joost  | Worked on box interaction, design meeting and base for new branch of new grabbablles.
+| Piter  | Worked on networking the rail split.
