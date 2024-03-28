@@ -126,7 +126,7 @@ Jill overslept.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  | Yesterday worked on popup mamager, pull request and design meeting, topday find new task and clean up documentation. 
+| Lucas  | Yesterday worked on popup mamager, pull request and design meeting, today find new task and clean up documentation. 
 | Amy    | Yesterday worked on retopo of the main character. Today adjusting the animation standard and hopefully start weightpainting. 
 | Feline | Yesterday I put map of Jill in terrain, today throwing test textures on map. 
 | Joep   | Yesterday worked on train compartment, continuing that today. 
@@ -162,7 +162,7 @@ Jill overslept.
 | Joost  | Worked on box interaction, design meeting and base for new branch of new grabbablles.
 | Piter  | Worked on networking the rail split.
 
-### 28-03-2024 09:45 
+### 28-03-2024 15:45 
 
 | Name   | Description |
 | ------ | ----------- |
