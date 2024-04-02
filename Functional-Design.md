@@ -1,6 +1,6 @@
 This is the functional design for game mechanics of Derailed Deliveries.
 
-* [Player Controls](##player-controls)
+* [Player Controls](#player-controls)
 * [Interactables](#interactables)
 * [Freezing](#freezing)
 * [Train Layout](#train-layout)
