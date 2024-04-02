@@ -193,6 +193,18 @@ Joep has an English exam today at 10:30.
 | Joost  | Worked on player interactions, some small annyoung behaviour.        
 | Piter  | Networked last few mechanics of train controller / engine, did some documentation translation and applied MOSCOW to trello board.
 
+### 26-03-2024 15:45 🌲
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Today I worked on train pull request and started sprint review powerpoint. Also some documentation work.
+| Amy    | Today worked on character rig (weight paint)
+| Feline | N/A
+| Joep   | Worked on first train coupe model (uv's)
+| Jill   | Worked on map final.
+| Joost  | Debugged Interacation system, did cleanup, threw everything away and started over, refactored the interactable system and then did testing for networking and networking fixes then opened pull request for feature/useable-grabbables
+| Piter  | Worked on train controller feedback.
+
 # Sprint planning
 
 ## Sprint 1 19-03-2024 15:00 🎳
