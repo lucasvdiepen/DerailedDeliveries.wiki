@@ -1,3 +1,10 @@
+This is the functional design for game mechanics of Derailed Deliveries.
+
+* [Player Controls](##player-controls)
+* [Interactables](#interactables)
+* [Freezing](#freezing)
+* [Train Layout](#train-layout)
+
 ## Player Controls
 The user can control their character with some simple input actions using a gamepad controller. We want to keep the number of input actions low to make sure it's easy and intuitive to move a player. That's why there are only two different input actions used for gameplay.
 * Both joysticks allow the character to move horizontally.
