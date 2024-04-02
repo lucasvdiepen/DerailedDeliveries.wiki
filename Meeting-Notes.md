@@ -134,6 +134,25 @@ Jill overslept.
 | Joost  | Yesterday worked on box interaction and pull request feedback. Continuing with that today. 
 | Piter  | Yesterday worked on train networking, today making sure host AND clients can modify the track change.  
 
+### 02-04-2024 09:30 🥐
+
+#### General notes
+
+Joost called in sick, tries to work a bit at home.
+Joep has an English exam today at 10:30.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Last time did documentation and pull request, today finish pull request and maybe start import popups.
+| Amy    | Last time worked on weight painting on main rig, today continue that.
+| Feline | Last time worked on terrain, today working on train rails and shader research.
+| Joep   | Last time worked on train coupe today start on next wagon.
+| Jill   | Last time worked on the map and today try finish map finals.
+| Joost  | Last time worked on box interaction, today will debug the interactable system, possibly rework it on paper and hopefully finish it and create a pull request for it.
+| Piter  | Last time networked train controller and opened pull request, today will be a documentation day and start sprint review powerpoint.
+
 # Standdowns
 
 ## Sprint 1
