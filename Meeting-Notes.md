@@ -163,13 +163,13 @@ Feline absent today.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  | Yesterday 
-| Amy    | Yesterday 
-| Feline | Yesterday 
-| Joep   | Yesterday 
-| Jill   | Yesterday 
-| Joost  | Yesterday 
-| Piter  | Yesterday 
+| Lucas  | Yesterday did pull request and trello cleanup, today will check pull request check.
+| Amy    | Yesterday I did weight painting I will continue that today and hopefully finish that today. When I finish it, I will start a running animation.
+| Feline | N/A.
+| Joep   | N/A.
+| Jill   | Yesterday finished the map final, today continue UI popups.
+| Joost  | Yesterday debugged interaction system, started over and did a refactor. Today will do some cleanup, some testing and maybe documentation.
+| Piter  | Yesterday applied code feedback from train controller pull request, will continue with that today and maybe put some gifs in the sprint review powerpoint.
 
 ### --------
 
