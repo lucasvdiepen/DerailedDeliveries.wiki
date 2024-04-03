@@ -239,6 +239,18 @@ Feline absent today.
 | Joost  | Debugged Interacation system, did cleanup, threw everything away and started over, refactored the interactable system and then did testing for networking and networking fixes then opened pull request for feature/useable-grabbables
 | Piter  | Worked on train controller feedback.
 
+### 03-04-2024 15:45 🐨
+
+| Name   | Description |
+| ------ | ----------- |
+| Lucas  | Today looked pull request (train controller) and did lots of testing.
+| Amy    | Almost finished weight paints, only need to fix the legs of the character. 
+| Feline | N/A.
+| Joep   | N/A.        
+| Jill   | Worked on finals for popups.
+| Joost  | Did some code cleanup for grabbables and did a review on train controller.   
+| Piter  | Applied code feedback from train controller pull request.
+
 # Sprint planning
 
 ## Sprint 1 19-03-2024 15:00 🎳
