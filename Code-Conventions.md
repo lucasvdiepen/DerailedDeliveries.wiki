@@ -93,7 +93,7 @@ public void ExampleFunction() => SecondExampleFunction();
 
 ### **Variables**
 
-**Serialized variables** are made using the `SerializeField` attribute on a variable, when declaring a variable as ``SerializeField` it is always put on the line above the targeted value.
+**Serialized variables** are made using the `SerializeField` attribute on a variable, when declaring a variable as `SerializeField` it is always put on the line above the targeted value.
 ```cs
 [SerializeField]
 private int _exampleAmount = 10;
