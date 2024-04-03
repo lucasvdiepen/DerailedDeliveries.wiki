@@ -243,7 +243,7 @@ Feline absent today.
 
 | Name   | Description |
 | ------ | ----------- |
-| Lucas  | Today looked pull request (train controller) and did lots of testing.
+| Lucas  | Today looked at pull request (train controller) and did lots of testing.
 | Amy    | Almost finished weight paints, only need to fix the legs of the character. 
 | Feline | N/A.
 | Joep   | N/A.        
