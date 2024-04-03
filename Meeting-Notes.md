@@ -153,6 +153,40 @@ Joep has an English exam today at 10:30.
 | Joost  | Last time worked on box interaction, today will debug the interactable system, possibly rework it on paper and hopefully finish it and create a pull request for it.
 | Piter  | Last time networked train controller and opened pull request, today will be a documentation day and start sprint review powerpoint.
 
+### 02-04-2024 09:30 🦍
+
+#### General notes
+
+Feline absent today.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Yesterday 
+| Amy    | Yesterday 
+| Feline | Yesterday 
+| Joep   | Yesterday 
+| Jill   | Yesterday 
+| Joost  | Yesterday 
+| Piter  | Yesterday 
+
+### --------
+
+#### General notes
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Yesterday 
+| Amy    | Yesterday 
+| Feline | Yesterday 
+| Joep   | Yesterday 
+| Jill   | Yesterday 
+| Joost  | Yesterday 
+| Piter  | Yesterday 
+
 # Standdowns
 
 ## Sprint 1
@@ -193,7 +227,7 @@ Joep has an English exam today at 10:30.
 | Joost  | Worked on player interactions, some small annyoung behaviour.        
 | Piter  | Networked last few mechanics of train controller / engine, did some documentation translation and applied MOSCOW to trello board.
 
-### 26-03-2024 15:45 🌲
+### 02-04-2024 15:50 🌲
 
 | Name | Description |
 | ---- | ----------- |
