@@ -157,7 +157,7 @@ Joep has an English exam today at 10:30.
 
 #### General notes
 
-Feline absent today.
+Feline is absent today.
 
 #### Standup
 
@@ -171,7 +171,7 @@ Feline absent today.
 | Joost  | Yesterday debugged interaction system, started over and did a refactor. Today will do some cleanup, some testing and maybe documentation.
 | Piter  | Yesterday applied code feedback from train controller pull request, will continue with that today and maybe put some gifs in the sprint review powerpoint.
 
-### 04-04-2024 09:30
+### 04-04-2024 09:30 🛸
 
 #### General notes
 
@@ -183,7 +183,7 @@ Feline is absent today.
 | ---- | ----------- |
 | Lucas  | Yesterday I tested some features and gave feedback, today checking PRs and merging.
 | Amy    | Yesterday worked on control rig, weight paint finished, today finish the last bits of the rig. 
-| Feline | N/A
+| Feline | N/A.
 | Joep   | Yesterday worked on UVs for the train, today working on UVs for the train.
 | Jill   | Yesterday worked on popups, today working on sketches for the character clothing.
 | Joost  | Yesterday I did a code cleanup, checked PRs, applied feedback, today apply the last feedback and merge the branch and setup the presentation.
