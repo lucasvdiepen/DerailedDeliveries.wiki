@@ -153,7 +153,7 @@ Joep has an English exam today at 10:30.
 | Joost  | Last time worked on box interaction, today will debug the interactable system, possibly rework it on paper and hopefully finish it and create a pull request for it.
 | Piter  | Last time networked train controller and opened pull request, today will be a documentation day and start sprint review powerpoint.
 
-### 02-04-2024 09:30 🦍
+### 03-04-2024 09:30 🦍
 
 #### General notes
 
@@ -170,22 +170,6 @@ Feline absent today.
 | Jill   | Yesterday finished the map final, today continue UI popups.
 | Joost  | Yesterday debugged interaction system, started over and did a refactor. Today will do some cleanup, some testing and maybe documentation.
 | Piter  | Yesterday applied code feedback from train controller pull request, will continue with that today and maybe put some gifs in the sprint review powerpoint.
-
-### 03-04-2024 09:30
-
-#### General notes
-
-#### Standup
-
-| Name | Description |
-| ---- | ----------- |
-| Lucas  | Yesterday 
-| Amy    | Yesterday 
-| Feline | Yesterday 
-| Joep   | Yesterday 
-| Jill   | Yesterday 
-| Joost  | Yesterday 
-| Piter  | Yesterday
 
 ### 04-04-2024 09:30
 
@@ -204,6 +188,22 @@ Feline is absent today.
 | Jill   | Yesterday worked on popups, today working on sketches for the character clothing.
 | Joost  | Yesterday I did a code cleanup, checked PRs, applied feedback, today apply the last feedback and merge the branch and setup the presentation.
 | Piter  | Yesterday I worked on implementing feedback on the train, today I will continue with that.
+
+### Template
+
+#### General notes
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Yesterday 
+| Amy    | Yesterday 
+| Feline | Yesterday 
+| Joep   | Yesterday 
+| Jill   | Yesterday 
+| Joost  | Yesterday 
+| Piter  | Yesterday
 
 # Standdowns
 
