@@ -269,6 +269,32 @@ Feline is absent today.
 | Joost  | Did some code cleanup for grabbables and did a review on train controller.   
 | Piter  | Applied code feedback from train controller pull request.
 
+### 04-04-2024 15:45 🛴
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Today
+| Amy    | Today
+| Feline | Today
+| Joep   | Today
+| Jill   | Today
+| Joost  | Today
+| Piter  | Today
+
+### Template
+
+### 00-00-2024 00:00 
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Today
+| Amy    | Today
+| Feline | Today
+| Joep   | Today
+| Jill   | Today
+| Joost  | Today
+| Piter  | Today
+
 # Sprint planning
 
 ## Sprint 1 19-03-2024 15:00 🎳
