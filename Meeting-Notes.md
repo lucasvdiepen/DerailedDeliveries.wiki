@@ -273,13 +273,13 @@ Feline is absent today.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  | Today
-| Amy    | Today
-| Feline | Today
-| Joep   | Today
-| Jill   | Today
-| Joost  | Today
-| Piter  | Today
+| Lucas  | Today pair-programmed with Joost for interactable/grabbable. PRs checked.
+| Amy    | Today worked on (and finished) the character rig and worked on the sprint review powerpoint. Also worked on wagon coupe model.
+| Feline | N/A.
+| Joep   | N/A.
+| Jill   | Today clothing sketches and powerpoint.
+| Joost  | N/A.
+| Piter  | Today had an appointment in the morning and worked on train controller feedback.
 
 ### Template
 
