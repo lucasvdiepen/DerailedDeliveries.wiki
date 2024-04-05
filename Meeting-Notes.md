@@ -334,3 +334,92 @@ Joep called in sick today.
 * Onepage - 24 hours estimated. 
 * Mood board - 8 hours estimated. 
 * Generic popup system - 32 hours estimated.
+
+# Sprint Review notes 05-04-2024 13:30 🍓
+
+## Sprint 1
+ 
+### US.001
+* Done.
+
+### US.002
+* Consumed 0 of the 40 points.
+* Not done, move to sprint 2.
+
+### US.003
+* Consumed 96 of the 120 points consumed.
+* Not done.
+
+### US.004
+* Consumed 40 of the 72 points.
+* Write todo comment for underside train.
+* Not done.
+
+### US.005
+* Consumed 40 of the 56 points.
+* Final map approved.
+* Not done.
+
+### US.006
+* Consumed 32 of the 56 points.
+* Make separate tasks for every part of the model.
+* Research rail split. 
+* Not done.
+
+### US.007
+* Done.
+
+### US.008
+* Done.
+
+### US.009
+* Consumed 48 of the 60 points.
+* Sketch approved.
+* Character needs to be implemented.
+* Make userstory for clothing.
+* Not done.
+
+### US.010
+* Consumed 40 of the 40 points.
+* Needs to be approved.
+* Not done.
+
+### US.011
+* Done.
+
+### US.012
+* Consumed 16 of the 32 points.
+* 2D styleguid done.
+* Not done.
+
+### US.013
+* Done.
+
+### US.014
+* Consumed 8 of the 9 points.
+* Put onepage in github wiki.
+* Not done.
+
+### US.015 
+* Done.
+
+### US.016
+* Consumed 44 of the 116 points.
+* Make todo for getting a font.
+* Make todo for rail split popup.
+* Make todo for coal icon.
+* Make separate todos for DoD.
+* Make todo for implementing all popups.
+* Make todo for healtbar for oven.
+* Sketches done.
+* Finals approved.
+* Finals needs to be implemented.
+* Not done.
+
+### US.017
+* Consumed 32 of the 40 points.
+* Needs to be checked and merged.
+* Not done.
+
+
+
