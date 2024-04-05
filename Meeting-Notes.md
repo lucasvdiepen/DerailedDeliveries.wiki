@@ -318,22 +318,32 @@ Joep called in sick today.
 
 ## Sprint 1 19-03-2024 15:00 🎳
 
-* Player movement - 40 hours estimated.
-* Player model - 40 hours estimated.
-* Train movement - 120 hours estimated.
-* Train model - 40 hours estimated.
-* Train texture - 40 hours estimated.
-* Map blockout - 15 hours estimated.
-* Train rails - 40 hours estimated.
-* Input parser - 16 hours estimated.
-* Player spawning - 40 hours estimated. 
-* Packing grab/store system - 32 hours estimated. 
-* Character rig - 40 hours estimated. 
-* Style guide - 2 hours estimated. 
-* Persona - 1 hour estimated. 
-* Onepage - 24 hours estimated. 
-* Mood board - 8 hours estimated. 
-* Generic popup system - 32 hours estimated.
+* Player movement - 40 points estimated.
+* Player model - 40 points estimated.
+* Train movement - 120 points estimated.
+* Train model - 40 points estimated.
+* Train texture - 40 points estimated.
+* Map blockout - 15 points estimated.
+* Train rails - 40 points estimated.
+* Input parser - 16 points estimated.
+* Player spawning - 40 points estimated. 
+* Packing grab/store system - 32 points estimated. 
+* Character rig - 40 points estimated. 
+* Style guide - 2 points estimated. 
+* Persona - 1 points estimated. 
+* Onepage - 24 points estimated. 
+* Mood board - 8 points estimated. 
+* Generic popup system - 32 points estimated.
+
+## Sprint 1 05-04-2024 15:15 🧹
+* Camera controller - 40 points estimated.
+* Character animations - 40 points estimated.
+* Train oven - 80 points estimated.
+* Map - 48 points estimated.
+* Repair system (hammer) - 56 points estimated.
+* Environment textures - 80 points estimated.
+* Shovel mechanic - 62 points estimated.
+* Train door - 24 points estimated.
 
 # Sprint Review notes
 
