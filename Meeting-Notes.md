@@ -421,5 +421,29 @@ Joep called in sick today.
 * Needs to be checked and merged.
 * Not done.
 
+# Sprint Retrospectives
 
+## Sprint 1 05-04-2024 14:50 🌍
 
+### What can we improve?
+* Planning for art related userstories.
+* Implementation of art.
+* Every meeting/agreement needs to be documented in the github wiki.
+* Make sure people get the help and assistance they need.
+* More focus during meetings.
+
+### What went well?
+* Online meeting with client.
+* Sprint review presentation.
+* Switching between tasks.
+* Trello updated.
+* Project setup.
+* Game design document.
+* Communication between product owner and client.
+* Networking for all dev mechanics.
+* Discord threads.
+
+### What do we want to try next sprint?
+* Make a SCRUM channel in Discord.
+* Implement personal and work status updates at standups.
+* Once in a while give an update to client with some gifs/screenshots.
