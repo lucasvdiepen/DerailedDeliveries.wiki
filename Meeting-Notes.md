@@ -186,8 +186,27 @@ Feline is absent today.
 | Feline | N/A.
 | Joep   | Yesterday worked on UVs for the train, today working on UVs for the train.
 | Jill   | Yesterday worked on popups, today working on sketches for the character clothing.
-| Joost  | Yesterday I did a code cleanup, checked PRs, applied feedback, today apply the last feedback and merge the branch and setup the presentation.
+| Joost  | Yesterday I did a code cleanup, checked PRs, applied feedback, today I will apply the last feedback and merge the branch and setup the presentation.
 | Piter  | Yesterday I worked on implementing feedback on the train, today I will continue with that.
+
+#### 05-04-2024 - 09:45 🌟
+
+#### General notes
+
+Feline is absent today.<br>
+Joep called in sick today.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  | Yesterday code refactor, PRs and code feedback. Today sprint review and retro.
+| Amy    | Yesterday worked on train model, today finish powerpoint and maybe work on train.
+| Feline | N/A.
+| Joep   | N/A.
+| Jill   | Yesterday worked on clothing concepts, today working on powerpoint and sprint review.
+| Joost  | Yesterday worked with Lucas for the interactables and applied code feedback, today fix develop scene and hopefully merge interactables.
+| Piter  | Yesterday worked on train controller code feedback, today make a decisive list on how the train should work.
 
 ### Template
 
