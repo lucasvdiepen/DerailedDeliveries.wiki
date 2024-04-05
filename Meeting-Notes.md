@@ -335,9 +335,9 @@ Joep called in sick today.
 * Mood board - 8 hours estimated. 
 * Generic popup system - 32 hours estimated.
 
-# Sprint Review notes 05-04-2024 13:30 🍓
+# Sprint Review notes
 
-## Sprint 1
+## Sprint 1 05-04-2024 13:30 🍓
  
 ### US.001
 * Done.
