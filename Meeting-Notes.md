@@ -189,7 +189,7 @@ Feline is absent today.
 | Joost  | Yesterday I did a code cleanup, checked PRs, applied feedback, today I will apply the last feedback and merge the branch and setup the presentation.
 | Piter  | Yesterday I worked on implementing feedback on the train, today I will continue with that.
 
-#### 05-04-2024 09:45 🌟
+### 05-04-2024 09:45 🌟
 
 #### General notes
 
@@ -208,7 +208,7 @@ Joep called in sick today.
 | Joost  | Yesterday worked with Lucas for the interactables and applied code feedback, today fix develop scene and hopefully merge interactables.
 | Piter  | Yesterday worked on train controller code feedback, today make a decisive list on how the train should work.
 
-### Template
+#### Template
 
 #### General notes
 
