@@ -302,17 +302,17 @@ Lucas school meeting at 11:30.
 | Joost  | N/A.
 | Piter  | Today had an appointment in the morning and worked on train controller feedback.
 
-### 08-04-2024 15:42 👨‍💻
+### 08-04-2024 15:45 👨‍💻
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  🟩| Today
-| Amy    🟩| Today
-| Feline 🟩| Today
-| Joep   🟩| Today
-| Jill   🟩| Today
-| Joost  🟩| Today
-| Piter  🟩| Today
+| Lucas  🟩| Merged interaction feature, and worked on popup billboard.
+| Amy    🟩| Today worked on documentation, before that worked on UV's. Also english exam. 
+| Feline 🟩| Today worked on station planning and started placing down rails. Also documentation / shader reaserch.
+| Joep   🟩| Today worked on UVs and worked on train model and started texturing.
+| Jill   🟩| N/A.
+| Joost  🟩| N/A.
+| Piter  🟩| Today worked on train engine controller refactor.
 
 ### Template
 
