@@ -208,21 +208,23 @@ Joep called in sick today.
 | Joost  | Yesterday worked with Lucas for the interactables and applied code feedback, today fix develop scene and hopefully merge interactables.
 | Piter  | Yesterday worked on train controller code feedback, today make a decisive list on how the train should work.
 
-#### Template
+### 08-04-2024 09:30 🧯
 
 #### General notes
+Joost called in sick.
+Lucas school meeting at 11:30.
 
 #### Standup
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  | Yesterday 
-| Amy    | Yesterday 
-| Feline | Yesterday 
-| Joep   | Yesterday 
-| Jill   | Yesterday 
-| Joost  | Yesterday 
-| Piter  | Yesterday
+| Lucas  🟩| Last time did a lot of PRs and planning and sprint review. Today merge interactabless and finish popup fix.
+| Amy    🟩| Last time did planning and trello. Today animation for pickups and discuss with Joep about train model.
+| Feline 🟨| LAst time did planning and trello. Today finsish terrain and maybe start on rails.
+| Joep   🟨| Last time worked on train model, today working on train and texturing for train.
+| Jill   🟩| Last time planning and sprint review, Today last few things for popups and English exam.
+| Joost  | N/A.
+| Piter  🟩| Last time did sprint planning and sprint review, today start small code refactor for train controller.
 
 # Standdowns
 
