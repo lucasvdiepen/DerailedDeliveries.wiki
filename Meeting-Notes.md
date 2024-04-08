@@ -302,19 +302,31 @@ Lucas school meeting at 11:30.
 | Joost  | N/A.
 | Piter  | Today had an appointment in the morning and worked on train controller feedback.
 
+### 08-04-2024 15:42 👨‍💻
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩| Today
+| Amy    🟩| Today
+| Feline 🟩| Today
+| Joep   🟩| Today
+| Jill   🟩| Today
+| Joost  🟩| Today
+| Piter  🟩| Today
+
 ### Template
 
 ### 00-00-2024 00:00 
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  | Today
-| Amy    | Today
-| Feline | Today
-| Joep   | Today
-| Jill   | Today
-| Joost  | Today
-| Piter  | Today
+| Lucas  🟩| Today
+| Amy    🟩| Today
+| Feline 🟩| Today
+| Joep   🟩| Today
+| Jill   🟩| Today
+| Joost  🟩| Today
+| Piter  🟩| Today
 
 # Sprint planning
 
