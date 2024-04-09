@@ -1,6 +1,6 @@
 # Standups
 
-Personal / work color code system (implemented (08-04-2024)[])
+Personal / work color code system (implemented on [08-04-2024](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Meeting-Notes#08-04-2024-0930-))
 | Color| Description  |
 | ---- | -----------  |
 | 🟩  | On schedule, no help or assistance needed from anyone. Everything is good.
