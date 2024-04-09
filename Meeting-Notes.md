@@ -468,6 +468,17 @@ Jill called in sick.
 * Needs to be checked and merged.
 * Not done.
 
+# Build reviews
+
+## Build review sprint 1 09-04-2024 🐱‍🐉
+
+### General notes
+* First build review went well, build was stable. 
+
+### Need improvements
+* Train braking little to aggressive.
+* Player interactor sometimes gets the wrong shelf when trying to interact.
+
 # Sprint Retrospectives
 
 ## Sprint 1 05-04-2024 14:50 🌍
