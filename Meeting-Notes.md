@@ -476,6 +476,7 @@ Jill called in sick.
 * First build review went well, build was stable. 
 
 ### Need improvements
+* Might be nicer to make grabbing / releasing boxes more grabbable.
 * Train braking little to aggressive.
 * Player interactor sometimes gets the wrong shelf when trying to interact.
 
