@@ -1,5 +1,12 @@
 # Standups
 
+Personal / work color code system (implemented (08-04-2024)[])
+| Color| Description  |
+| ---- | -----------  |
+| 🟩  | On schedule, no help or assistance needed from anyone. Everything is good.
+| 🟨  | Still on schedule, but will need some help or assistance to be able to continue work.             |
+| 🟥  | Behind on schedule or completely stuck. Help!       
+
 ## Sprint 1
 
 ### 19-03-2024 09:45 ⚙
