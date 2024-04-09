@@ -226,6 +226,22 @@ Lucas school meeting at 11:30.
 | Joost  | N/A.
 | Piter  🟩| Last time did sprint planning and sprint review, today start small code refactor for train controller.
 
+### 09-04-2024 09:30 🍇
+
+#### General notes
+Joost called in sick.
+Jill called in sick.
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩| Yesterday merged interaction branch, started on billboard popup rotation. Today continue with that. 
+| Amy    🟩| Yesterday worked on character uvs, documentation and helped Joep with train model. Today will continue and finish character UVs.
+| Feline 🟩| Yesterday worked on stations and train rail tracks. Today will do some tests and research about blender shaders in Unity.
+| Joep   🟩| Yesterday worked on train uvs and started texturing, today continue with that.
+| Jill   🟩| N/A.
+| Joost  🟩| Yesterday was sick at home. Today I'm going to write to do's for the map feature, then write some test code to figure out what I want the Map system to look/function like and start setting up the system hopefully.
+| Piter  🟩| Yesterday worked on train controller refactor, made quite a lot of progress. Today code cleanup refactor and testing this new refactor.
+
 # Standdowns
 
 ## Sprint 1
