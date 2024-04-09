@@ -330,12 +330,24 @@ Jill called in sick.
 | Name | Description |
 | ---- | ----------- |
 | Lucas  🟩| Merged interaction feature, and worked on popup billboard.
-| Amy    🟩| Today worked on documentation, before that worked on UV's. Also english exam. 
-| Feline 🟩| Today worked on station planning and started placing down rails. Also documentation / shader reaserch.
-| Joep   🟩| Today worked on UVs and worked on train model and started texturing.
+| Amy    🟩| Today worked on documentation before that worked on UVs. Also English exam. 
+| Feline 🟩| Today worked on station planning and started placing down rails. Also documentation/shader research.
+| Joep   🟩| Today worked on UVs and worked on the train model and started texturing.
 | Jill   🟩| N/A.
 | Joost  🟩| N/A.
-| Piter  🟩| Today worked on train engine controller refactor.
+| Piter  🟩| Today worked on the train engine controller refactor.
+
+### 09-04-2024 15:45 🤠
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩| Today fixed billboard and made an interact popup, pull request, play test. Also damagables and repairables. Just started on the gearbox UI.
+| Amy    🟩| Today finished character uvs and started walk animation.
+| Feline 🟨| Today worked on shader research, need some help with that. Also made some station sketches. Yellow
+| Joep   🟩| Today almost finished train textures. Tomorrow wheel animations.
+| Jill   🟩| N/A.
+| Joost  🟩| N/A.
+| Piter  🟩| Today finished on train controller, merged. Also started working on the camera controller. 
 
 ### Template
 
