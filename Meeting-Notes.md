@@ -349,7 +349,7 @@ Lucas school meeting at 11:30.
 * Mood board - 8 points estimated. 
 * Generic popup system - 32 points estimated.
 
-## Sprint 1 05-04-2024 15:15 🧹
+## Sprint 2 05-04-2024 15:15 🧹
 * Camera controller - 40 points estimated.
 * Character animations - 40 points estimated.
 * Train oven - 80 points estimated.
