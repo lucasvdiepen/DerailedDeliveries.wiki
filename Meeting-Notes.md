@@ -249,6 +249,21 @@ Jill called in sick.
 | Joost  🟩| Yesterday was sick at home. Today I'm going to write to do's for the map feature, then write some test code to figure out what I want the Map system to look/function like and start setting up the system hopefully.
 | Piter  🟩| Yesterday worked on train controller refactor, made quite a lot of progress. Today code cleanup refactor and testing this new refactor.
 
+### 10-04-2024 09:30 🦊
+
+#### General notes
+Jill called in sick.
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Good| Yesterday finished player interact popup, and also started damagables and repairealbes. Today will continue with those. 
+| Amy    🟩 - Confident| Yesterday started working on walk animation, today continue with that and maybe start table model.
+| Feline 🟩 - Focused| Yesterday worked on sketches for stations and blockouts, today going to push those and will need some help with blender shaders from Joep.
+| Joep   🟩 - Contempt| Yesterday worked on front wagon and today continue working on train texturing and maybe wheel animations.
+| Jill   | N/A.
+| Joost  🟩 - Meh| Yesterday worked on map feature and made a branch. Today continue researching map code back-end.  
+| Piter  🟩 - Optimistic| Yesterday merged the train controller feature and started on the camera controller, today will continue with that.
+
 # Standdowns
 
 ## Sprint 1
