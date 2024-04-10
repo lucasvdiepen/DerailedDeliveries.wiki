@@ -239,6 +239,8 @@ Lucas school meeting at 11:30.
 Joost called in sick.
 Jill called in sick.
 
+#### Standup
+
 | Name | Description |
 | ---- | ----------- |
 | Lucas  🟩| Yesterday merged interaction branch, started on billboard popup rotation. Today continue with that. 
@@ -253,6 +255,8 @@ Jill called in sick.
 
 #### General notes
 Jill called in sick.
+
+#### Standup
 
 | Name | Description |
 | ---- | ----------- |
