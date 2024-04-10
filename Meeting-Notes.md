@@ -368,6 +368,18 @@ Jill called in sick.
 | Joost  🟩| N/A.
 | Piter  🟩| Today finished on train controller, merged. Also started working on the camera controller. 
 
+### 10-04-2024 15:45 
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today finished gearbox UI and worked most of the day on the hammer and repairables.
+| Amy    🟩 - happy| Today worked on animations of the character (idle animation) also worked on feedback documentatie.
+| Feline | N/A.
+| Joep   🟩| Today I worked on the underside of the train model.
+| Jill   | N/A.
+| Joost  🟩 - Happy| Today started working on the map feature and started on delivery belt for the stations.
+| Piter  🟩 - Happy| Today worked on the camera controller, added a shake which is based on the trains speed.
+
 ### Template
 
 ### 00-00-2024 00:00 
