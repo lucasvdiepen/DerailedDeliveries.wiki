@@ -387,7 +387,7 @@ Piter tomorrow morning absent until about 12:00.
 | Joost  🟩| N/A.
 | Piter  🟩| Today finished on train controller, merged. Also started working on the camera controller. 
 
-### 10-04-2024 15:45 
+### 10-04-2024 15:45 😲
 
 | Name | Description |
 | ---- | ----------- |
@@ -398,6 +398,18 @@ Piter tomorrow morning absent until about 12:00.
 | Jill   | N/A.
 | Joost  🟩 - Happy| Today started working on the map feature and started on delivery belt for the stations.
 | Piter  🟩 - Happy| Today worked on the camera controller, added a shake which is based on the trains speed.
+
+### 11-04-2024 15:45 ✌
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today applied code feedback on repair and damagable, also tried fixing the environment branch.
+| Amy    🟩 - Tired| Today worked on idle and interact animation.
+| Feline 🟩 - Focused| Today worked on oven coal concepts.
+| Joep   🟩 - Tired| Today worked on side cabin of the train in Unity. Also some texturing.
+| Jill   🟩| N/A.
+| Joost  🟩 - Happy| Today worked on map level data (grabbables generation) and the level tracker.
+| Piter  🟩 - Happy| Today worked on camera controller, worked on cinemachine camera blending and station transitions.
 
 ### Template
 
