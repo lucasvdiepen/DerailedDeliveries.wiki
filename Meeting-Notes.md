@@ -268,6 +268,25 @@ Jill called in sick.
 | Joost  🟩 - Meh| Yesterday worked on map feature and made a branch. Today continue researching map code back-end.  
 | Piter  🟩 - Optimistic| Yesterday merged the train controller feature and started on the camera controller, today will continue with that.
 
+### 11-04-2024 09:30 🦚
+
+#### General notes
+Jill called in sick.
+Amy will work at home tomorrow.
+Piter tomorrow morning absent until about 12:00.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Very happy| Yesterday gearbox UI was finished and almost hammer and repairable, today will start work on the coal oven.
+| Amy    🟩 - Happy| Yesterday worked on idle animation and walk animation, today will hopefully finish those.
+| Feline 🟩 - Inspired| Yesterday started working on station platforms, today continue with that and will do some work on the coal oven.
+| Joep   🟩 - Happy| Yesterday worked on the underside of the train, today will work on the second wagon (uving and texturing)
+| Jill   | N/A.
+| Joost  🟩 - Happy| Yesterday worked on belt interactable and map reaseracth, today will work on level data and generating labels for the package data.
+| Piter  🟩 - Happy| Yesterday worked on the camera controller and added a camera shaking when the train is traveling, today will need the map blockout to be able to start working on station camera transitions.
+
 # Standdowns
 
 ## Sprint 1
