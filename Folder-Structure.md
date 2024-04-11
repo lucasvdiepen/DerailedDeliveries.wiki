@@ -8,6 +8,11 @@ Assets
 |   |   └── UI
 |   └── 3D
 |       ├── Props
+|       ├── Animations
+|       |   └── MainCharacter
+|       ├── Controllers
+|       ├── Models
+|       |   └── MainCharacter
 |       ├── Environment
 |       ├── Vehicles
 |       └── Creatures
