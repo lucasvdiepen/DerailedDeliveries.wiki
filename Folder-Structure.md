@@ -5,9 +5,11 @@ Assets
 ├── Art
 |   ├── 2D
 |   |   ├── Sprites
+|   |   ├── Textures
 |   |   └── UI
 |   └── 3D
 |       ├── Props
+|       ├── Materials
 |       ├── Animations
 |       |   └── MainCharacter
 |       ├── Controllers
