@@ -430,6 +430,18 @@ Piter has an appointment and arrives around 11:30.
 | Joost  🟩 - Happy| Today worked on map level data (grabbables generation) and the level tracker.
 | Piter  🟩 - Happy| Today worked on camera controller, worked on cinemachine camera blending and station transitions.
 
+### 12-04-2024 15:45 🧟‍♂️
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Very happy| Today merged environment branch, box damagable fixed and almost finished coal oven.
+| Amy    🟩| N/A.
+| Feline 🟩 contempt| Today worked on coal oven model, finished uvs from stations and hammer.
+| Joep   🟩 Happy| Today worked on texturing of the side of the train. Sketched for station utilities.
+| Jill   🟩| N/A.
+| Joost  🟩 Very happy| Today worked on level generation data, game score and code cleanup. (it works)
+| Piter  🟩 Happy| Today had a to pick up ID in the morning, worked on camera controller implementation.
+
 ### Template
 
 ### 00-00-2024 00:00 
