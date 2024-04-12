@@ -287,6 +287,25 @@ Piter tomorrow morning absent until about 12:00.
 | Joost  🟩 - Happy| Yesterday worked on belt interactable and map reaseracth, today will work on level data and generating labels for the package data.
 | Piter  🟩 - Happy| Yesterday worked on the camera controller and added a camera shaking when the train is traveling, today will need the map blockout to be able to start working on station camera transitions.
 
+### 12-04-2024 09:30 🎂
+
+#### General notes
+Jill called in sick.
+Amy has an meeting and will work from home after.
+Piter has an appointment and arrives around 11:30.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday I worked on fixing the environment branch and implemented feedback on the repair pull request, today I will focus on merging the environment branch.
+| Amy    | N/A.
+| Feline 🟩 - Inspired| Yesterday modelled the oven, made uvs, today I will continue working on the stations and model a hammer.
+| Joep   🟩 - Considerate| Yesterday worked on second train cabin, today I will work on the base of the train.
+| Jill   | N/A.
+| Joost  🟩 - Happy| Yesterday worked on the generation of packages on stations and how this data is saved/modified, today I am going to continue on that system to get the packages on the correct stations and do some code cleanup
+| Piter  🟩 - Happy| Yesterday worked on the cinemachine station camera transition, today I want to implement that into the map blockout. Also will update the techical design for the train controller.
+
 # Standdowns
 
 ## Sprint 1
