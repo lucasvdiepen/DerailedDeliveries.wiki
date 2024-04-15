@@ -460,6 +460,18 @@ Feline called in sick
 | Joost  🟩 Very happy| Today worked on level generation data, game score and code cleanup. (it works)
 | Piter  🟩 Happy| Today had a to pick up ID in the morning, worked on camera controller implementation.
 
+### 15-04-2024 15:45 🚦
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today worked on coal oven (popups) also tested player movement in train. Checked PRs.
+| Amy    🟩 - Frustrated| Today worked on player animations and adjusted station prefab scaling.
+| Feline 🟩| Today 
+| Joep   🟩 - Good| Today worked on the train wheels and made some adjustments to the train model and start character clothing.
+| Jill   🟩 - Green| Today worked on popups for rail splits and did English exam.
+| Joost  🟩 - Tired| Today did code cleanip and scene cleanup. PRs review on camera controller. Map userstory
+| Piter  🟩 - Happy| Today networked camera controller for multiplayer, still need to fix a small edge case for camera transitioning (will look at it tomorrow)
+
 ### Template
 
 ### 00-00-2024 00:00 
