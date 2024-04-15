@@ -466,7 +466,7 @@ Feline called in sick
 | ---- | ----------- |
 | Lucas  🟩 - Happy| Today worked on coal oven (popups) also tested player movement in train. Checked PRs.
 | Amy    🟩 - Frustrated| Today worked on player animations and adjusted station prefab scaling.
-| Feline 🟩| Today 
+| Feline ⬜| N/A.
 | Joep   🟩 - Good| Today worked on the train wheels and made some adjustments to the train model and start character clothing.
 | Jill   🟩 - Green| Today worked on popups for rail splits and did English exam.
 | Joost  🟩 - Tired| Today did code cleanip and scene cleanup. PRs review on camera controller. Map userstory
