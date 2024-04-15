@@ -6,6 +6,7 @@ Personal / work color code system (implemented on [08-04-2024](https://github.co
 | 🟩  | On schedule, no help or assistance needed from anyone. Everything is good.
 | 🟨  | Still on schedule, but will need some help or assistance to be able to continue work.             |
 | 🟥  | Behind on schedule or completely stuck. Help!       
+| ⬜  | N/A.  
 
 ## Sprint 1
 
@@ -305,6 +306,23 @@ Piter has an appointment and arrives around 11:30.
 | Jill   | N/A.
 | Joost  🟩 - Happy| Yesterday worked on the generation of packages on stations and how this data is saved/modified, today I am going to continue on that system to get the packages on the correct stations and do some code cleanup
 | Piter  🟩 - Happy| Yesterday worked on the cinemachine station camera transition, today I want to implement that into the map blockout. Also will update the techical design for the train controller.
+
+### 15-04-2024 09:30 🍫
+
+#### General notes
+Feline called in sick
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Last time worked on the coal oven, today implementing the popup functionality.
+| Amy    🟩 - fine| Last time worked on idle and interact animations, today will work on pickup animation and maybe table model.
+| Feline ⬜| N/A. 
+| Joep   🟩 - Happy| Last time worked on train textures, today will work on the train wheels.
+| Jill   🟩 - Fine| Today will work on the last things for the popups, and will do some research for texturing.
+| Joost  🟩 - Tired| Last time worked on level data generation I've also set up the develop scene, today will do code cleanup and open PR.
+| Piter  🟩- Happy| Last time worked on camera controller, had some issues with camera jitter. Today check if that's fixed in build and continue implementing the camera transitions.
 
 # Standdowns
 
