@@ -93,3 +93,10 @@ For most files we use prefixes and/or suffixes.
 | Asset Type                      | Prefix      | Suffix      |
 | ------------------------------- | ----------- | ----------- |
 | Particle System                 | PS_         |
+
+### Terrain 
+
+| Asset Type     | Prefix      | Suffix      |
+| -------------- | ----------- | ----------- |
+| Terrain Pallet | TP_         |
+| Pallet Layer   | PL_         |
