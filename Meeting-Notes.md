@@ -292,7 +292,7 @@ Piter tomorrow morning absent until about 12:00.
 
 #### General notes
 Jill called in sick.
-Amy has an meeting and will work from home after.
+Amy has a meeting and will work from home after.
 Piter has an appointment and arrives around 11:30.
 
 #### Standup
@@ -325,7 +325,11 @@ Feline called in sick
 | Piter  🟩- Happy| Last time worked on camera controller, had some issues with camera jitter. Today check if that's fixed in build and continue implementing the camera transitions.
 
 ### 16-04-2024 09:30 🌚
+
+#### General notes
 Feline called in sick.
+
+#### Standup
 
 | Name | Description |
 | ---- | ----------- |
