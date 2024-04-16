@@ -324,6 +324,19 @@ Feline called in sick
 | Joost  🟩 - Tired| Last time worked on level data generation I've also set up the develop scene, today will do code cleanup and open PR.
 | Piter  🟩- Happy| Last time worked on camera controller, had some issues with camera jitter. Today check if that's fixed in build and continue implementing the camera transitions.
 
+### 16-04-2024 09:30 🌚
+Feline called in sick.
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday worked on coal oven popups, and tested player movement in the train. Today will work on the train collider setup for allowing players to walk in the train.
+| Amy    🟩 - Exited| Yesterday worked on player animation and station scaling. Today table model and help Jill with texturing. Also adjust rails.
+| Feline ⬜| N/A.
+| Joep   🟩 - Fresh| Yesterday worked on textures for the characters and clothing. Today continue with character clothing/textures.
+| Jill   🟨 - Tired| Yesterday worked on popups and presentation for English exam. Today have English exam also work on map sketch and textures.
+| Joost  🟩 - Tired| Yesterday worked on code cleanup (delivery branch) and setup develop scene, also some PRs checked. Today continue working on map feature also new feedback for my PR.
+| Piter  🟩 - Happy| Yesterday worked on camera controller networking. Today will try to make sure the feature will be ready for review.
+
 # Standdowns
 
 ## Sprint 1
