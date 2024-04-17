@@ -341,6 +341,23 @@ Feline called in sick.
 | Joost  🟩 - Tired| Yesterday worked on code cleanup (delivery branch) and setup develop scene, also some PRs checked. Today continue working on map feature also new feedback for my PR.
 | Piter  🟩 - Happy| Yesterday worked on camera controller networking. Today will try to make sure the feature will be ready for review.
 
+### 17-04-2024 09:30 🚍
+
+#### General notes
+Amy has an appointment in the morning, will be back approx. 11:30.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday worked on coal oven. Today want to finish object parenting.
+| Amy    🟩 - Motivated| Today I'm going to work on the scale issue with the train in unity (will do that dog an hour and see how far ill get). After that I will work on fixing the rails and layout.
+| Feline 🟩 - Tired| Yesterday worked on station/oven. Today want to uv hammer and work on station utilities.
+| Joep   🟩 - Topper| Yesterday worked on texturing on train. Today want to work on chararer jacket clothing.
+| Jill   🟩 - Funny| Yesterday worked on environment textures. Today want to paint those textures on terrein.
+| Joost  🟩 - Happy| Yesterday worked on minimap feature. Today want to apply code feedback and ready the pull request.
+| Piter  🟩 - Happy| Yesterday started working on the local camera zooming. Today would like to finish that in order to open the PR.
+
 # Standdowns
 
 ## Sprint 1
