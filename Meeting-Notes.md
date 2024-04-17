@@ -351,7 +351,7 @@ Amy has an appointment in the morning, will be back approx. 11:30.
 | Name | Description |
 | ---- | ----------- |
 | Lucas  🟩 - Happy| Yesterday worked on coal oven. Today want to finish object parenting.
-| Amy    🟩 - Motivated| Today I'm going to work on the scale issue with the train in unity (will do that dog an hour and see how far ill get). After that I will work on fixing the rails and layout.
+| Amy    🟩 - Motivated| Today I'm going to work on the scale issue with the train in unity (will do that for an hour and see how far ill get). After that I will work on fixing the rails and layout.
 | Feline 🟩 - Tired| Yesterday worked on station/oven. Today want to uv hammer and work on station utilities.
 | Joep   🟩 - Topper| Yesterday worked on texturing on train. Today want to work on chararer jacket clothing.
 | Jill   🟩 - Funny| Yesterday worked on environment textures. Today want to paint those textures on terrein.
