@@ -356,7 +356,24 @@ Amy has an appointment in the morning, will be back approx. 11:30.
 | Joep   🟩 - Topper| Yesterday worked on texturing on train. Today want to work on chararer jacket clothing.
 | Jill   🟩 - Funny| Yesterday worked on environment textures. Today want to paint those textures on terrein.
 | Joost  🟩 - Happy| Yesterday worked on minimap feature. Today want to apply code feedback and ready the pull request.
-| Piter  🟩 - Happy| Yesterday started working on the local camera zooming. Today would like to finish that in order to open the PR.
+| Piter  🟩 - Happy| Yesterday started working on the local camera zooming. Today would like to finish that to open the PR.
+
+### 18-04-2024 09:30 🐫
+
+#### General notes
+Feline has a math exam in the morning.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday worked on object parenting, looking at PRs and working on feedback
+| Amy    🟩 - Determined| Yesterday worked on the rail layout and also looked at the station scale. Today finish the rail layout.
+| Feline ⬜ -| N/A.
+| Joep   🟩 - Tired| Yesterday worked on character jacket clothing, today will continue with that.
+| Jill   🟩 - Tired| Yesterday worked on environment textures. Today start working on overall UI research (host/join). Also UI timer.
+| Joost  🟩 - Tired| Yesterday applied code feedback from the delivery mechanic. Today want to do a code cleanup on the map feature.
+| Piter  🟩 - Optimistic| Yesterday worked on the camera controller and made it ready for review. Today want to check some PRs and maybe start on train doors.
 
 # Standdowns
 
