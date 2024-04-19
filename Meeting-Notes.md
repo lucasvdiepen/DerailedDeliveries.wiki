@@ -550,7 +550,19 @@ Joost called in sick.
 | Joep   🟩 - Decent| Worked on character textures, also did some fixes for underside of the train.
 | Jill   🟩 - Tired| Today worked on textures and put them in Unity.
 | Joost  🟩 - Tired| Today worked on map feature.
-| Piter  🟩 - Happy| Today applied some feedback for the camera controller, started working on camera zooming on players when they are standing close by.
+| Piter  🟩 - Happy| Today applied some feedback for the camera controller, and started working on camera zooming on players when they are standing close by.
+
+### 19-04-2024 15:30 🕸
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today worked on object parenting which needs some fixes for multiplayer. Checked PRs and did an internal playtest.
+| Amy    🟩 - Exited| Today finished rail smoothest and started on terrain rework.
+| Feline 🟩 - Contempt| Today finished delivery belt, playtest.
+| Joep   🟩 - Fine| Today worked on character clothing and train fixes.
+| Jill   🟩 - Happy| Today worked on the start/pause screen.
+| Joost  ⬜ - N/A| 
+| Piter  🟩 - Happy| Today fixed some branch issues, did the internal playtest and started working on train doors mechanic.
 
 ### Template
 
