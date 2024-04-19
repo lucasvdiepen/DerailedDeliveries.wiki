@@ -375,6 +375,22 @@ Feline has a math exam in the morning.
 | Joost  🟩 - Tired| Yesterday applied code feedback from the delivery mechanic. Today want to do a code cleanup on the map feature.
 | Piter  🟩 - Optimistic| Yesterday worked on the camera controller and made it ready for review. Today want to check some PRs and maybe start on train doors.
 
+### 19-04-2024 09:38 🐱‍👤
+
+#### General notes
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday worked on object parenting and gave code feedback. Today want to finish parenting and check prs.
+| Amy    🟩 - Optimisic| Yesterday worked in rail smoothness, today want to finish that.
+| Feline 🟩 - Happy| Yesterday finished hammer uvs and worked on delivery belt. Today want to continue with delivery belt and the other station utilities.
+| Joep   🟩 - Fine| Yesterday worked on texturing the third character. Today finish that and start on fourth character.
+| Jill   🟩 - Tired| Yesterday made sketches for the main screen and timer UI. Today continue with sketches for the main screen.
+| Joost  ⬜ - N/A. | 
+| Piter  🟩 - Happy| Yesterday had some github problems, which I already tried to fix. Today want to check if that was 100% successful, after that I can start on the train doors mechanic.
+
 # Standdowns
 
 ## Sprint 1
