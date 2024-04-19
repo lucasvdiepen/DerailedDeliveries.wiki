@@ -378,6 +378,7 @@ Feline has a math exam in the morning.
 ### 19-04-2024 09:38 🐱‍👤
 
 #### General notes
+Joost called in sick.
 
 #### Standup
 
