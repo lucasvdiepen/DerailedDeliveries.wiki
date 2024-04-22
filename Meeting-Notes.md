@@ -581,6 +581,18 @@ Joost called in sick.
 | Joost  ⬜ - N/A| 
 | Piter  🟩 - Happy| Today fixed some branch issues, did the internal playtest and started working on train doors mechanic.
 
+### 22-04-2024 15:45 🖨
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today worked on parenting issues, checked a lot of PRs.
+| Amy    🟩 - Tired| Today worked on terrain revamp, worked on animation transitions for the player. 
+| Feline 🟩 - Frustrated| Today worked on dropbox system, worked on pallet for pickup point. Also worked on Unity shaders. Also made some sketches for station.
+| Joep   🟩 - Good| Today worked on character models (weightpaints). Also cleanup.
+| Jill   🟩 - Tired| Today worked on the pause screen and started host screen.
+| Joost  ⬜ - N/A |
+| Piter  🟩 - Happy| Today tried fixing camera transition bug, found how to reproduce it. Started working on a fix.
+
 ### Template
 
 ### 00-00-2024 00:00 
