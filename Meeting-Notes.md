@@ -390,7 +390,24 @@ Joost called in sick.
 | Joep   🟩 - Fine| Yesterday worked on texturing the third character. Today finish that and start on fourth character.
 | Jill   🟩 - Tired| Yesterday made sketches for the main screen and timer UI. Today continue with sketches for the main screen.
 | Joost  ⬜ - N/A. | 
-| Piter  🟩 - Happy| Yesterday had some github problems, which I already tried to fix. Today want to check if that was 100% successful, after that I can start on the train doors mechanic.
+| Piter  🟩 - Happy| Yesterday had some GitHub problems, which I already tried to fix. Today want to check if that was 100% successful, after that I can start on the train doors mechanic.
+
+### 22-04-2024 09:30 🎏
+
+#### General notes
+Joost called in sick.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Last time worked on object parenting, checked PRs, and did internal testing. Today want to fix object parenting/
+| Amy    🟩 - Happy| Last time made train tracks (spline) smooth. Today want to work on terrain smoothing.
+| Feline 🟩 - Inspired| Last time worked on the delivery belt. Today working on station utilities.
+| Joep   🟩 - Decent| Last time worked on character jacket. Today want to finish the last character.
+| Jill   🟩 - Fine| Last time worked on start/end, today continue with that.
+| Joost  ⬜ - N/A|
+| Piter  🟩 - | Last time worked on camera controller and did internal testing. Today want to move camera stuff to a new fresh branch, because I had some GIT issues.
 
 # Standdowns
 
