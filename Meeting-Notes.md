@@ -406,8 +406,8 @@ Joost called in sick.
 | Feline 🟩 - Inspired| Last time worked on the delivery belt. Today working on station utilities.
 | Joep   🟩 - Decent| Last time worked on character jacket. Today want to finish the last character.
 | Jill   🟩 - Fine| Last time worked on start/end, today continue with that.
-| Joost  ⬜ - N/A|
-| Piter  🟩 - | Last time worked on camera controller and did internal testing. Today want to move camera stuff to a new fresh branch, because I had some GIT issues.
+| Joost  🟩 - Sick| I will be working on the timer, getting that as close to merge-ready as possible, applying feedback for my open pull requests and reviewing pull requests.
+| Piter  🟩 - | Last time worked on the camera controller and did internal testing. Today want to move camera stuff to a new fresh branch, because I had some GIT issues.
 
 # Standdowns
 
