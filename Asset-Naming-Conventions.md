@@ -86,7 +86,7 @@ For most files we use prefixes and/or suffixes.
 
 | Asset Type                      | Prefix      | Suffix      |
 | ------------------------------- | ----------- | ----------- |
-| Font                            | Font_       |
+| Font                            | F_          |
 
 ### Effects
 
