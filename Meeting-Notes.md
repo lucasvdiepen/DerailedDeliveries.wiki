@@ -610,6 +610,18 @@ Joost called in sick.
 | Joost  ⬜ - N/A |
 | Piter  🟩 - Happy| Today tried fixing camera transition bug, found how to reproduce it. Started working on a fix.
 
+### 23-04-2024 15:45 🐠
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today fixed parenting mechanic, did some animation implementation. Checked lots of PRs. Worked on train buttons.
+| Amy    🟩 - Betrayed| Today worked on player animation controller and transitions, and attended an animation talk.
+| Feline 🟩| Today reviewed PR and tested the game a bit. Made some sketches for the lantern on the station platform and started working on the coal happy
+| Joep   🟩 - Jolly| Today worked on the fifth character.
+| Jill   ⬜ - N/A| 
+| Joost  ⬜ - N/A|
+| Piter  🟩 - Happy| Today fixed the camera controller bug, did some train documentation and started on extra validation checks for parking the train.
+
 ### Template
 
 ### 00-00-2024 00:00 
