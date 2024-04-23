@@ -11,14 +11,36 @@ Player movement will work by saving a Velocity Vector2 value that is constantly 
 Player Interactions will be detected using a hitbox in front of the player. When a hitbox intersects we check if it is an Interactable and add it to the list to interact with. When we interact with an Interactable we call to the Interactable's base function that holds all functionality. Other classes with different functionality can inherit from the base class and add additional functionality. This would be needed for something like the grabbable objects.
 
 ## Train
-Since the train is a fairly large epic, the underlying components are divided here in this document.
- ### Rails
-The train needs rails to ride along. We use [Unity Splines Tool](https://docs.unity3d.com/Packages/com.unity.splines@2.5/manual/index.html) to easily draw a path for the rails to be instantiated on. We use the splines built-in component [`SplineInstantiate`](https://docs.unity3d.com/Packages/com.unity.splines@2.5/manual/instantiate-component.html) which automatically takes care of the rotation, scale, and placement of each rail segment. Using this spline tool we can build level layouts very fast and easily. 
+Since the train is a fairly large mechanic, the underlying technical components are divided here in this document for an easier reading experience. More general info about the train mechanic in the [functional design](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Functional-Design#train-controls).
+ ### -Rails
+The train needs rails to ride along. We use [Unity Splines Tool](https://docs.unity3d.com/Packages/com.unity.splines@2.5/manual/index.html) package to easily draw a path for the rails to be instantiated on. We use the splines built-in component [`SplineInstantiate`](https://docs.unity3d.com/Packages/com.unity.splines@2.5/manual/instantiate-component.html) which automatically takes care of the rotation, scale, and placement of each rail segment. Using this spline tool we can build level layouts very fast and easily. 
 
 <img src="https://github.com/lucasvdiepen/DerailedDeliveries/assets/70685433/728c6bde-e490-4aa1-afeb-17dd7fa34524" width="600" height="250">
 
- ### Controller
-To move the train along the spline track (aka the rails), the train keeps track of a float value called `DistanceAlongSpline`. This value is always clamped between 0-1 (because the spline line data is already claimed between 0-1)
+ ### -Controller
+**_Wagons_**
 
- ### Engine
+The train consists of multiple wagons. We have to control the rotation and position of each wagon separately to make sure all wagons are traveling correctly after each other. A spacing value between wagons called `_wagonSpacing` is used to maintain a predefined amount of space between wagons when moving the whole train. We also have an `_wagonFollowDistance` value, which adds an overall position offset to all wagons, except the front wagon (this is used because the front wagon is way smaller than the other following wagon, this messes up the `_wagonSpacing`.
+
+![train_wagons](https://github.com/lucasvdiepen/DerailedDeliveries/assets/70685433/2f98d07c-b30f-4301-a5dd-70b1d1e47b47)
+
+**_Networking_**
+
+The train needs to be synced as close as possible between all remote clients and the server, that's why we are going to do the actual train moving using the Fishnet [OnTick callback](https://firstgeargames.com/FishNet/api/api/FishNet.Managing.Timing.TimeManager.html#FishNet_Managing_Timing_TimeManager_OnTick). This callback action is called whenever a tick occurs. We have the tick interval set at its default value, 30hz.
+
+Using the OnTick callback ensures that the train position is synced correctly. It is important not to forget to discard using `UnityEngine.Time.DeltaTime` since we're not using the default Update loop anymore. That's why we have to use its equivalent [`TimeManager.TickDelta`](https://firstgeargames.com/FishNet/api/api/FishNet.Managing.Timing.TimeManager.html#FishNet_Managing_Timing_TimeManager_TickDelta) to smooth out the train movement over the game frames.
+
+**_Movement_**
+
+To actually move the train along the spline track (aka the rails), the train keeps track of a float value called [`DistanceAlongSpline`](https://github.com/lucasvdiepen/DerailedDeliveries/blob/24b7d6609f5c52d85cbc8e23108248000ffbb6f7/Assets/Scripts/Framework/Train/TrainController.cs#L110). This value is always clamped between 0-1 (because the spline line data is also claimed between 0-1) A constant velocity from the TrainEngine gets added to this value in the Fishnet OnTick callback to simulate movement. 
+
+To get the next world position of the train, we evaluate the world position using [`Spline.EvaluatePosition`](https://docs.unity3d.com/Packages/com.unity.splines@2.5/api/UnityEngine.Splines.SplineUtility.EvaluatePosition.html) on the spline track to get an interpolated position value based on the time of the spline data (which in this case is `DistanceAlongSpline`)
+
+Same goes for the rotation of each wagon, which we can evaluate using [`Spline.EvaluateTangent`](https://docs.unity3d.com/Packages/com.unity.splines@2.5/api/UnityEngine.Splines.SplineUtility.EvaluateTangent.html) which returns an interpolated direction of ratio t (`DistanceAlongSpline`).
+
+
+
+
+
+ ### -Engine
 
