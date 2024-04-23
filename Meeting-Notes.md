@@ -409,6 +409,23 @@ Joost called in sick.
 | Joost  🟩 - Sick| I will be working on the timer, getting that as close to merge-ready as possible, applying feedback for my open pull requests and reviewing pull requests.
 | Piter  🟩 - | Last time worked on the camera controller and did internal testing. Today want to move camera stuff to a new fresh branch, because I had some GIT issues.
 
+### 23-04-2024 09:30 🧩
+
+#### General notes
+Joost called in sick.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday worked on checked lots of PRs and fixed object parenting. Today make that ready for review.
+| Amy    🟩 - Optimistic| Yesterday worked on terrain revamp and worked on player animation transition. Today want to finish player pickup animation and station utilities.
+| Feline 🟩 - Exited| Yesterday worked on the scan machine and pallet for station utilities, and also started on the toon shader in Unity. Today want to work on the station platform utilities.
+| Joep   🟩 - Alright| Yesterday finished last character. Today want to continue polishing two other characters.
+| Jill   🟩 - Tired| Yesterday worked on pause screen and start screen. Today want to paint the train model.
+| Joost  ⬜ - N/A|
+| Piter  🟩 - Fine| Yesterday worked on the camera controller bug, found how to reproduce it. Today fix that and make the PR ready for review.
+
 # Standdowns
 
 ## Sprint 1
