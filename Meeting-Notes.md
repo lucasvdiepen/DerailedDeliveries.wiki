@@ -639,6 +639,18 @@ Jill will stop a bit earlier today (around 14:00)
 | Joost  ⬜ - N/A|
 | Piter  🟩 - Happy| Today fixed the camera controller bug, did some train documentation and started on extra validation checks for parking the train.
 
+### 24-04-2024 15:45 🦄
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today merged lots of new features and checked PRs also fixed the train colliders. Now working package delivery with Joost.
+| Amy    🟩 - Happy| Today applied some animation PR feedback. Also worked on the station platform bench.
+| Feline 🟩 - Tired| Today worked on the scaling of the coal oven also made the little coal grabbables. Also started working on the coal deposit.
+| Joep   🟩 - Satisfied| Today finished last character.
+| Jill   ⬜ N/A| 
+| Joost  🟩 - Tired| Today applied lots of feedback and had some help for the timer branch. 
+| Piter  🟩 - Happy| Today successfully added the extra train parking validation checks and did a lot of tweaking to make it feel good. Also checked quite a few PRs.
+
 ### Template
 
 ### 00-00-2024 00:00 
