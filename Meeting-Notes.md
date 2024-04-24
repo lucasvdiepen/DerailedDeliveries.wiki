@@ -426,6 +426,23 @@ Joost called in sick.
 | Joost  ⬜ - N/A|
 | Piter  🟩 - Fine| Yesterday worked on the camera controller bug, found how to reproduce it. Today fix that and make the PR ready for review.
 
+### 24-04-2024 09:30 🐞
+
+#### General notes
+Jill will stop a bit earlier today (around 14:00)
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday worked parenting mechanic (fixed it) and also implemented player animations. Today work on player teleport from train and maybe help Joost. 
+| Amy    🟩 - Determined| Yesterday worked on player animation states and transitions. Today want to fix animation mapping names and table model for map feature. After that the bench model for the platforms.
+| Feline 🟩 - Mellow| Yesterday checked some PRs, tested the game a bit and made lantern sketches. Today want to make the lantern model and push the new coal oven model.
+| Joep   🟩 - Decent| Yesterday worked on the fifth character. Today want to finish that and maybe start working on the sixt character.
+| Jill   🟩 - Happy| Yesterday worked on environment texturing panting. Today have to go away a bit earlier (14:00)
+| Joost  🟩 - Meh| Yesterday worked on the timer feature, applied some feedback from map PRs. Today want to finish all code feedbacks
+| Piter  🟩 - Happy| Yesterday fixed the camera station blending bug, started adding a check for the train to make parking the train even better. Today continue with that.
+
 # Standdowns
 
 ## Sprint 1
