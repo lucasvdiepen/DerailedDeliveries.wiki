@@ -440,8 +440,24 @@ Jill will stop a bit earlier today (around 14:00)
 | Feline 🟩 - Mellow| Yesterday checked some PRs, tested the game a bit and made lantern sketches. Today want to make the lantern model and push the new coal oven model.
 | Joep   🟩 - Decent| Yesterday worked on the fifth character. Today want to finish that and maybe start working on the sixt character.
 | Jill   🟩 - Happy| Yesterday worked on environment texturing panting. Today have to go away a bit earlier (14:00)
-| Joost  🟩 - Meh| Yesterday worked on the timer feature, applied some feedback from map PRs. Today want to finish all code feedbacks
-| Piter  🟩 - Happy| Yesterday fixed the camera station blending bug, started adding a check for the train to make parking the train even better. Today continue with that.
+| Joost  🟩 - Meh| Yesterday worked on the timer feature, and applied some feedback from map PRs. Today want to finish all code feedbacks.
+| Piter  🟩 - Happy| Yesterday fixed the camera station blending bug, and started adding a check for the train to make parking the train even better. Today continue with that.
+
+### 25-04-2024 09:35 🦅
+
+#### General notes
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy | Yesterday did a lot of fixes and emerging. Today want to help merge camera and package delivery branch and I want to remove trigger enter.
+| Amy    🟩 - Inspired | Yesterday worked on the station bench. Today want to work on the station signs and review Jill's PR.
+| Feline 🟩 - Determined| Yesterday worked on rescaling the coal oven and started working on coal deposit. Today want to push the coal.
+| Joep   🟩 - Fine | Yesterday worked on the last character. Today want to push it and make a branch for it.
+| Jill   🟩 - Tired| Yesterday worked on environment fixes. Today want to work on the station sign of Feline and start screen.
+| Joost  🟩 - Happy| Yesterday worked on timer branch feedback and did some for package delivery. Today want to merge package delivery and hopefully timer.
+| Piter  🟩 - Exited| Yesterday worked on train parking fixes and did a lot of tweaking. Today added back the train camera shake (because it was missing) and I will fill the trains with the shelves and hammer.
 
 # Standdowns
 
