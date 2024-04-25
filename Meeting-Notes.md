@@ -667,6 +667,18 @@ Jill will stop a bit earlier today (around 14:00)
 | Joost  🟩 - Tired| Today applied lots of feedback and had some help for the timer branch. 
 | Piter  🟩 - Happy| Today successfully added the extra train parking validation checks and did a lot of tweaking to make it feel good. Also checked quite a few PRs.
 
+### 25-04-2024 15:45 🤗 
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today checked PRs, fixed object parenting. 
+| Amy    🟩 - Exited| Today checked some art PRs and made closet model also worked on powerpoint.
+| Feline 🟩 - contempt| Today did some work on the coal grabbables and worked on coal oven texture.
+| Joep   🟩- Fine| Today added all characters in Unity and started working on sign model.
+| Jill   🟩 - Tired| Today worked on pickup drop off sign and worked on powerpoint.
+| Joost  🟩 - Happy| Today checked lots of PRs, applied code feedback from timer branch and worked on powerpoint.
+| Piter  🟩| Today applied code feedback from camera controller, filled the train with shelves and hammer and made material for PowerPoint.
+
 ### Template
 
 ### 00-00-2024 00:00 
