@@ -827,6 +827,124 @@ Today we have a sprint review at 12:00.
 * Needs to be checked and merged.
 * Not done.
 
+## Sprint 2 26-04-2024 14:00 🤖
+
+### US.002
+* Make todo for texture.
+* Not done. 
+
+### US.003
+* Done.
+
+### US.004
+* Done.
+
+### US.005
+* Make new US for 2D map.
+* Rewrite US title.
+* Done.
+
+### US.006
+* Make separate todo for model, uv and texture.
+* Not done.
+
+### US.009
+* Done
+
+### US.010
+* Done
+
+### US.012
+* Only need shader style.
+
+### US.014
+* Not done.
+
+### US.016
+* Consumed 46 of the 116 points.
+* Make separate todo for each popup sprite.
+* US need to be split up.
+* Delete US when done.
+* Not done.
+
+### US.017
+* Approved.
+* Needs to be merged.
+* Not done.
+
+### US.018
+* Consumed 32 of the 80 points.
+* Make todo for the coal box.
+* Not done.
+
+### US.019
+* Disable camera transition.
+* Enable train parking.
+* Not done.
+
+### US.020
+* Done.
+
+### US.021
+* Rethink this US because there are new concepts.
+* Not done.
+
+### US.022
+* Consumed 32 of the 56 points.
+* Needs to be checked and merged.
+* Need hammer textures.
+* Not done.
+
+### US.023
+* Consumed 32 of the 90 points.
+* Needs to be merged.
+* Not done.
+
+### US.025
+* Consumed 25 points.
+* Not done.
+
+### US.026
+* Done
+
+### US.027
+* Not done.
+
+### US.028
+* Consumed 36 of the 40 points.
+* Delivery belt needs to be merged.
+* Make pallet todo.
+* Not done.
+
+### US.029
+* Consumed 80 of the 120 points.
+* Approved.
+* Needs to be merged.
+* Not done.
+
+### US.030
+* Done.
+
+### US.031
+* Consumed 30 of the 8 points.
+* Needs to be merged.
+* Make todo for new font.
+* Make todo for static letter placement.
+
+### US.032
+* Consumed 23 of the 40 points.
+* Make todo for host and join.
+* Not done.
+
+### US.033
+* Consumed 1 of the 2 points.
+* Not done.
+
+### US.34
+* Consumed 32 of the 80 points.
+* Bench not done.
+* Not done.
+
 # Build reviews
 
 ## Build review sprint 1 09-04-2024 🐱‍🐉
