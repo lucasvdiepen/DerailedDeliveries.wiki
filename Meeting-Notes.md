@@ -700,13 +700,13 @@ Today we have a sprint review at 12:00.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  🟩| Today
-| Amy    🟩| Today
-| Feline 🟩| Today
-| Joep   🟩| Today
-| Jill   🟩| Today
-| Joost  🟩| Today
-| Piter  🟩| Today
+| Lucas  🟩 - Happy| Today worked on merges and sprint review.
+| Amy    🟩 - Happy| Today worked on the presentation and SCRUM meeting.
+| Feline 🟩 - Happy| Today presented sprint review.
+| Joep   🟩 - Okay | Today worked on the sign model and spectated sprint review.
+| Jill   🟩 - Happy| Today worked on presentation and documentation / SCRUM meetings.
+| Joost  🟩 - Happy| Today worked on bug fixes and did some tweaking. Presented sprint review.
+| Piter  🟩 - Happy| Today disabled camera transitions and made notes on the sprint review, also attended all SCRUM meetings.
 
 ### Template
 
@@ -752,6 +752,8 @@ Today we have a sprint review at 12:00.
 * Environment textures - 80 points estimated.
 * Shovel mechanic - 62 points estimated.
 * Train door - 24 points estimated.
+
+## Sprint 2 26-04-2024 15:37 🏀
 
 # Sprint Review notes
 
@@ -1007,3 +1009,27 @@ Today we have a sprint review at 12:00.
 * Make a SCRUM channel in Discord.
 * Implement personal and work status updates at standups.
 * Once in a while give an update to client with some gifs/screenshots.
+
+## Sprint 2 26-04-2024 15:38
+
+### What can we improve?
+* Make more art-related PRs.
+* More focus on trello.
+* Make more separate todos.
+* Double-check scaling, parenting and rotation when exporting to Unity.
+* Setting priorities.
+* Using concreter terms for personal status at standups / stand-downs.
+* More strict on checking work status at standups / stand-downs.
+* Send more development updates to client.
+
+### What went well?
+* General communication.
+* Sprint Review/demo.
+* Playtesting reactions and feedback.
+* Feedback client.
+* Finished lots of stuff with good quality.
+* SCRUM channel in Discord. 
+
+### What do we want to try next sprint?
+* N/A.
+
