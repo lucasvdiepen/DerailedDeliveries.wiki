@@ -696,6 +696,18 @@ Today we have a sprint review at 12:00.
 | Joost  🟩 - Happy| Today checked lots of PRs, applied code feedback from timer branch and worked on powerpoint.
 | Piter  🟩| Today applied code feedback from camera controller, filled the train with shelves and hammer and made material for PowerPoint.
 
+### 26-04-2024 15:45 🎲 
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩| Today
+| Amy    🟩| Today
+| Feline 🟩| Today
+| Joep   🟩| Today
+| Jill   🟩| Today
+| Joost  🟩| Today
+| Piter  🟩| Today
+
 ### Template
 
 ### 00-00-2024 00:00 
@@ -830,6 +842,7 @@ Today we have a sprint review at 12:00.
 ## Sprint 2 26-04-2024 14:00 🤖
 
 ### US.002
+* Consumed 40 of the 42 points.
 * Make todo for texture.
 * Not done. 
 
@@ -840,11 +853,13 @@ Today we have a sprint review at 12:00.
 * Done.
 
 ### US.005
+* Consumed 40 of the 60 points
 * Make new US for 2D map.
 * Rewrite US title.
 * Done.
 
 ### US.006
+* Consumed 32 of the 42 point.
 * Make separate todo for model, uv and texture.
 * Not done.
 
@@ -855,29 +870,35 @@ Today we have a sprint review at 12:00.
 * Done
 
 ### US.012
+* Consumed 31 of the 40 points.
 * Only need shader style.
 
 ### US.014
+* Consumed 8 of the 9 points.
 * Not done.
 
 ### US.016
-* Consumed 46 of the 116 points.
+* Consumed 46 of the 46 points.
 * Make separate todo for each popup sprite.
+* Has dependency on trigger area.
+* Need X input prompt.
 * US need to be split up.
 * Delete US when done.
-* Not done.
+* Done.
 
 ### US.017
+* Consumed 33 of the 46 points.
 * Approved.
 * Needs to be merged.
 * Not done.
 
 ### US.018
-* Consumed 32 of the 80 points.
+* Consumed 32 of the 48 points.
 * Make todo for the coal box.
 * Not done.
 
 ### US.019
+* Consumed 80 of the 88 points
 * Disable camera transition.
 * Enable train parking.
 * Not done.
@@ -886,17 +907,19 @@ Today we have a sprint review at 12:00.
 * Done.
 
 ### US.021
+* Consumed 32 of the 80 points
+* Dependency on rail split.
 * Rethink this US because there are new concepts.
 * Not done.
 
 ### US.022
-* Consumed 32 of the 56 points.
+* Consumed 32 of the 40 points.
 * Needs to be checked and merged.
 * Need hammer textures.
 * Not done.
 
 ### US.023
-* Consumed 32 of the 90 points.
+* Consumed 32 of the 33 points.
 * Needs to be merged.
 * Not done.
 
@@ -908,6 +931,7 @@ Today we have a sprint review at 12:00.
 * Done
 
 ### US.027
+* Consumed 0 of the 32 points
 * Not done.
 
 ### US.028
@@ -917,7 +941,7 @@ Today we have a sprint review at 12:00.
 * Not done.
 
 ### US.029
-* Consumed 80 of the 120 points.
+* Consumed 80 of the 96 points.
 * Approved.
 * Needs to be merged.
 * Not done.
@@ -926,13 +950,13 @@ Today we have a sprint review at 12:00.
 * Done.
 
 ### US.031
-* Consumed 30 of the 8 points.
+* Consumed 26 of the 38 points.
 * Needs to be merged.
 * Make todo for new font.
 * Make todo for static letter placement.
 
 ### US.032
-* Consumed 23 of the 40 points.
+* Consumed 24 of the 72 points.
 * Make todo for host and join.
 * Not done.
 
@@ -941,7 +965,7 @@ Today we have a sprint review at 12:00.
 * Not done.
 
 ### US.034
-* Consumed 32 of the 80 points.
+* Consumed 24 of the 56 points.
 * Bench not done.
 * Not done.
 
