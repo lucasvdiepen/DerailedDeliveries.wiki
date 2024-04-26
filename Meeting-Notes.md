@@ -940,7 +940,7 @@ Today we have a sprint review at 12:00.
 * Consumed 1 of the 2 points.
 * Not done.
 
-### US.34
+### US.034
 * Consumed 32 of the 80 points.
 * Bench not done.
 * Not done.
