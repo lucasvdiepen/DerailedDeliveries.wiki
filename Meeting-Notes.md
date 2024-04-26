@@ -459,6 +459,23 @@ Jill will stop a bit earlier today (around 14:00)
 | Joost  🟩 - Happy| Yesterday worked on timer branch feedback and did some for package delivery. Today want to merge package delivery and hopefully timer.
 | Piter  🟩 - Exited| Yesterday worked on train parking fixes and did a lot of tweaking. Today added back the train camera shake (because it was missing) and I will fill the trains with the shelves and hammer.
 
+### 26-04-2024 09:35 😲
+
+#### General notes
+Today we have a sprint review at 12:00.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday merged fixes. Today need to contribute some gifs and other material for sprint review.
+| Amy    🟩 - Determined| Yesterday checked PRs and worked on the closet model. Today work on scrum meetings and powerpoint.
+| Feline 🟩 - Happy| Yesterday worked on the coal grabbales and deposit box. Today need to contribute to powerpoint.
+| Joep   🟩 - Fine| Yesterday worked on character models and sign model from Jill. Today want to continue with that.
+| Jill   🟩 - Exited| Yesterday worked on sign with Joep. Today want to work on the powerpoint.
+| Joost  🟩 - Happy| Yesterday checked lots of PRs fixed bugs and worked on powerpoint. Today want to make demo ready and work on powerpoint.
+| Piter  🟩 - Exhilerated| Yesterday applied code feedback, filled train with shelves. Today going to disable camera transitions for sprint review and work on notes preparation and powerpoint material.
+
 # Standdowns
 
 ## Sprint 1
