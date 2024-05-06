@@ -1045,7 +1045,7 @@ This morning we will do the sprint planning after the standup.
 * Implement personal and work status updates at standups.
 * Once in a while give an update to client with some gifs/screenshots.
 
-## Sprint 2 26-04-2024 15:38
+## Sprint 2 26-04-2024 15:38 🦘
 
 ### What can we improve?
 * Make more art-related PRs.
