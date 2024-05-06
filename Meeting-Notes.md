@@ -476,6 +476,23 @@ Today we have a sprint review at 12:00.
 | Joost  🟩 - Happy| Yesterday checked lots of PRs fixed bugs and worked on powerpoint. Today want to make demo ready and work on powerpoint.
 | Piter  🟩 - Exhilerated| Yesterday applied code feedback, filled train with shelves. Today going to disable camera transitions for sprint review and work on notes preparation and powerpoint material.
 
+### 06-05-2024 10:00 🤿
+
+#### General notes
+This morning we will do the sprint planning after the standup.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Last time did sprint review and documentation. Today want to work on host and join and check lots of art prs. Planning
+| Amy    🟩 - Happy| Last time did sprint review and documentation. Today work on planning for art.
+| Feline 🟩 - Happy| Last time did sprint review and documentation. Today planning and unity shader stuff.
+| Joep   🟩 - Happy| Today work on planning and shading for characters.
+| Jill   🟩 - Tired| Last time did sprint review and documentation. Today want to work on the metro-style map.
+| Joost  🟩 - Happy| Last time bug fixes and did sprint review. Today sprint planning and start working on the new map.
+| Piter  🟩 - Happy| Last time did sprint review and documentation. Today opened a fix pr for train parking and will do sprint planning for further tasks.
+
 # Standdowns
 
 ## Sprint 1
