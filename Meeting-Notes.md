@@ -770,6 +770,26 @@ This morning we will do the sprint planning after the standup.
 * Shovel mechanic - 62 points estimated.
 * Train door - 24 points estimated.
 
+## Sprint 3 06-05-2024 
+* Rail splits - 32 points estimated.
+* Network discovery - 1 points estimated.
+* Rail split sign - 16 points estimated. 
+* Audio manager - 2 points estimated.
+* Teleport item drop system - 1 points estimated.
+* Hammer item teleport - 2 points estimated.
+* Rework trigger area - 32 points estimated.
+* Foliage - 40 points estimated.
+* Split key binds for interacting and using - 16 points estimated.
+* End session screen - 24 points estimated.
+* Audio manager - 2 points estimated.
+* Flame oven particles - 16 points estimated.
+* Smoke particles - 16 points estimated.
+* Train sounds - 8 points estimated.
+* Character sounds - 8 points estimated.
+* Station sounds - 8 points estimated.
+* Stripe door indicators - 8 points estimated.
+* Two colliders for players - 2 points estimated.
+
 # Sprint Review notes
 
 ## Sprint 1 05-04-2024 13:30 🍓
