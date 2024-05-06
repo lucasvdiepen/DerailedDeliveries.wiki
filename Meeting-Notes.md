@@ -725,6 +725,18 @@ This morning we will do the sprint planning after the standup.
 | Joost  🟩 - Happy| Today worked on bug fixes and did some tweaking. Presented sprint review.
 | Piter  🟩 - Happy| Today disabled camera transitions and made notes on the sprint review, also attended all SCRUM meetings.
 
+### 06-05-2024 15:45 🎭
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today worked on sprint planning and host and join screen. 
+| Amy    🟩 - Happy| Today checked PRs and worked on shelf and sprint planning.
+| Feline 🟩 - Happy| Today added up-to-date toon shaders and set up the postprocessing. 
+| Joep   🟩 - Happy| Today Today did checks and made some adjustments for models.
+| Jill   🟩 - Happy| Today worked on map.
+| Joost  🟩 - Happy| Today did cleanup and sprint planning. Worked on new minimap. 
+| Piter  🟩 - Happy| Today did sprint planning, merged parking hotfix and finished implementation of train door animations.
+
 ### Template
 
 ### 00-00-2024 00:00 
