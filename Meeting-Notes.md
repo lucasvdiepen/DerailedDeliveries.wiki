@@ -770,8 +770,6 @@ This morning we will do the sprint planning after the standup.
 * Shovel mechanic - 62 points estimated.
 * Train door - 24 points estimated.
 
-## Sprint 2 26-04-2024 15:37 🏀
-
 # Sprint Review notes
 
 ## Sprint 1 05-04-2024 13:30 🍓
