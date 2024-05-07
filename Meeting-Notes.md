@@ -485,13 +485,29 @@ This morning we will do the sprint planning after the standup.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  🟩 - Happy| Last time did sprint review and documentation. Today want to work on host and join and check lots of art prs. Planning
+| Lucas  🟩 - Happy| Last time did sprint review and documentation. Today want to work on host and join and check lots of art prs.
 | Amy    🟩 - Happy| Last time did sprint review and documentation. Today work on planning for art.
 | Feline 🟩 - Happy| Last time did sprint review and documentation. Today planning and unity shader stuff.
 | Joep   🟩 - Happy| Today work on planning and shading for characters.
 | Jill   🟩 - Tired| Last time did sprint review and documentation. Today want to work on the metro-style map.
 | Joost  🟩 - Happy| Last time bug fixes and did sprint review. Today sprint planning and start working on the new map.
 | Piter  🟩 - Happy| Last time did sprint review and documentation. Today opened a fix pr for train parking and will do sprint planning for further tasks.
+
+### 07-05-2024 09:30🥎
+
+#### General notes
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday worked on host and join screen. Today continue with that,
+| Amy    🟩 - Happy| Yesterday helped with some technicalities. Today want to finish the shelf and open pr for the hammer. Maybe work on the environment a bit.
+| Feline 🟩 - Happy| Yesterday got the toon shaders to work. Today want to make the oven and rail textures.
+| Joep   🟩 - Happy| Yesterday finished some small stuff. Today 
+| Jill   🟩 - Happy| Yesterday worked on map. Today host and join.
+| Joost  🟩 - Happy| Yesterday worked on cleanup and started working on the new map framework. Today want to get as far as possible.
+| Piter  🟩 - Happy| Yesterday fixed train parking and worked on train doors animation implementation. Today small cleanup for train doors and maybe start working on the implementations of the rail splits.
 
 # Standdowns
 
