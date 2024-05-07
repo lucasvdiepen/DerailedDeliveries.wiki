@@ -4,7 +4,6 @@ Always use **PascalCase** and never use whitespaces for files and folders.
 Assets
 ├── Art
 |   ├── Materials
-|   ├── Particles
 |   ├── 2D
 |   |   ├── Sprites
 |   |   ├── Textures
