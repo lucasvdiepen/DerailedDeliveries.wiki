@@ -753,6 +753,18 @@ This morning we will do the sprint planning after the standup.
 | Joost  🟩 - Happy| Today did cleanup and sprint planning. Worked on new minimap. 
 | Piter  🟩 - Happy| Today did sprint planning, merged parking hotfix and finished implementation of train door animations.
 
+### 07-05-2024 15:45 ☘
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩| Today worked and finished join and host screen. happy
+| Amy    🟩| Today uved the shelf and table. Started working on rail split sign. Gave some art feedback. happy
+| Feline 🟩| Today finished coal oven texture and made pr for it. Uves lantern and art documentation. happy.
+| Joep   🟩| Today worked on table and drop off box textures. Also made smoke particle effect. happy
+| Jill   🟩| Today finished new map layout. Started working on join/host. happy
+| Joost  🟩| Today worked on the new map feature, implemented new shelf model, worked on player-player hitboxes. happy.
+| Piter  🟩| Today 
+
 ### Template
 
 ### 00-00-2024 00:00 
