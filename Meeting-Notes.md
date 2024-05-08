@@ -509,6 +509,22 @@ This morning we will do the sprint planning after the standup.
 | Joost  🟩 - Happy| Yesterday worked on cleanup and started working on the new map framework. Today want to get as far as possible.
 | Piter  🟩 - Happy| Yesterday fixed train parking and worked on train doors animation implementation. Today small cleanup for train doors and maybe start working on the implementations of the rail splits.
 
+### 08-05-2024 09:30 ™
+
+#### General notes
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday worked on join and host screen (finished) Today want to check lots of prs.
+| Amy    🟩 - Happy| Yesterday worked on uv table/shelf and split sinage. Start working on thumbnails for end station.
+| Feline 🟩 - Happy| Yesterday finished coal oven texture, started working on station textering. Today continue with that.
+| Joep   🟩 - Happy| Yesterday worked on textering and smoke particle effects. Today want to start on fire/flame sprite.
+| Jill   🟩 - Happy| Yesterday worked on map and join/host screens. Today continue with that and maybe work on end session screen or environment.
+| Joost  🟩 - Happy| Yesterday worked on player-player hitboxes and implememnted nw shelf model. Started woking on trigger area fix. Today contine with that.
+| Piter  🟩 - Happy| Yesterday worked on implementing rail splits, today I only have to add one more. After that want to check if the whole track is smooth.
+
 # Standdowns
 
 ## Sprint 1
@@ -763,7 +779,7 @@ This morning we will do the sprint planning after the standup.
 | Joep   🟩| Today worked on table and drop off box textures. Also made smoke particle effect. happy
 | Jill   🟩| Today finished new map layout. Started working on join/host. happy
 | Joost  🟩| Today worked on the new map feature, implemented new shelf model, worked on player-player hitboxes. happy.
-| Piter  🟩| Today 
+| Piter  🟩| Today implemented almost all rail splits in the scene, also doubled the size of the scene.
 
 ### Template
 
