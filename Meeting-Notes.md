@@ -773,13 +773,25 @@ This morning we will do the sprint planning after the standup.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  🟩| Today worked and finished join and host screen. happy
-| Amy    🟩| Today uved the shelf and table. Started working on rail split sign. Gave some art feedback. happy
-| Feline 🟩| Today finished coal oven texture and made pr for it. Uves lantern and art documentation. happy.
-| Joep   🟩| Today worked on table and drop off box textures. Also made smoke particle effect. happy
-| Jill   🟩| Today finished new map layout. Started working on join/host. happy
-| Joost  🟩| Today worked on the new map feature, implemented new shelf model, worked on player-player hitboxes. happy.
-| Piter  🟩| Today implemented almost all rail splits in the scene, also doubled the size of the scene.
+| Lucas  🟩 - Happy| Today worked and finished join and host screen. happy
+| Amy    🟩 - Happy| Today uved the shelf and table. Started working on rail split sign. Gave some art feedback.
+| Feline 🟩 - Happy| Today finished coal oven texture and made pr for it. Uves lantern and art documentation.
+| Joep   🟩 - Happy| Today worked on table and drop off box textures. Also made smoke particle effect.
+| Jill   🟩 - Happy| Today finished new map layout. Started working on join/host. happy
+| Joost  🟩 - Happy| Today worked on the new map feature, implemented new shelf model, worked on player-player hitboxes.
+| Piter  🟩 - Happy| Today implemented almost all rail splits in the scene, also doubled the size of the scene.
+
+### 08-05-2024 15:30 💥
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today checked lots of PRs and gave code feedback, worked on character implementation.
+| Amy    🟩 - Happy| Today worked on sketches for end station and checked some art PRs.
+| Feline 🟩 - Happy| Today made texture for train rails and almost finished station textures.
+| Joep   🟩 - Happy| Today worked on a couple different things like smoke and fire particles and drop off machine.
+| Jill   🟩 - Happy| Today put the start/host/join screen in Unity. Also worked om some environment feedback fron Lucas.
+| Joost  🟩 - Happy| Today fixed bug for trigger area fix and started working on the input/use split.
+| Piter  🟩 - Happy| Today worked on rail split implementation and applied some feedback from feature/train-doors.
 
 ### Template
 
