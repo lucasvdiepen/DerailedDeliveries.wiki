@@ -811,6 +811,18 @@ Jill has meeting at 14:30.
 | Joost  🟩 - Happy| Today fixed bug for trigger area fix and started working on the input/use split.
 | Piter  🟩 - Happy| Today worked on rail split implementation and applied some feedback from feature/train-doors.
 
+### 13-05-2024 15:45 🍹
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today finished host and join screen, checked prs and helped Joost a bit. happy
+| Amy    🟩 - Happy| Today worked on exit on end station. happy
+| Feline 🟩 - Happy| Today worked on textures of the station, uved and textured coal deposit box. Started working ok palate texture. happy
+| Joep   🟩 - Happy| Today worked on fire animation for the particle effect. 
+| Jill   ⬜| N/A.
+| Joost  ⬜| N/A.
+| Piter  🟩 - Happy| Today worked on rail split randomization and checked prs.
+
 ### Template
 
 ### 00-00-2024 00:00 
