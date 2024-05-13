@@ -528,7 +528,7 @@ This morning we will do the sprint planning after the standup.
 ### 13-05-2024 09:30 🧀
 
 #### General notes
-Joost called in sick, works at home.
+Joost called in sick, works at home. <br>
 Jill has meeting at 14:30.
 
 #### Standup
