@@ -525,6 +525,24 @@ This morning we will do the sprint planning after the standup.
 | Joost  🟩 - Happy| Yesterday worked on player-player hitboxes and implememnted nw shelf model. Started woking on trigger area fix. Today contine with that.
 | Piter  🟩 - Happy| Yesterday worked on implementing rail splits, today I only have to add one more. After that want to check if the whole track is smooth.
 
+### 13-05-2024 09:30 🧀
+
+#### General notes
+Joost called in sick, works at home.
+Jill has meeting at 14:30.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Last time implemented multiple characters. Today want to finish host and join screens.
+| Amy    🟩 - Happy| Last time made blockout for end stations and today want continue sketching and meyba start modeling.
+| Feline 🟩 - Happy| Last time worked on train station texture and finished rail textures. Today want to work final coal deposit box.
+| Joep   🟩 - Happy| Last time worked on table and fire flame particle effect. Today want to polish that.
+| Jill   🟩 - Happy| Last time worked on join and host screen. Today want to x button popup and end session. 
+| Joost  🟩 - Sick| Last time finished refactoring the trigger-area classes and got them working in the scene as well, I opened a pull request for that and started on splitting the logic of the Pickup and Use functionality. Today I want to continue on splitting the Pickup and Use functionality and in the meantime will be looking at any open pull request if they need a review.
+| Piter  🟩 - Happy| Last time put rail splits in the scene. Today want to start working on rail split randomisation.
+
 # Standdowns
 
 ## Sprint 1
