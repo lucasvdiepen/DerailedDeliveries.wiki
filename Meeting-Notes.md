@@ -543,6 +543,23 @@ Jill has meeting at 14:30.
 | Joost  🟩 - Sick| Last time finished refactoring the trigger-area classes and got them working in the scene as well, I opened a pull request for that and started on splitting the logic of the Pickup and Use functionality. Today I want to continue on splitting the Pickup and Use functionality and in the meantime will be looking at any open pull request if they need a review.
 | Piter  🟩 - Happy| Last time put rail splits in the scene. Today want to start working on rail split randomisation.
 
+### 14-05-2024 09:30 🌶
+
+#### General notes
+Joost called in sick, works at home.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday finished host and join, today want to check a lot of prs.
+| Amy    🟩 - Happy| Today want to work on end station exit.
+| Feline 🟩 - Happy| Yesterday worked on station texture and coal deposit box. Today want to finish station.
+| Joep   🟩 - Happy| Yesterday worked on fire effect.Today want to finish that and work on second train cabin texute fix.
+| Jill   🟩 - Happy| Yesterday worked on join and host screen. Today want to  push x input button and end session screen.
+| Joost  ⬜| 
+| Piter  🟩 - Happy| Yesterday worked on rail splits and checked prs. Today want to continue checking prs and finish last few things for the rail splits.
+
 # Standdowns
 
 ## Sprint 1
@@ -820,7 +837,7 @@ Jill has meeting at 14:30.
 | Feline 🟩 - Happy| Today worked on textures of the station, uved and textured coal deposit box. Started working ok palate texture. happy
 | Joep   🟩 - Happy| Today worked on fire animation for the particle effect. 
 | Jill   ⬜| N/A.
-| Joost  ⬜| N/A.
+| Joost  🟨 - Stressed| Today I worked on refactoring the Interactable system, started over a couple of times due to it having more complications than I expected. Applied some code feedback on pull request of hotfix/trigger-area-fix and fixed error that prevented build jobs from succeeding on feature/timer branch.
 | Piter  🟩 - Happy| Today worked on rail split randomization and checked prs.
 
 ### Template
