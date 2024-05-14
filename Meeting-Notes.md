@@ -840,6 +840,18 @@ Joost called in sick, works at home.
 | Joost  🟨 - Stressed| Today I worked on refactoring the Interactable system, started over a couple of times due to it having more complications than I expected. Applied some code feedback on pull request of hotfix/trigger-area-fix and fixed error that prevented build jobs from succeeding on feature/timer branch.
 | Piter  🟩 - Happy| Today worked on rail split randomization and checked prs.
 
+### 14-05-2024 15:31 🧊
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today checked lots of PRs and fixed merge conflicts.
+| Amy    🟩 - Happy| Today worked on uvs of the exit and did foliage research.
+| Feline 🟩 - Happy| Today worked on station prefabs and finished textures. Also finished palate texture.
+| Joep   🟩 - Happy| Today worked on fire sprite animation and fix multiple characters, adjusted side cabin texture.
+| Jill   🟩 - Happy| Today worked on scketeches for end screen. happy
+| Joost  ⬜| N/A.
+| Piter  🟩 - Happy| Today worked on rail splits implementations and checked PRs of Lucas.
+
 ### Template
 
 ### 00-00-2024 00:00 
