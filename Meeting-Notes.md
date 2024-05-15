@@ -869,6 +869,18 @@ Tomorrow we have a user test planned, we will time some time today to prepare fo
 | Joost  ⬜| N/A.
 | Piter  🟩 - Happy| Today worked on rail splits implementations and checked PRs of Lucas.
 
+### 15-05-2024 15:45 🪑
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today helped Joost with the input split feature, also did preparation with dev team for the user test.
+| Amy    🟩 - Happy| Today worked on art documentation.
+| Feline 🟨 - Happy| Today worked on art documentation also had some technical problems with Unity.
+| Joep   🟩 - Happy| Today worked on exit textures and also did art documentation.
+| Jill   🟩 - Happy| Today worked on art documentation and did some sketched for folliage.
+| Joost  🟩 - Tired| Today worked on trigger area fix, applied feedback on the timer branch and input split feature. Started working on adding damage to boxes in train.
+| Piter  🟩 - Happy| Today worked on making rail split implementation ready for review, which is almost done. Also had a meeting with the other devs for the user test tomorrow.
+
 ### Template
 
 ### 00-00-2024 00:00 
