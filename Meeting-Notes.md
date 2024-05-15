@@ -1212,3 +1212,35 @@ Tomorrow we have a user test planned, we will time some time today to prepare fo
 ### What do we want to try next sprint?
 * N/A.
 
+# User test preparations - Sprint 2 - 15/05/2024 🌉
+
+## General 
+* We are going to do multiple tests one on Thursday and one on Friday.
+* We want to test how it's played with 4 players.
+* We want to test how it's played with 2 players.
+* Would be nice to have the delivery belt textures merged before the user test.
+* Make general observations and make personal observations for things that stand out.
+* We are going to test on two laptops for the 4 player test.
+* We are going to test on one laptop for the 2 player test.
+* We are not going to place the controller input on the screen.
+* We need to reserve a meeting location for the user tests.
+* Make sure to give a bit of context at the start of the test.
+* Make sure to record one of the laptop screens.
+* Give more questions when the users give a yes or no answer. 
+
+## Roles
+* Lucas - Note taker
+* Piter - Question man
+
+## Questions we would like to ask
+* How does the train feel to control?
+* What do you think about the layout of the platform?
+* What do you think about the length of the play session?
+* Which part of the game felt the least intuitive?
+* What was your experience with the possible activities inside the train?
+
+## Test format
+* Start with small introduction/context about the game.
+* Let them play and look closely at what the users are doing/experiencing.
+* Ask questions.
+* End - ask if the users have anything else to say.
