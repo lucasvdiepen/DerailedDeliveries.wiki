@@ -1212,7 +1212,7 @@ Tomorrow we have a user test planned, we will time some time today to prepare fo
 ### What do we want to try next sprint?
 * N/A.
 
-# User test preparations - Sprint 2 - 15/05/2024 🌉
+# User test preparations - Sprint 3 - 15/05/2024 🌉
 
 ## General 
 * We are going to do multiple tests one on Thursday and one on Friday.
