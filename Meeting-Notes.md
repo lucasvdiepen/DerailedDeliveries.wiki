@@ -560,6 +560,23 @@ Joost called in sick, works at home.
 | Joost  ⬜| 
 | Piter  🟩 - Happy| Yesterday worked on rail splits and checked prs. Today want to continue checking prs and finish last few things for the rail splits.
 
+### 15-05-2024 09:30 🧃
+
+#### General notes
+Tomorrow we have a user test planned, we will time some time today to prepare for it. (for the dev peeps)
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday checked and merged lots of prs. Today want to fix some small general small bugs and edgecases. Also prepare for user test tommorow.
+| Amy    🟩 - Happy| Yesterday checked uvs exit and started folliage. Today want to work on art documentation.
+| Feline 🟩 - Happy| Yesterday finished palet textures. Today want to work on art documentation.
+| Joep   🟩 - Happy| Yesterday worked on fire sprite sheet. Today want to work on the exit "shed" texture and also work on some documentation.
+| Jill   🟩 - Happy| Yesterday worked on end session screen. Today also want to work on some art documentation.
+| Joost  🟨 - Tired| Yesterday fixed an error on the timer branch, applied feedback for the trigger area fix. Today want to work on rework. 
+| Piter  🟩 - Happy| Yesterday checked some prs and worked on the rail split implementation. Today want to prepare for the user test and make the rail split implementation ready for review. 
+
 # Standdowns
 
 ## Sprint 1
