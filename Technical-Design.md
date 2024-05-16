@@ -9,6 +9,12 @@ Player movement will work by saving a Velocity Vector2 value that is constantly 
 
 ## Player Interactions
 Player Interactions will be detected using a hitbox in front of the player. When a hitbox intersects we check if it is an Interactable and add it to the list to interact with. When we interact with an Interactable we call to the Interactable's base function that holds all functionality. Other classes with different functionality can inherit from the base class and add additional functionality. This would be needed for something like the grabbable objects.
+ * Grabbables
+    * **_Grabbables and Shelves_** <br>
+Grabbables are Interactables that can not only be interacted with but also picked up. These hold extra functionality to also be placeable in shelves. Every Grabbable can be placed in a shelf.
+ * Useable Grabbable
+    * **_Useable Grabbables and Interactable_** <br>
+Useable Grabbables are Grabbables that can be used on specific Interactable classes. These hold extra functionality to call back to the base Interact function on a Interactable but with passing itsself as a parameter and calling specific functionality. For example this is how we achieve a piece of coal (UseableGrabbable) that can be used on the train Oven (Interactable) to add fuel to the train.
 
 ## Train
 Since the train is a fairly large mechanic, the underlying technical components are divided here in this document for an easier reading experience. More general info about the train mechanic in the [functional design](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Functional-Design#train-controls).
@@ -41,4 +47,6 @@ To actually move the train along the spline track (aka the rails), the train kee
 
 
  ### -Engine
+
+
 
