@@ -21,7 +21,7 @@ Team agreed that Feline will work a little more strictly as art lead. The rest o
 | Name | Description |
 | ---- | ----------- |
 | Lucas  | Yesterday game design, today GitHub with the wiki and pipeline and putting all Unity packages into the project.
-| Amy    | Yesterday concept and styleguide, today continuing with concepting and adjusting roles.
+| Amy    | Yesterday concept and style guide, today continuing with concepting and adjusting roles.
 | Feline | Yesterday bit of concepts, today sketching and researching target audience.
 | Joep   | Yesterday game research, today more research and making concepts.
 | Jill   | Same as Joep, yesterday game research, today more research and making concepts.
@@ -76,7 +76,7 @@ Feline absent today.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  | Last time finished Player manager, today preparation for engles exam. 
+| Lucas  | Last time finished Player manager, today preparation for english exam. 
 | Amy    | N/A
 | Feline | N/A
 | Joep   | Continuing with retopo, today dutch exam preparation.
@@ -101,7 +101,7 @@ Feline absent today.
 | Feline | N/A.
 | Joep   | Yesterday retopo character and Dutch exam, today working on train appearance. 
 | Jill   | Yesterday dutch exam and train wall, today continuing with popups and map of Feline. 
-| Joost  | Yesterday I Added rotation to playermovement, today trying to solve the movement drift. 
+| Joost  | Yesterday I Added rotation to player movement, today trying to solve the movement drift. 
 | Piter  | Yesterday worked on the rail split, finishing that today. 
 
 ### 27-03-2024 09:45 🧤
@@ -119,7 +119,7 @@ Next week Tuesday and Wednesday Feline absent.
 | Feline | Last two days could not do much stuff, today test terrain work and write internship report. 
 | Joep   | Yesterday worked on front train compartment, continuing that today. 
 | Jill   | Worked on map yesterday and popups, continuing today on map and working on new (real life) cabinets at home. 
-| Joost  | Yesterday playermovement drift fix and meeting, today start working on interaction shelves. 
+| Joost  | Yesterday player movement drift fix and meeting, today start working on interaction shelves. 
 | Piter  | Yesterday meeting with customer, worked on rails splitting and train networking. Continuing with networking today. 
 
 ### 28-03-2024 09:45 🥕
@@ -134,7 +134,7 @@ Jill overslept.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  | Yesterday worked on popup mamager, pull request and design meeting, today find new task and clean up documentation. 
+| Lucas  | Yesterday worked on popup manager, pull request and design meeting, today find new task and clean up documentation. 
 | Amy    | Yesterday worked on retopo of the main character. Today adjusting the animation standard and hopefully start weightpainting. 
 | Feline | Yesterday I put map of Jill in terrain, today throwing test textures on map. 
 | Joep   | Yesterday worked on train compartment, continuing that today. 
@@ -226,9 +226,9 @@ Lucas school meeting at 11:30.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  🟩| Last time did a lot of PRs and planning and sprint review. Today merge interactabless and finish popup fix.
+| Lucas  🟩| Last time did a lot of PRs and planning and sprint review. Today merge interactables and finish popup fix.
 | Amy    🟩| Last time did planning and trello. Today animation for pickups and discuss with Joep about train model.
-| Feline 🟨| LAst time did planning and trello. Today finsish terrain and maybe start on rails.
+| Feline 🟨| LAst time did planning and trello. Today finish terrain and maybe start on rails.
 | Joep   🟨| Last time worked on train model, today working on train and texturing for train.
 | Jill   🟩| Last time planning and sprint review, Today last few things for popups and English exam.
 | Joost  | N/A.
@@ -285,7 +285,7 @@ Piter tomorrow morning absent until about 12:00.
 | Feline 🟩 - Inspired| Yesterday started working on station platforms, today continue with that and will do some work on the coal oven.
 | Joep   🟩 - Happy| Yesterday worked on the underside of the train, today will work on the second wagon (uving and texturing)
 | Jill   | N/A.
-| Joost  🟩 - Happy| Yesterday worked on belt interactable and map reaseracth, today will work on level data and generating labels for the package data.
+| Joost  🟩 - Happy| Yesterday worked on belt interactable and map research, today will work on level data and generating labels for the package data.
 | Piter  🟩 - Happy| Yesterday worked on the camera controller and added a camera shaking when the train is traveling, today will need the map blockout to be able to start working on station camera transitions.
 
 ### 12-04-2024 09:30 🎂
@@ -305,7 +305,7 @@ Piter has an appointment and arrives around 11:30.
 | Joep   🟩 - Considerate| Yesterday worked on second train cabin, today I will work on the base of the train.
 | Jill   | N/A.
 | Joost  🟩 - Happy| Yesterday worked on the generation of packages on stations and how this data is saved/modified, today I am going to continue on that system to get the packages on the correct stations and do some code cleanup
-| Piter  🟩 - Happy| Yesterday worked on the cinemachine station camera transition, today I want to implement that into the map blockout. Also will update the techical design for the train controller.
+| Piter  🟩 - Happy| Yesterday worked on the cinemachine station camera transition, today I want to implement that into the map blockout. Also will update the technical design for the train controller.
 
 ### 15-04-2024 09:30 🍫
 
@@ -353,8 +353,8 @@ Amy has an appointment in the morning, will be back approx. 11:30.
 | Lucas  🟩 - Happy| Yesterday worked on coal oven. Today want to finish object parenting.
 | Amy    🟩 - Motivated| Today I'm going to work on the scale issue with the train in unity (will do that for an hour and see how far ill get). After that I will work on fixing the rails and layout.
 | Feline 🟩 - Tired| Yesterday worked on station/oven. Today want to uv hammer and work on station utilities.
-| Joep   🟩 - Topper| Yesterday worked on texturing on train. Today want to work on chararer jacket clothing.
-| Jill   🟩 - Funny| Yesterday worked on environment textures. Today want to paint those textures on terrein.
+| Joep   🟩 - Topper| Yesterday worked on texturing on train. Today want to work on character jacket clothing.
+| Jill   🟩 - Funny| Yesterday worked on environment textures. Today want to paint those textures on terrain.
 | Joost  🟩 - Happy| Yesterday worked on minimap feature. Today want to apply code feedback and ready the pull request.
 | Piter  🟩 - Happy| Yesterday started working on the local camera zooming. Today would like to finish that to open the PR.
 
@@ -385,7 +385,7 @@ Joost called in sick.
 | Name | Description |
 | ---- | ----------- |
 | Lucas  🟩 - Happy| Yesterday worked on object parenting and gave code feedback. Today want to finish parenting and check prs.
-| Amy    🟩 - Optimisic| Yesterday worked in rail smoothness, today want to finish that.
+| Amy    🟩 - Optimistic| Yesterday worked in rail smoothness, today want to finish that.
 | Feline 🟩 - Happy| Yesterday finished hammer uvs and worked on delivery belt. Today want to continue with delivery belt and the other station utilities.
 | Joep   🟩 - Fine| Yesterday worked on texturing the third character. Today finish that and start on fourth character.
 | Jill   🟩 - Tired| Yesterday made sketches for the main screen and timer UI. Today continue with sketches for the main screen.
@@ -474,7 +474,7 @@ Today we have a sprint review at 12:00.
 | Joep   🟩 - Fine| Yesterday worked on character models and sign model from Jill. Today want to continue with that.
 | Jill   🟩 - Exited| Yesterday worked on sign with Joep. Today want to work on the powerpoint.
 | Joost  🟩 - Happy| Yesterday checked lots of PRs fixed bugs and worked on powerpoint. Today want to make demo ready and work on powerpoint.
-| Piter  🟩 - Exhilerated| Yesterday applied code feedback, filled train with shelves. Today going to disable camera transitions for sprint review and work on notes preparation and powerpoint material.
+| Piter  🟩 - Exhilarated| Yesterday applied code feedback, filled train with shelves. Today going to disable camera transitions for sprint review and work on notes preparation and powerpoint material.
 
 ### 06-05-2024 10:00 🤿
 
@@ -518,11 +518,11 @@ This morning we will do the sprint planning after the standup.
 | Name | Description |
 | ---- | ----------- |
 | Lucas  🟩 - Happy| Yesterday worked on join and host screen (finished) Today want to check lots of prs.
-| Amy    🟩 - Happy| Yesterday worked on uv table/shelf and split sinage. Start working on thumbnails for end station.
+| Amy    🟩 - Happy| Yesterday worked on uv table/shelf and split signage. Start working on thumbnails for end station.
 | Feline 🟩 - Happy| Yesterday finished coal oven texture, started working on station textering. Today continue with that.
 | Joep   🟩 - Happy| Yesterday worked on textering and smoke particle effects. Today want to start on fire/flame sprite.
 | Jill   🟩 - Happy| Yesterday worked on map and join/host screens. Today continue with that and maybe work on end session screen or environment.
-| Joost  🟩 - Happy| Yesterday worked on player-player hitboxes and implememnted nw shelf model. Started woking on trigger area fix. Today contine with that.
+| Joost  🟩 - Happy| Yesterday worked on player-player hitboxes and implemented nw shelf model. Started working on trigger area fix. Today continue with that.
 | Piter  🟩 - Happy| Yesterday worked on implementing rail splits, today I only have to add one more. After that want to check if the whole track is smooth.
 
 ### 13-05-2024 09:30 🧀
@@ -555,7 +555,7 @@ Joost called in sick, works at home.
 | Lucas  🟩 - Happy| Yesterday finished host and join, today want to check a lot of prs.
 | Amy    🟩 - Happy| Today want to work on end station exit.
 | Feline 🟩 - Happy| Yesterday worked on station texture and coal deposit box. Today want to finish station.
-| Joep   🟩 - Happy| Yesterday worked on fire effect.Today want to finish that and work on second train cabin texute fix.
+| Joep   🟩 - Happy| Yesterday worked on fire effect.Today want to finish that and work on second train cabin texture fix.
 | Jill   🟩 - Happy| Yesterday worked on join and host screen. Today want to  push x input button and end session screen.
 | Joost  ⬜| 
 | Piter  🟩 - Happy| Yesterday worked on rail splits and checked prs. Today want to continue checking prs and finish last few things for the rail splits.
@@ -569,8 +569,8 @@ Tomorrow we have a user test planned, we will time some time today to prepare fo
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  🟩 - Happy| Yesterday checked and merged lots of prs. Today want to fix some small general small bugs and edgecases. Also prepare for user test tommorow.
-| Amy    🟩 - Happy| Yesterday checked uvs exit and started folliage. Today want to work on art documentation.
+| Lucas  🟩 - Happy| Yesterday checked and merged lots of prs. Today want to fix some small general small bugs and edgecases. Also prepare for user test tomorrow.
+| Amy    🟩 - Happy| Yesterday checked uvs exit and started foliage. Today want to work on art documentation.
 | Feline 🟩 - Happy| Yesterday finished palet textures. Today want to work on art documentation.
 | Joep   🟩 - Happy| Yesterday worked on fire sprite sheet. Today want to work on the exit "shed" texture and also work on some documentation.
 | Jill   🟩 - Happy| Yesterday worked on end session screen. Today also want to work on some art documentation.
@@ -586,15 +586,15 @@ Today we have a user test planned at 13:00 with two external users.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  🟩 - Happy| Yesterday 
-| Amy    🟩 - Happy| Yesterday 
-| Feline 🟩 - Happy| Yesterday 
-| Joep   🟩 - Happy| Yesterday 
-| Jill   🟩 - Happy| Yesterday 
-| Joost  ⬜ - N/A| Yesterday 
-| Piter  🟩 - Happy| Yesterday  
+| Lucas  🟩 - Happy| Yesterday worked on US from Joost. Bug fixes and user testing.
+| Amy    🟩 - Happy| Yesterday art documentation. Today will work on foliage with Jill. And maybe continue work on art documentation.
+| Feline 🟩 - Happy| Yesterday worked on art documentation. Today want to continue working on art documentation. 
+| Joep   🟩 - Happy| Yesterday worked on exit station. Today want to improve end station texture.
+| Jill   🟩 - Happy| Yesterday worked on art documentation and made sketched for foliage. Today want to continue with that.
+| Joost  ⬜ - N/A| 
+| Piter  🟩 - Happy| Yesterday worked on rail split implementation. Today finish it and make some preparations for the user test.
 
-# Standdowns
+# Stand downs
 
 ## Sprint 1
 
@@ -614,7 +614,7 @@ Today we have a user test planned at 13:00 with two external users.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  | Finished pupup manager and checked pull requests.
+| Lucas  | Finished popup manager and checked pull requests.
 | Amy    | Retopo finished, working on weight paints.
 | Feline | Finished internship report new terrain with help of Jill.
 | Joep   | Worked on train model.
@@ -631,7 +631,7 @@ Today we have a user test planned at 13:00 with two external users.
 | Feline | Today with Lucas fix github, continue with map and joep helped testing map.         
 | Joep   | I worked on train coupes and also compartment.           
 | Jill   | Worked on map and onepage.
-| Joost  | Worked on player interactions, some small annyoung behaviour.        
+| Joost  | Worked on player interactions, some small annoying behaviour.        
 | Piter  | Networked last few mechanics of train controller / engine, did some documentation translation and applied MOSCOW to trello board.
 
 ### 02-04-2024 15:50 🌲
@@ -710,7 +710,7 @@ Today we have a user test planned at 13:00 with two external users.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  🟩 - Happy| Today applied code feedback on repair and damagable, also tried fixing the environment branch.
+| Lucas  🟩 - Happy| Today applied code feedback on repair and damageable, also tried fixing the environment branch.
 | Amy    🟩 - Tired| Today worked on idle and interact animation.
 | Feline 🟩 - Focused| Today worked on oven coal concepts.
 | Joep   🟩 - Tired| Today worked on side cabin of the train in Unity. Also some texturing.
@@ -722,7 +722,7 @@ Today we have a user test planned at 13:00 with two external users.
 
 | Name | Description |
 | ---- | ----------- |
-| Lucas  🟩 - Very happy| Today merged environment branch, box damagable fixed and almost finished coal oven.
+| Lucas  🟩 - Very happy| Today merged environment branch, box damageable fixed and almost finished coal oven.
 | Amy    🟩| N/A.
 | Feline 🟩 contempt| Today worked on coal oven model, finished uvs from stations and hammer.
 | Joep   🟩 Happy| Today worked on texturing of the side of the train. Sketched for station utilities.
