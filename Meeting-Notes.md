@@ -898,6 +898,18 @@ Today we have a user test planned at 13:00 with two external users.
 | Joost  🟩 - Tired| Today worked on trigger area fix, applied feedback on the timer branch and input split feature. Started working on adding damage to boxes in train.
 | Piter  🟩 - Happy| Today worked on making rail split implementation ready for review, which is almost done. Also had a meeting with the other devs for the user test tomorrow.
 
+### 16-05-2024 15:45 🏜 
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today worked on some small bug fixes and user test. Also did took photos. 
+| Amy    🟩 - Happy| Today worked on foliage, took photo. 
+| Feline 🟩 - Happy| Today pushed new station textures and drop off boxes. Put the lantern in my own unity scene. Took photo.
+| Joep   🟩 - Happy| Today took photo and spectated user test and worked on side cabin floor.
+| Jill   🟩 - Happy| Today worked on billboarding and made some more sketches for foliage.
+| Joost  ⬜ - N/A| 
+| Piter  🟩 - Happy| Today made rail split implementation ready for review, did user test and took photo. 
+
 ### Template
 
 ### 00-00-2024 00:00 
