@@ -577,6 +577,23 @@ Tomorrow we have a user test planned, we will time some time today to prepare fo
 | Joost  🟨 - Tired| Yesterday fixed an error on the timer branch, applied feedback for the trigger area fix. Today want to work on rework. 
 | Piter  🟩 - Happy| Yesterday checked some prs and worked on the rail split implementation. Today want to prepare for the user test and make the rail split implementation ready for review. 
 
+### 16-05-2024 09:30 🌞
+
+#### General notes
+Today we have a user test planned at 13:00 with two external users.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday 
+| Amy    🟩 - Happy| Yesterday 
+| Feline 🟩 - Happy| Yesterday 
+| Joep   🟩 - Happy| Yesterday 
+| Jill   🟩 - Happy| Yesterday 
+| Joost  ⬜ - N/A| Yesterday 
+| Piter  🟩 - Happy| Yesterday  
+
 # Standdowns
 
 ## Sprint 1
