@@ -27,7 +27,7 @@ Since the train is a fairly large mechanic, the underlying technical components 
      * **_Rail tracks_** <br>
 The train needs rails to ride along. We use [Unity Splines Tool](https://docs.unity3d.com/Packages/com.unity.splines@2.5/manual/index.html) package to easily draw a path for the rails to be instantiated on. We use the splines built-in component [`SplineInstantiate`](https://docs.unity3d.com/Packages/com.unity.splines@2.5/manual/instantiate-component.html) which automatically takes care of the rotation, scale, and placement of each rail segment. Using this spline tool we can build level layouts very fast and easily. 
 
-<img src="../Images/TechnicalDesign/spline_manager.gif" width="600" height="250">
+<img src="/Images/TechnicalDesign/spline_manager.gif" width="600" height="250">
 
 *
      * **_Rail splits_** <br>
@@ -37,7 +37,7 @@ The train needs to be able to switch between different rail tracks when it encou
      * **_Wagons_** <br>
 The train consists of multiple wagons. We have to control the rotation and position of each wagon separately to make sure all wagons are traveling correctly after each other. A spacing value between wagons called `_wagonSpacing` is used to maintain a predefined amount of space between wagons when moving the whole train. We also have an `_wagonFollowDistance` value, which adds an overall position offset to all wagons, except the front wagon (this is used because the front wagon is way smaller than the other following wagon, this messes up the `_wagonSpacing`.
 
-![train_wagons](../Images/TechnicalDesign/train.gif)
+![train_wagons](/Images/TechnicalDesign/train.gif)
 
 * 
      * **_Networking_** <br>
