@@ -926,6 +926,18 @@ Today we have a user test planned at 13:00 with two external users.
 | Joost  ⬜ - N/A| 
 | Piter  🟩 - Happy| Today made rail split implementation ready for review, did user test and took photo. 
 
+### 00-00-2024 00:00 🥭
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today did PR reviews and finished user test documentation. 
+| Amy    🟩 - Frustrated| Today checked PRs and worked on foliage trees.
+| Feline 🟩 - Happy| Today worked on a bunch of small art prs to be merged. Also textured the packages and started on the skybox.
+| Joep   🟩 - Happy| Today worked on the bridge and drop off box.
+| Jill   ⬜ - N/A| 
+| Joost  🟩 - Tired| Today checked lots of prs and merged stuff and applied code feedback from my prs.
+| Piter  🟥 - Happy| Today fixed train doors bug and made it easier to park train. Unfortunately little past my hours but work is going as planned. 
+
 ### Template
 
 ### 00-00-2024 00:00 
@@ -1301,3 +1313,18 @@ Today we have a user test planned at 13:00 with two external users.
 * Let them play and look closely at what the users are doing/experiencing.
 * Ask questions.
 * End - ask if the users have anything else to say.
+
+# User test 2 preparations - Sprint 3 - 17/05/2024 🥙
+
+## General
+* Our goal is to test intuitivity again but with more users (two to four players). And to test the game values/balancing (coal fuel, train damageable intervals, train braking etc.)
+
+* Button color hotfix needs to be merged.
+* Train braking fix needs to be merged.
+ 
+## Roles
+
+## Questions we would like to ask
+
+## Test format
+
