@@ -50,3 +50,24 @@
 * Player can transfer from train to platform at the coupling piece
 * It was a very enjoyable game
 * Game has no ending
+
+### Questions
+
+* How do the train controls feel?
+  * Make the forward button green.
+  * Driving is clear. Sometimes it is not clear what button to press.
+* What do you think about the layout of the platform?
+  * It is clear that delivering is left and pickup is right. Maybe randomizing that is nice. The train station label position is not good, maybe moving it behind the train would help.
+  * Where you can walk is clear. The pallets need to be more clear.
+* What do you think about the length of the play session?
+  * A bit long. Not much to do inside the train.
+  * Perfect length.
+* Which part of the game felt the least intuitive?
+  * Arriving at a platform.
+  * When at a steep part the train should go faster or slowing according to the direction.
+* What was your experience with the possible activities inside the train?
+  * It worked great. Sometimes it is hard to where the problem is.
+  * Good, but I can't see the popups in front when I'm in the back.
+* Are the popups clear?
+  * Setting popups on a higher layer would make it better.
+  * Yes, there is a clear difference between in urgence between red and blue.
