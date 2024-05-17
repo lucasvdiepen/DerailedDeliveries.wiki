@@ -54,7 +54,7 @@
 ### Questions
 
 * How do the train controls feel?
-  * Make the forward button green.
+  * Good. Make the forward button green.
   * Driving is clear. Sometimes it is not clear what button to press.
 * What do you think about the layout of the platform?
   * It is clear that delivering is left and pickup is right. Maybe randomizing that is nice. The train station label position is not good, maybe moving it behind the train would help.
@@ -71,3 +71,10 @@
 * Are the popups clear?
   * Setting popups on a higher layer would make it better.
   * Yes, there is a clear difference between in urgence between red and blue.
+
+## Conclusion
+
+* Opening doors and parking the train needs to be fixed.
+* Playing the game with 2 players is a bit boring.
+* Transfering from train to platform needs to be fixed.
+* It is not clear when doors open and close. This needs to be fixed.
