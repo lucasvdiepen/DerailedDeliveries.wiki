@@ -594,6 +594,22 @@ Today we have a user test planned at 13:00 with two external users.
 | Joost  ⬜ - N/A| 
 | Piter  🟩 - Happy| Yesterday worked on rail split implementation. Today finish it and make some preparations for the user test.
 
+### 17-05-2024 09:30 🌠
+
+#### General notes
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday did user test, today want to process user test data and check prs.
+| Amy    🟩 - Happy| Yesterday worked on foliage tree. Today want to smooth out rails and the platforms.
+| Feline 🟩 - Happy| Yesterday finished station and rails textures. Today want to work on package texture and the skybox.
+| Joep   🟩 - Happy| Yesterday worked on sound effects, today bridge.
+| Jill   🟩 - Happy| Yesterday worked on small foliage. Today want to work on poster and art documentation.
+| Joost  🟧 - Happy| Yesterday worked on Dutch exam and checked prs. Today want to check prs and merge open branched.
+| Piter  🟩 - Happy| Yesterday worked on user test and made rail split implementation ready for review. Today already fixed doors not opening in build and start working on improving neutral breaking.
+
 # Stand downs
 
 ## Sprint 1
