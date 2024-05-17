@@ -16,7 +16,7 @@
 | Experience with games? | Yes, many different genres |
 | Has played the game before? | No |
 
-#### Observations
+#### Individual observations
 
 * Walls between cabins are not clear enough.
 * The steam looks nice.
@@ -32,7 +32,7 @@
 | Experience with games? | Yes, especially RPG games |
 | Has played the game before? | No |
 
-#### Observations
+#### Individual observations
 
 * It needs to be more clear that doors open when you arrive at a station.
 * Player can't move correctly when at a turn or a steep part.
