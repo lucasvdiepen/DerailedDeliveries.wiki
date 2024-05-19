@@ -53,7 +53,7 @@ And should be ordered according to this [Folder Structure](https://github.com/lu
 ### Textures
 For creating textures, sprites and UI we use [Photoshop](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Software).
 * PNG file format.
-* Maximum texture size is 512px in width and 512px in height.
+* Maximum texture size is 1024px in width and 1024px in height.
 * Minimum DPI is 72.
 
 ### Models
@@ -64,14 +64,14 @@ For creating models we use [Blender](https://github.com/lucasvdiepen/DerailedDel
 
 ### 2D Animations
 For creating 2D animations we use [Animate](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Software).
-* Canvas size is 512x512 pixels.
-* Framerate is 30 fps.
+* Canvas size is 1024x1024 pixels.
+* Framerate is 24 fps.
 * Exported as sprite sequences.
 
 ### 3D Animations
 For creating 3D animations we use [Blender](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Software).
 * Use control rig (with inverse kinematics if necessary).
-* Framerate is 30 fps.
+* Framerate is 24 fps.
 * Exported as fbx then seperate the mesh and animation clips in Unity.
 
 ## Builds
