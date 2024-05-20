@@ -49,11 +49,13 @@ The train needs rails to ride along. We use [Unity Splines Tool](https://docs.un
 The train needs to be able to switch between different rail tracks when it encounters a rail split in order to choose a new path. These different connected paths also need to be reversible from any point. Internally we keep track of **_two_** different types of rail split which we have defined as:
        
         *    **Branch splits** 
-        *    **Funnel splits**
-
-**Branch splits** splits takes a main track and branches it off into two different splits. Whereas **Funnel splits** takes two different splits and merges them into a single main track. As show here below in in the basic example image.
+        *    **Funnel splits**<br>
+<br>**Branch splits** splits takes a main track and branches it off into two different splits. Whereas **Funnel splits** takes two different splits and merges them into a single main track. As show here below in in the basic example image.
 
 <img src="./Images/TechnicalDesign/RailSplitExample.png">
+
+*
+    * The train makes use of a rail split when the `DistanceAlongSpline` value exceeds 1, which means the train is at the end of its current spline. An internal counter called `_currentRailSplitID` gets incremented and keeps track of the ID of the current rail split. Which we can use to determine what type the current rail split is. 
 
 ## Level Tracker
 The Level Tracker keeps track of the points everytime a package gets delivered; the delivery belt processes the package and sends the data to the LevelTracker and the LevelTracker checks if it is the correct destination and based on that adds or subtracts points to the score.
