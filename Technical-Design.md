@@ -36,6 +36,8 @@ The train needs to be able to switch between different rail tracks when it encou
         *    **Branch splits** 
         *    **Funnel splits**
 
+**Branch splits** splits takes a main track and branches it off into two different splits. Whereas **Funnel splits** takes two different splits and merges them into a single main track. As show here below in in the basic example image.
+
 <img src="./Images/TechnicalDesign/RailSplitExample.png">
 
 
