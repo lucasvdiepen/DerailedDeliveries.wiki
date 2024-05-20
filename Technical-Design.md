@@ -31,7 +31,13 @@ The train needs rails to ride along. We use [Unity Splines Tool](https://docs.un
 
 *
      * **_Rail splits_** <br>
-The train needs to be able to switch between different rail tracks when it encounters a rail split to choose a new path. These different connected paths also need to be reversible from any point.
+The train needs to be able to switch between different rail tracks when it encounters a rail split in order to choose a new path. These different connected paths also need to be reversible from any point. Internally we keep track of **_two_** different types of rail split which we have defined as:
+       
+        *    **Branch splits** 
+        *    **Funnel splits**
+
+<img src="./Images/TechnicalDesign/RailSplitExample.png">
+
 
  * Controller <br>
      * **_Wagons_** <br>
