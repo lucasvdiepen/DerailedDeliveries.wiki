@@ -13,7 +13,7 @@ Players use the train vehicle to transport themselves and their collected packag
 
 Each gear has an assigned acceleration value to make the train go faster or slower. At the highest gear the speed of the train will eventually balance out against a configurable friction value to make sure the train will not accelerate forever.
 
-The train can also switch from tracks at a rail split. Some splits will be randomly marked as "bad splits". When the train goes on one of these "bad splits" all possible [damageables](Damageables) inside the train will take extra damage and the camera will shake more intensely.
+The train can also switch from tracks at a rail split. Some splits will be randomly marked as "bad splits". When the train goes on one of these "bad splits" all possible [damageables](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Functional-Design#damageables) inside the train will take extra damage and the camera will shake more intensely.
 
 Players have the ability to control the train using the in-game control panel in the front train cabin. The control panel consists of two buttons and a lever that all can interact with to control the train.
 
