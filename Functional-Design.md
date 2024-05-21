@@ -107,3 +107,6 @@ All popups in the game are:
 * A button interact popup
 * X button use popup
 * Doors open/close popup
+
+## PlayerMovement
+The **PlayerMovement** consists only of the input of the player's joystick. The input will be passed along to the **PlayerMovement** and updates every networking Tick.
