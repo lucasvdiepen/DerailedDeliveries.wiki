@@ -1,53 +1,109 @@
 This is the functional design for game mechanics of Derailed Deliveries.
 
-* [Player Controls](#player-controls)
-* [Interactables](#interactables)
-* [Freezing](#freezing)
-* [Train Layout](#train-layout)
+## StateMachine
+The StateMachine is responsible for switching to states, going back states and enabling and disabling corresponding UI. States can also be a child of another state. By doing that, the parent state will still be enabled and have all the corresponding UI enabled. This is useful for when you want to add additional UI to the parent state.
 
-## Player Controls
-The user can control their character with some simple input actions using a gamepad controller. We want to keep the number of input actions low to make sure it's easy and intuitive to move a player. That's why there are only two different input actions used for gameplay.
-* Both joysticks allow the character to move horizontally.
-* The south or west button on the gamepad (Xbox A and X button, Playstation X and square button) is used to interact with the different interactables.
+### States
+All states in the game are:
+•	Main Menu State
+•	Game State
+•	Score State
+•	Lobby State
+•	Join State (child of Lobby State)
+•	Host State (child of Lobby State)
 
+## Player Manager
+The player manager keeps track of all players in the session and spawns new players when requested. The maximum number of players in a session is 6. A random available player character model will be picked when spawning. Players can never get the same character model.
 
-## Interactables
-* [Train Coal Oven](#train-coal-oven)
-* [Train Controls](#train-controls)
-* [Window Shutters](#window-shutters)
-* [Boxes and Shelves](#boxes-and-shelves)
-* [Stool](#stool)
+## Object Parenting System
+The object parenting system is keeping track of where objects should be parented to. For example, when the player is inside the train the player should be parented to the train, so it moves accordingly. The train has 3 different parenting objects, since it has 3 cabins which move and rotate individually. This system is also used when placing grabbables down.
 
-### Train Coal Oven
-The coal oven of the train powers the train and keeps it warm. The oven needs to be replenished in order for the train to keep moving and to avoid the train [Freezing](#freezing). For example in [BronzeBeard's Tavern](https://store.steampowered.com/app/2422870/Bronzebeards_Tavern/) where the tavern is powered and needs to be replenished or the power will cut. The coal that is used to replenish the oven can be found in either one of the storage carriage's meaning player's will have to move back and forth to replenish the oven fully.
+## Input Parsers
 
-![BronzeBeards Tavern inspiration](https://media.rawg.io/media/resize/1280/-/screenshots/f3c/f3c2c954bbbd69a64a04881ff1ba2d72.jpg)
+### Player Input Parser
+The player input parser keeps track of the input the player sends in game.
 
-### Train Controls
-The train controls consists of 3 levers; from left to right 1 for backwards throttle(vertically placed), 1 for steering(horizontally placed), 1 for forwards throttle. The 2 levers are for adding throttle forward and backward, much like the controls for train in [Rust](https://store.steampowered.com/app/252490/Rust/). All throttle levers are holding interact to add throttle and the steering lever is a toggle lever. When adding throttle forwards it is not changed unless the backwards lever is held to reduce throttle. When there is no throttle and the backwards lever is held it will add throttle to go backwards. This will all be visualised on a small UI either on screen or next to the train inputs.
+This includes:
+* Moving (left joystick)
+* Interact (A button)
+* Use (X button)
 
-![Rust Train](https://media.discordapp.net/attachments/1219565954254639175/1219578757208215622/image.png?ex=660bd03a&is=65f95b3a&hm=3e09d501612afb42e540d4dcc9a3e7af71ccfd8c5ae777651193b239a43a5d80&=&format=webp&quality=lossless&width=507&height=350)
+### Player Lobby Input Parser
+The player lobby input parser keeps track of the input the player sends during the lobby state.
 
-### Window Shutters
-The train carriage have wooden window shutters, these can be opened and closed by a player and can accidentally open when driving on unstable terrain or by pure chance. When a Shutter is open it will cool down the carriage and start [Freezing](#freezing).
+This includes:
+* Any button to join the game
+* Leave (B button)
 
-![Old Wooden Shutters Reference](https://i.pinimg.com/736x/8d/8f/54/8d8f54dcbe127e51a3a0de0f63238c5f.jpg)
+When the input device is disconnected, the player will automatically be removed from the session. This will only happen during the lobby state, not during the game state.
 
-### Boxes and shelves
-Boxes can be picked up by a player using the interact button, the box will snap into the player's hands and can be put back down by pressing the interact button once more. When a player is holding a box they can not interact with other interactables. When a player is holding a box and stands infront of a shelf they can drop the box and it will snap into the bottom shelf, when that spot is taken it will snap on the top shelf.
+## Coal Oven
+The coal oven must be enabled to be able to drive the train.
 
-### Stool
-A stool can be used to get a box from the top shelf. Player's are able to pick them up like a box by interacting and placing them. Walking against a stool will cause the player to step up on the stool facing the angle they walked from. Taking inspiration from Last Train Outta' Wormtown's take on the Stool.
+The oven has 100 health which decreases 1 per second only when the train is moving. When the health reaches 0 the oven will be disabled, and the train will slowly stop moving.
 
-![Last Train Outta' Wormtown Stool](https://static.wikia.nocookie.net/lasttrainouttawormtown/images/5/50/Stool.png/revision/latest?cb=20230719052847)
+To keep the oven enabled players have to insert coal. When inserting coal, the amount of coal in the oven is increased by 10 and can hold a maximum of 100 coal. The coal burns at 0 coal per second when idle. The burn rate increases by 0.25 each gear.
 
-## Freezing
-When the oven isn't running or the shutters aren't closed, the carriages start to cool down and freeze. If there are more shutters open the process speeds up meaning factors stack. This will eventually effect a player's controls and make the floor slippery. We take inspiration from Minecraft where a player's movement control on ice is reduced but not gone, aiming for an annoying/hindering effect while still technically being able to get tasks done.
+Coal can be picked up from the coal pile when in interactable reach. The player can not pick up coal when holding another item.
 
-![MinecraftIceBehaviour](https://github.com/lucasvdiepen/DerailedDeliveries/assets/69904873/9b852c9b-7e0b-49c2-aff4-31b29dfb838b)
+To enable the oven the player has to be in interactable reach and use the Use button. The oven can only be enabled when it contains more than 0 coal, has more than 0 health and the player does not hold any items.
 
-All rights reserved to [Microsoft](https://www.microsoft.com/). Only used for inspiration.
+Popups:
+* Coal amount bar popup (only visible when player is in reach)
+* Coal popup (only visible when the oven is low on coal)
+* Repair popup (only visible when the oven needs to be repaired)
+* Match popup (only visible when the oven is disabled and needs to be enabled)
 
-## Train Layout
-The train has 1 control room and 2 compartments. Inside the control room there are controls for moving the train and the coal oven to power the train. Inside the compartements there are interactables like the shelf, map, doors, stool and coal. This is a sketch of the side view and a top down view:
-![20240319_132338](https://github.com/lucasvdiepen/DerailedDeliveries/assets/49072755/b5e59644-83e3-4358-af38-1b0f63cb9de0)
+## Damage and Repair System
+
+### Damageables
+Damageables have configurable health and can be set up to allow negative health. We have 3 types of damageables:
+* Damageable
+  * This is the most basic and only holds the health value and has basic taking damage logic.
+* Train Damageable
+  * This is responsible for decreasing health when the train is moving at a configurable damge interval.
+* Box Damageable
+  * This includes custom functionality for the box package. This can only take damage when it is a child of the train.
+
+### Repairables
+All interactables can add functionality for making it repairable. When repairing a damageable the health is reset to the initial amount. When repairing a train damageable the damage interval is also reset.
+
+All repairables also have a repair popup. The popup has two stages:
+* Low health (blue color) (needs to be repaired soon)
+* Critical low health (red color) (needs to be repaired immediately)
+
+If the player does not repair in time, there will be a penalty which can be defined for each repairable individually.
+
+All repairables in the game are:
+* Shelf
+* Coal Oven
+
+## Hammer
+The player can only repair repairables when the hammer is grabbed. There is only one hammer inside the train. The player can use the hammer by being in interactable reach with a repairable interactable and using the Use button. The hammer can never leave the train. If the player moves outside of the train with the hammer, the hammer is teleported back to its original position.
+
+## Basic Button
+The basic button can be used to easily add new UI button functionality. The basic button handles all logic needed for buttons.
+ 
+## Trigger Area
+The trigger area can be used to detect collisions with other colliders. You can specify what class is required to be on the colliding object.
+
+For example, this system is used for the player popup trigger activator. Popups will look in their range for any colliding objects with a player class. If a player is in reach the popup will be enabled.
+
+## Lobby
+The lobby state is where players can host or join a session. Players can host a session over LAN. And players can join a session over LAN. This means multiple devices can be used to join in one session when on the same network.
+
+Only the host can decide when to start the session.
+
+Input devices can only be connected during the lobby state. It does not matter how many input devices are connected to a single device in the session. The limit of input devices is 6 per session. When the game has started no new input devices can connect.
+
+## Popup System
+All popups have basic functionality such as a fade in and a fade out. In addition to that popups can also hover up and down. Lastly all popups rotate towards the camera, so that it is always visible. This is all configurable in the editor.
+
+All popups in the game are:
+* Coal popup
+* Coal amount bar popup
+* Match popup
+* Repair popup
+* A button interact popup
+* X button use popup
+* Doors open/close popup
