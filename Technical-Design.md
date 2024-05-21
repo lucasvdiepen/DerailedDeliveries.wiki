@@ -15,10 +15,9 @@ The **PlayerMovement** works by listening to the event ```OnMove``` of the **Pla
 ## Player Interactions
 Each player has a ```Interactor``` script on the player that uses a ```Physics.OverlapSphere()``` to retrieve ```Interactable```s infront of it when trying to interact. The ```Interactor``` can send a ```Interact(Interactor interactor)``` request to the ```Interactable```. Each ```Interactable``` can have their own implementation of the method.
  * Grabbables
-    * **Grabbables and Shelves** <br>
-Grabbables are Interactables that can not only be interacted with but also picked up. These hold extra functionality to also be placeable in shelves. Every Grabbable can be placed in a shelf.
- * Useable Grabbable
-    * **Useable Grabbables and Interactable** <br>
+    * **Grabbable and Shelves** <br>
+**Grabbable**s are **Interactable**s that can be grabbed, these can be put into **ShelfInteractable**s. This is also the base class for **UseableGrabbable**s that are able to be used on other **Interactable**.
+    * **UseableGrabbables and Interactable** <br>
 Useable Grabbables are Grabbables that can be used on specific Interactable classes. These hold extra functionality to call back to the base Interact function on a Interactable but with passing itsself as a parameter and calling specific functionality. For example this is how we achieve a piece of coal (_UseableGrabbable_) that can be used on the train Oven (_Interactable_) to add fuel to the train.
 
 ## Train
