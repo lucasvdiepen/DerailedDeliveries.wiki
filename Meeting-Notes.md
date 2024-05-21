@@ -610,6 +610,23 @@ Today we have a user test planned at 13:00 with two external users.
 | Joost  🟧 - Happy| Yesterday worked on Dutch exam and checked prs. Today want to check prs and merge open branched.
 | Piter  🟩 - Happy| Yesterday worked on user test and made rail split implementation ready for review. Today already fixed doors not opening in build and start working on improving neutral breaking.
 
+### 21-05-2024 09:33 🥩
+
+#### General notes
+This will be the final week to work on this project.
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Last time worked on end session screen. Today want to prepare for usertest. Also debriefing user test.
+| Amy    🟩 - Happy| Last time worked on foliage and did documentation. Today want to finish and polish tree foliage and some more documentation.
+| Feline 🟩 - Happy| Last time worked on skybox and package texture. Today want to continue working on art documentation.
+| Joep   🟩 - Happy| Last time worked on bridge and today  with that.
+| Jill   🟩 - Happy| Last time door popups and end session screen. Today work on end session screen.
+| Joost  🟧 - Happy| Last time worked on multiple PRs. Today want to continue with that and prepare user test.
+| Piter  🟩 - Happy| Last time worked on train parking, little bit of documentation and made rail split smooth. Today want to prepare usertest and fix merge conflicts with rail split implementation. 
+
 # Stand downs
 
 ## Sprint 1
@@ -763,7 +780,7 @@ Today we have a user test planned at 13:00 with two external users.
 | Name | Description |
 | ---- | ----------- |
 | Lucas  🟩 - Happy| Today finished coal oven and started parenting players to the train.
-| Amy    🟨 - Streched| Today worked on map layout, helped Jill with the setup for textures. Also table model.
+| Amy    🟨 - Stretched| Today worked on map layout, helped Jill with the setup for textures. Also table model.
 | Feline ⬜| N/A.
 | Joep   🟩 - Decent| Worked on character textures, also did some fixes for underside of the train.
 | Jill   🟩 - Tired| Today worked on textures and put them in Unity.
@@ -1317,14 +1334,20 @@ Today we have a user test planned at 13:00 with two external users.
 # User test 2 preparations - Sprint 3 - 17/05/2024 🥙
 
 ## General
-* Our goal is to test intuitivity again but with more users (two to four players). And to test the game values/balancing (coal fuel, train damageable intervals, train braking etc.)
+* Our goal is to test intuitivity again but with more users (two to four players). And to test the game values/balancing (coal fuel, train damageable intervals, train braking etc.) Also check if feedback from previous user test is applied.
 
-* Button color hotfix needs to be merged.
-* Train braking fix needs to be merged.
+* Button color hotfix needs to be merged for test.
+* Train braking fix needs to be merged for test.
+* Test input split feature.
  
 ## Roles
+* Lucas and Joost both ask questions to two players each and help Piter for any missing important notes.
+* Piter takes the notes and helps with questions.
 
-## Questions we would like to ask
+## Questions we would like to ask.
+* How does the train controls feel?
+* How was you experience with parking the train.
 
 ## Test format
+* Same as previous test.
 
