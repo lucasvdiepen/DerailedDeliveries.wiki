@@ -116,3 +116,6 @@ The Interactable system works with a base class that can be extended upon and gi
 
 ## LevelTracker
 The **LevelTracker** generates all the packages on the stations and sets the labels on them and the **TrainStation**s. This is done based on settings that are set beforehand and can be changed to suit a level. When a player delivers a package the **LevelTracker** checks if it is the correct destination and adds the points or penalty based on if it was the correct destination. The points that are added consists of a settable bonus or a settable penalty. If it was the correct destination the Health of the package is also added to the total score of the players.
+
+## Timer
+The **Timer** starts as soon as the level starts and will keep counting down. When the players arrive at a **TrainStation** that hasn't been visited before they get a bonus amount of time that is set before hand. When the timer is under a settable threshold of 2 minutes the game enters **Chaos Mode**. The repairables get damaged faster and fuel runs out quicker. They will exit **Chaos Mode** when they are above the threshold by getting a time bonus from a **TrainStation**. If time runs out, the players fail and they are sent to the score screen.
