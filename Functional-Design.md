@@ -1,5 +1,26 @@
 This is the functional design for game mechanics of Derailed Deliveries.
 
+## Train
+Players use the train vehicle to transport themselves and their collected packages from station to station. The train can move forward and backward using seven different gear levels. These gears consist of:
+
+* High
+* Medium
+* Low
+* Neutral
+* Low_Reversed
+* Medium_Reversed
+* High_Reversed
+
+Each gear has an assigned acceleration value to make the train go faster or slower. At the highest gear the speed of the train will eventually balance out against a configurable friction value to make sure the train will not accelerate forever.
+
+The train can also switch from tracks at a rail split. Some splits will be randomly marked as "bad splits". When the train goes on one of these "bad splits" all possible [damageables](Damageables) inside the train will take extra damage and the camera will shake more intensely.
+
+Players have the ability to control the train using the in-game control panel in the front train cabin. The control panel consists of two buttons and a lever that all can interact with to control the train.
+
+* Left button puts the train in a lower gear.
+* Right button puts the train in a higher gear.
+* Middle switch to choose the next rail split direction.
+
 ## StateMachine
 The StateMachine is responsible for switching to states, going back states and enabling and disabling corresponding UI. States can also be a child of another state. By doing that, the parent state will still be enabled and have all the corresponding UI enabled. This is useful for when you want to add additional UI to the parent state.
 
