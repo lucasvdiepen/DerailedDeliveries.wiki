@@ -10,7 +10,7 @@ This is the technical design for the game mechanics of Derailed Deliveries.
   * [Timer](#timer)
 
 ## Player Movement
-Player movement will work by saving a Velocity Vector2 value that is constantly applied to the player's RigidBody. The PlayerMovement will listen to the InputParser and keep the Velocity value up to date using the InputParser's Joystick input.
+The **PlayerMovement** works by listening to the event ```OnMove``` of the **PlayerInputParser**. The Vector2 ```_playerInput``` get's updated when the **PlayerInputParser** invokes the event ```OnMove```. The **PlayerMovement** updates the movement of the player's velocity every ```OnTick``` of the **TimeManager**.
 
 ## Player Interactions
 Each player has a ```Interactor``` script on the player that uses a ```Physics.OverlapSphere()``` to retrieve ```Interactable```s infront of it when trying to interact. The ```Interactor``` can send a ```Interact(Interactor interactor)``` request to the ```Interactable```. Each ```Interactable``` can have their own implementation of the method.
