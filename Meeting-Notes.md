@@ -1347,6 +1347,8 @@ This will be the final week to work on this project.
 ## Questions we would like to ask.
 * How does the train controls feel?
 * How was you experience with parking the train.
+* What do you think about the length of the play session?
+* What was your experience with the possible activities inside the train?
 
 ## Test format
 * Same as previous test.
