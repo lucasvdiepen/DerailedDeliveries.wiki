@@ -13,7 +13,7 @@ This is the technical design for the game mechanics of Derailed Deliveries.
 Player movement will work by saving a Velocity Vector2 value that is constantly applied to the player's RigidBody. The PlayerMovement will listen to the InputParser and keep the Velocity value up to date using the InputParser's Joystick input.
 
 ## Player Interactions
-Player Interactions will be detected using a hitbox in front of the player. When a hitbox intersects we check if it is an Interactable and add it to the list to interact with. When we interact with an Interactable we call to the Interactable's base function that holds all functionality. Other classes with different functionality can inherit from the base class and add additional functionality. This would be needed for something like the grabbable objects.
+Each player has a ```Interactor``` script on the player that uses a ```Physics.OverlapSphere()``` to retrieve ```Interactable```s infront of it when trying to interact. The ```Interactor``` can send a ```Interact(Interactor interactor)``` request to the ```Interactable```. Each ```Interactable``` can have their own implementation of the method.
  * Grabbables
     * **Grabbables and Shelves** <br>
 Grabbables are Interactables that can not only be interacted with but also picked up. These hold extra functionality to also be placeable in shelves. Every Grabbable can be placed in a shelf.
