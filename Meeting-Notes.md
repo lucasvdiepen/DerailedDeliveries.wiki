@@ -955,6 +955,18 @@ This will be the final week to work on this project.
 | Joost  🟩 - Tired| Today checked lots of prs and merged stuff and applied code feedback from my prs.
 | Piter  🟥 - Happy| Today fixed train doors bug and made it easier to park train. Unfortunately little past my hours but work is going as planned. 
 
+### 21-05-2024 15:45 💭
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today fixed some small bugs and did usertest.
+| Amy    🟩 - Happy| Today worked on rail split smoothness and documentation. And helped search for usertest room. happ
+| Feline 🟩 - Happy| Today worked on skybox, finished package and applied new shader on objects. happt
+| Joep   🟩 - Happy| Today worked on train wheel animations and texturing. happy.
+| Jill   🟩 - Happy| Today worked on end session screen and poster. happy
+| Joost  🟥 - Happy| Today wrote some dociemation and did usertest. Also started working on map. tired.
+| Piter  🟥 - Happy| Today did usertest and lots of documentation for it.
+
 ### Template
 
 ### 00-00-2024 00:00 
