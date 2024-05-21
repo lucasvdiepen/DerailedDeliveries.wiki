@@ -70,7 +70,7 @@ When the players use their Package on a **DeliveryBelt** the Package will be ani
 Players will loop back around to the starting station and can finish the game by interacting with headquarters. This will despawn their character and when every player has done so they will see their end score. They beat the level when they have 60% of the total achievable points.
 
 ## Timer
-The timer times the players from the moment they start their match. When starting they get a certain amount of time to get going and move to the next station. When they arrive at a new station they can get an extra 3 minutes for each unique new station they arrive at. When the timer reaches 2 minutes the players enter **chaos mode**. This means that Damageables get damaged faster and fuel runs out quicker, giving the players less time to think. Chaos mode does not run out even if the players get a bonus again.
+The timer starts as soon as the game has entered the ```GameState```. The timer listens to ```TrainStationController```'s event ```OnParkStateChanged```. When the state ```Parked``` true the the list ```_arrivedStations``` gets checked for this station's ```_stationID```. If this ```_stationID``` is not in ```_arrivedStations``` the timer get's the ```_stationArrivalTimeBonus``` added to the timer and the ```_stationID``` get's added to the ```_arrivedStations```.
 
  ### -Engine
 
