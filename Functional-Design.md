@@ -5,12 +5,12 @@ The StateMachine is responsible for switching to states, going back states and e
 
 ### States
 All states in the game are:
-•	Main Menu State
-•	Game State
-•	Score State
-•	Lobby State
-•	Join State (child of Lobby State)
-•	Host State (child of Lobby State)
+* Main Menu State
+* Game State
+* Score State
+* Lobby State
+* Join State (child of Lobby State)
+* Host State (child of Lobby State)
 
 ## Player Manager
 The player manager keeps track of all players in the session and spawns new players when requested. The maximum number of players in a session is 6. A random available player character model will be picked when spawning. Players can never get the same character model.
