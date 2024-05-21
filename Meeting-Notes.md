@@ -1345,10 +1345,14 @@ This will be the final week to work on this project.
 * Piter takes the notes and helps with questions.
 
 ## Questions we would like to ask.
-* How does the train controls feel?
-* How was you experience with parking the train.
+* How does the train feel to control?
+* What do you think about the layout of the platform?
 * What do you think about the length of the play session?
+* Which part of the game felt the least intuitive?
+* Was there something you expected to to work differently?
 * What was your experience with the possible activities inside the train?
+* How was your experience with filling up the coal oven? (Burn rate)
+* How was your experience with the camera behaviour?
 
 ## Test format
 * Same as previous test.
