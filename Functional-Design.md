@@ -112,4 +112,7 @@ All popups in the game are:
 The **PlayerMovement** consists only of the input of the player's joystick. The input will be passed along to the **PlayerMovement** and updates every networking Tick.
 
 ## Interactable System
-The Interactable system works with a base class that can be extended upon and given different functionality based on what the **Interactable** is supposed to represent. Interactables have a variant that is **Grabbable** and **UseableGrabbable**. The **Grabbable** can of course be grabbed and the **UseableGrabbable** can be used on other **Interactable**s based on if this is set in the class.
+The Interactable system works with a base class that can be extended upon and given different functionality based on what the **Interactable** is supposed to represent. **Interactable**s have a variant that is **Grabbable** and **UseableGrabbable**. The **Grabbable** can of course be grabbed and the **UseableGrabbable** can be used on other **Interactable**s based on if this is set in the class.
+
+## LevelTracker
+The **LevelTracker** generates all the packages on the stations and sets the labels on them and the **TrainStation**s. This is done based on settings that are set beforehand and can be changed to suit a level. When a player delivers a package the **LevelTracker** checks if it is the correct destination and adds the points or penalty based on if it was the correct destination.
