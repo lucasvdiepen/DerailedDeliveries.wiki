@@ -69,6 +69,9 @@ When the player uses a Package on the DeliveryBelt and the Package's ```PackageL
 ## Timer
 The timer starts as soon as the game has entered the ```GameState```. The timer listens to ```TrainStationController```'s event ```OnParkStateChanged```. When the state ```Parked``` is true the the list ```_arrivedStations``` gets checked for this station's ```_stationID```. If this ```_stationID``` is not in ```_arrivedStations``` the timer get's the ```_stationArrivalTimeBonus``` added to the timer and the ```_stationID``` get's added to the ```_arrivedStations```.
 
+## Map
+The **MapManager** is a class that manages all the **MapTrack**s. The **MapTrack**s are classes that hold a list of **RectTransform**s ( ```MapPath``` )that the **MapManager** ```Vector3.Lerp()```s the ```_mapIndicator``` between to represent the players their train. When the **TrainController** of the train invokes ```OnTrackSwitch``` the **MapManager** finds a **MapTrack** that matches the track's **TrackID**, this **TrackID** will be chosen as the current track and it's ```MapPath``` will be used to ```Vector3.Lerp()``` the ```_mapIndicator``` between.
+
  ### -Engine
 
 
