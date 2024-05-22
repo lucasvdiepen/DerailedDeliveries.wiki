@@ -9,56 +9,33 @@
 
 ## Persons
 
-### George
+### Bas de Reus
 
 |   |   |
 |---|---|
-| Experience with games? |  |
-| Has played the game before? | No |
-
-#### Individual observations
-* The popups are very small when the camera is zoomed out.  
-* The camera feels very good.
-* It is difficult to walk up when the train is on an incline. 
-* Maybe it would be more clear if the boxes had separate colors. 
-* It was not clear enough what the numbers on the boxes are. 
-* It is good that there are fewer cabinets for boxes. Provides strategy. 
-* Maybe it would be nice if you could toss the coals a bit. 
-* It is a little irritating when two players run into each other, it feels a little like the players are glued together. 
-
-
-### Mira 
-
-|   |   |
-|---|---|
-| Experience with games? |  |
-| Has played the game before? | No |
-
-#### Individual observations
-* Player movement and physics are very nice. 
-* It is sometimes difficult to pick up the correct packet when they are all next to each other. 
-* I have no idea what the numbers on the doors mean. 
-* Maybe you could separate the coal bin and cabinets more. 
-* I often run into the in-between walls myself because it's not super clear. 
-* Maybe a quit button helpful.
-
-### Max
-
-|   |   |
-|---|---|
-| Experience with games? |  |
+| Experience with games? | Yes, many different genres |
 | Has played the game before? | No |
 
 #### Individual observations
 
-### Jur
+* Walls between cabins are not clear enough.
+* The steam looks nice.
+* Train rotates too much.
+* The opening of doors at stations needs to be improved.
+* Popups always need to be visible in screen.
+* Make the train forward button green.
+
+### Dylan Vermeulen
 
 |   |   |
 |---|---|
-| Experience with games? |  |
+| Experience with games? | Yes, especially RPG games |
 | Has played the game before? | No |
 
 #### Individual observations
+
+* It needs to be more clear that doors open when you arrive at a station.
+* Player can't move correctly when at a turn or a steep part.
 
 ## General notes
 
@@ -101,13 +78,3 @@
 * Playing the game with 2 players is a bit boring.
 * Transfering from train to platform needs to be fixed.
 * It is not clear when doors open and close. This needs to be fixed.
-
-
-# Usertest 21-05-2024
-
-|   |   |
-|---|---|
-| Number of people | 4 |
-| Target audience | 18-24 year |
-| Usertest goal | Testing the intuitivity of the game and the general game balancing|
-| Video |  |
