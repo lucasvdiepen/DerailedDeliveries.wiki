@@ -1385,3 +1385,16 @@ This will be the final week to work on this project.
 ## Test format
 * Same as previous test.
 
+# Sprint 1 Sprint Refinement
+
+## What was removed and for what reason?
+* The window opening and closing on the train mechanic. <br>
+The mechanic felt out of place and did not bring much to the table gameplay wise.
+
+## What was added and for what reason?
+ * The Camera Controller userstory. <br>
+The Camera Controller was needed for it would be difficult to always have the same perspective and show everything well.
+
+* The sheep herd blockade. <br>
+The sheep herd is a blockade that will block the train and was added by suggestion of the customer.
+
