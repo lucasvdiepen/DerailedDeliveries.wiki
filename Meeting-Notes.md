@@ -983,6 +983,18 @@ This will be the final week to work on this project.
 | Joost  🟥 - Happy| Today wrote some dociemation and did usertest. Also started working on map. tired.
 | Piter  🟥 - Happy| Today did usertest and lots of documentation for it.
 
+### 22-05-2024 15:45 ⏯ 
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today finished the usertest video, also finished end screen and merged timer branch.
+| Amy    🟧 - Happy| Today worked on rail smoothing and little bit art documentation.
+| Feline 🟩 - Happy| Today worked on skybox texture, finished package texture and doorframe fix.
+| Joep   🟩 - Happy| Today worked on bridge model, adjusted steam particle. Also collected backgroound music track.
+| Jill   🟩 - Happy| Today finished tutorial sign and did some documentation.
+| Joost  🟧 - Happy| Today checked lots of PRs and applied code feedback. Worked on documentation and started working on HQ interactables.
+| Piter  🟧 - Happy| Today added train parking fix, helped Amy with rail splits, implemented tons of new sound effects and worked on some documentation.
+
 ### Template
 
 ### 00-00-2024 00:00 
