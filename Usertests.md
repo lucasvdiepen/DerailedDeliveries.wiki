@@ -86,7 +86,7 @@
 | Number of people | 4 |
 | Target audience | 18-24 year |
 | Usertest goal | Testing the intuitivity of the game and the game balancing|
-| Video |  |
+| Video | [Usertest Derailed Deliveries 21/05/2024.mp4](https://mediacollegeamsterdam.sharepoint.com/:v:/r/teams/SDGAexamen20232024-Team04/Gedeelde%20documenten/Team%2004%20-%20Paladin/Algemeen/Paladin/Userstests/21-05-2024/Usertest%20Derailed%20Deliveries%2021-05-2024.mp4?csf=1&web=1&e=EaEeBe) |
 
 ### George Fritz
 
