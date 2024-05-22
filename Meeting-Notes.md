@@ -1398,3 +1398,18 @@ The Camera Controller was needed for it would be difficult to always have the sa
 * The sheep herd blockade. <br>
 The sheep herd is a blockade that will block the train and was added by suggestion of the customer.
 
+# Sprint 2 Sprint Refinement
+
+## What was removed and for what reason?
+* The sheep herd blockade. <br>
+The sheep herd blockade was removed due to the prototype already feeling quite complete with the core mechanics. This was our conclusion beforehand which was later also given as feedback from the customer.
+
+* The shovel mechanic. <br>
+The shovel mechanic would be used to grab coal, but due to it already working by hand and the core mechanics already feeling complete this was removed from the sprint.
+
+## What was added and for what reason?
+* The sound effect userstory. <br>
+The sound effect system was a suggestion from the customer due to small sound effects adding to the fun factor and immersion of the game.
+
+* VFX for the train. <br>
+The VFX for the train was also a suggestion from the customer, it was made clear that smoke from the train and visuals for the oven would be a nice addition.
