@@ -627,6 +627,22 @@ This will be the final week to work on this project.
 | Joost  🟧 - Happy| Last time worked on multiple PRs. Today want to continue with that and prepare user test.
 | Piter  🟩 - Happy| Last time worked on train parking, little bit of documentation and made rail split smooth. Today want to prepare usertest and fix merge conflicts with rail split implementation. 
 
+### 21-05-2024 09:34 🔆
+
+#### General notes
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday did usertest. Today want to finish the video and continue documentation.
+| Amy    🟩 - Happy| Yesterday worked on some foliage and rail split smoothing. Contineuw it
+| Feline 🟩 - Happy| Yesterday finished package tecture. Today want to finish skybox and work on documentation.
+| Joep   🟩 - Happy| Yesterday worked on train wheels. Today want to work on the bridge model and maybe some art documentation.
+| Jill   🟩 - Happy| Yesterday worked on poster and added home button. Today want to make tutorial sign.
+| Joost  🟥 - Happy| Yesterday checked PRs and applied feedback, did usertest. Today want to apply code feedback and documentation.
+| Piter  🟧 - Happy| Yesterday did usertest and documentation. Today have potential fix for the train parking bug and will do some documentation.
+
 # Stand downs
 
 ## Sprint 1
