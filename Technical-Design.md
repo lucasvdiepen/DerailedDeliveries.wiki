@@ -72,7 +72,8 @@ The timer starts as soon as the game has entered the ```GameState```. The timer 
 ## Map
 The **MapManager** is a class that manages all the **MapTrack**s. The **MapTrack**s are classes that hold a list of **RectTransform**s ( variable named ```MapPath``` )that the **MapManager** ```Vector3.Lerp()```s the ```_mapIndicator``` between to represent the players train. When the **TrainController** of the train invokes ```OnTrackSwitch``` the **MapManager** finds a **MapTrack** that matches the track's **TrackID**, this **MapTrack** will be chosen as the current track and it's ```MapPath``` will be used to ```Vector3.Lerp()``` the ```_mapIndicator``` between.
 
- ### -Engine
+ ## AudioSystem
+The **AudioSystem** class is responsible for playing various sounds effects at any time. It makes use of our `AbstractSingleton` class to make it available from any other script by referencing `AudioSystem.Instance`. The audio system is capable to play and randomize sound effects and to play song tracks. Every sound effect is binded to a `AudioCollectionType`. Whe choose an enum instead of a string because an enum is strongly typed, which means we can easily see all the available sound types from any other class when trying to play a sound effect. 
 
 
 
