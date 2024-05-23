@@ -27,6 +27,9 @@ The Git Convention can be found [here](https://github.com/lucasvdiepen/DerailedD
 ## Software
 An overview of all software used can be found [here](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Software).
 
+## Third Party Assets
+An overview of all third party assets can be found [here](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Third-Party-Assets).
+
 ## Communication
 We use Discord for our internal communication and sharing WIP screenshots/gifs.
 
