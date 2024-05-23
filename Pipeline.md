@@ -41,6 +41,10 @@ We store documents related to the project on Teams. Such as meeting notes and sp
 ## Trello
 We use Trello for project management.
 
+Our **Product backlog** can be found [here](https://trello.com/b/avpxSiSr/backlog).
+
+Our **Sprint backlog** can be found [here](https://trello.com/b/cMZm0L7r/sprint-3).
+
 List of agreements:
 * Add your profile to the task you work on.
 * Must comply with the DoD (Definition of Done) before a task or userstory is moved to done.
