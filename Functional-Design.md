@@ -29,6 +29,13 @@ The camera shaker add a little bit of random shaking to the camera when the trai
 
 When the train goes on a bad rail split, the camera shaker will intensify the shaking quite a bit (configurable) to let the players know they are on a bad rail split. 
 
+## Audio system
+The AudioSystem class is responsible for playing various sounds effects at any time. The audio system creates an audio clip everytime a sound effect is being played. This will prevent the audio from clipping when there would only be one single source for the audio. 
+
+We have the option to add multiple sound clips to a sound effect type, this will allow for a more randomized result since a random clip will constantly be chosen. If there is only one single clip, we can also randomize the pitch level of the chosen sound clip which will also create a a more randomized result.
+
+The audio system can also play songs and will apply a cross fade to them if needed for a smoother transition.
+
 ## StateMachine
 The StateMachine is responsible for switching to states, going back states and enabling and disabling corresponding UI. States can also be a child of another state. By doing that, the parent state will still be enabled and have all the corresponding UI enabled. This is useful for when you want to add additional UI to the parent state.
 
