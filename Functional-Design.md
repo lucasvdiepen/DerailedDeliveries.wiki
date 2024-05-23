@@ -104,7 +104,12 @@ The player can only repair repairables when the hammer is grabbed. There is only
 
 ## Basic Button
 The basic button can be used to easily add new UI button functionality. The basic button handles all logic needed for buttons.
- 
+
+## Text Updater
+The text updater is a simple class which replaces tags in text. For example when we have `Current Score: [score]` the `[score]` tag will be replaced with the current score.
+
+This class can also be used with multiple tags within a single string.
+
 ## Trigger Area
 The trigger area can be used to detect collisions with other colliders. You can specify what class is required to be on the colliding object.
 
