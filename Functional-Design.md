@@ -1,6 +1,6 @@
 This is the functional design for game mechanics of Derailed Deliveries.
 
-## Train
+## Train controller
 Players use the train vehicle to transport themselves and their collected packages from station to station. The train can move forward and backward using seven different gear levels. These gears consist of:
 
 * High
@@ -13,13 +13,14 @@ Players use the train vehicle to transport themselves and their collected packag
 
 Each gear has an assigned acceleration value to make the train go faster or slower. At the highest gear the speed of the train will eventually balance out against a configurable friction value to make sure the train will not accelerate forever.
 
-The train can also switch from tracks at a rail split. Some splits will be randomly marked as "bad splits". When the train goes on one of these "bad splits" all possible [damageables](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Functional-Design#damageables) inside the train will take extra damage and the camera will shake more intensely.
-
 Players have the ability to control the train using the in-game control panel in the front train cabin. The control panel consists of two buttons and a lever that all can interact with to control the train.
 
 * Left button puts the train in a lower gear.
 * Right button puts the train in a higher gear.
 * Middle switch to choose the next rail split direction.
+
+## Rail splits
+The train does not just ride on one long connected rail track, there are some rail splits. The train can change from track on one of these rail splits. This has a big impact on the gameplay because some rail splits will randomly be marked as "bad splits". When the train goes on one of these "bad splits" all possible [train damageables](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Functional-Design#damageables) inside the train will take extra damage and the camera will shake more intensely. It is the players job to plan ahead and constantly choose the correct rail split.
 
 ## Camera controller
 The camera is resposible to look at every character at all times, this is done by adding all players to a target group where the average center position is calculated. The camera follows this center point and will automatically adjust its field of view to make sure every player is being rendered regardless of distance between players.
