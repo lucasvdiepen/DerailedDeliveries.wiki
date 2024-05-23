@@ -72,8 +72,96 @@ The timer starts as soon as the game has entered the ```GameState```. The timer 
 ## Map
 The **MapManager** is a class that manages all the **MapTrack**s. The **MapTrack**s are classes that hold a list of **RectTransform**s ( variable named ```MapPath``` )that the **MapManager** ```Vector3.Lerp()```s the ```_mapIndicator``` between to represent the players train. When the **TrainController** of the train invokes ```OnTrackSwitch``` the **MapManager** finds a **MapTrack** that matches the track's **TrackID**, this **MapTrack** will be chosen as the current track and it's ```MapPath``` will be used to ```Vector3.Lerp()``` the ```_mapIndicator``` between.
 
- ## AudioSystem
-The **AudioSystem** class is responsible for playing various sounds effects at any time. It makes use of our `AbstractSingleton` class to make it available from any other script by referencing `AudioSystem.Instance`. The audio system is capable to play and randomize sound effects and to play song tracks. Every sound effect is binded to a `AudioCollectionType`. Whe choose an enum instead of a string because an enum is strongly typed, which means we can easily see all the available sound types from any other class when trying to play a sound effect. 
+## AudioSystem
+The **AudioSystem** class is responsible for playing various sounds effects at any time. It makes use of our `AbstractSingleton` class to make it available from any other script by referencing `AudioSystem.Instance`. The audio system is capable to play and randomize sound effects and to play song tracks. Every sound effect is binded to a `AudioCollectionType`. Whe choose an enum instead of a string because an enum is strongly typed, which means we can easily see all the available sound types from any other class when trying to play a sound effect.
 
+## StateMachine
+When adding new states you can create a new script and inherit from 2 classes:
+* State
+  * Has basic functionality for registering/unregistering to the StateMachine and handling OnStateEnter, OnStateExit, OnStateEnteredFromChild and OnStateExitedToChild
+* MenuState
+  * Has additional functionality for fading in/out UI corresponding UI.
 
+Useful methods all states have and can use are:
+* OnStateEnter
+  * This is called when the state is entered.
+  * This is not called when the state is entered and was previously in a child state.
+* OnStateExit
+  * This is called when the state is exited.
+  * This is not called when the state exits to a child state.
+* OnStateEnteredFromChild
+  * This is called when the state is entered and was previously in a child state.
+* OnStateExitedToChild
+  * This is called when the state is exited but is entering a child state.
 
+To go to a new state, we have several overloads of the method `GoToState()`. The most used version is this:
+```c#
+StateMachine.Instance.GoToState<HostState>();
+```
+To define what state is the default state and which states are children of other states we use attributes. These attributes can be defined on class level of each state.
+* `[DefaultState]`
+  * Enables this state on start.
+* `[ParentState(typeof(OtherState))]`
+  * This makes the state a child of the given state.
+
+For example, we use the `[DefaultState]` attribute in [MainMenuState.cs]( https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/StateMachine/States/MainMenuState.cs) and the `[ParentState]` attribute in [HostState.cs]( https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/StateMachine/States/HostState.cs).
+
+## Player Manager
+When spawning a new player, a prefab named `PlayerSpawnRequester` will be spawned on the client which will send a request to the server and hold the input device data which we will need later. When the server receives the request, it will spawn the actual player character model (only if the player limit is not reached yet) and send a request back to the client. After the client gets the request, the client will copy the input device address over to the newly spawned player using the `SwitchCurrentControlScheme()` method. Lastly, the `PlayerSpawnRequester` will be destroyed since we have already transfered the data from the local to the networked object and it is not needed anymore.
+
+## Object Parenting System
+The object parenting system looks for the script `ObjectParent` on all colliding objects and their parents using [`GetComponentsInParent<ObjectParent>();`](https://docs.unity3d.com/ScriptReference/Component.GetComponentsInParent.html). If it finds a `ObjectParent` script, it will parent to that object using Fishnet's [`SetParent();`](https://firstgeargames.com/FishNet/api/api/FishNet.Object.NetworkObject.html#FishNet_Object_NetworkObject_SetParent_FishNet_Object_NetworkObject_) method. When no `ObjectParent` scripts are found, the object will be un parented using Fishnet's [`UnsetParent();`](https://firstgeargames.com/FishNet/api/api/FishNet.Object.NetworkObject.html#FishNet_Object_NetworkObject_UnsetParent) method. We use Fishnet's methods so that everything will be visible for other clients.
+
+## Input Parsers
+For input parsing we use the [input system](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.8/manual/index.html) package in Unity. Using this system, we can easily add support for various input devices.
+
+All input parsers have a reference to a [`PlayerInput`](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.5/manual/PlayerInput.html) script which holds the key mapping and the input device details.
+
+The [`PlayerInputParser.cs`](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/InputParser/PlayerInputParser.cs) and [`PlayerLobbyInputParser.cs`](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/InputParser/PlayerLobbyInputParser.cs) are mediators between the input system and our classes. They should have simple events to subscribe to, such as `OnInteract`, `OnUse` and `OnMove`.
+
+## Coal Oven
+When the oven gets enabled it will call `TrainEngine.Instance.SetEngineState(TrainEngineState.Active);`. The coal burn is visually updated every second. But the burn rate is applied every frame only on the server. The ` TrainEngine.Instance.CurrentGearIndex ` is used to multiply the burn rate, so when the train goes faster the burn rate is also faster.
+
+## Damage and Repair System
+
+### Damageables
+The `TakeDamage()` method is `virtual` and can be overridden by classes to implement custom damage handling.
+
+The train damageable checks if the train is moving with the ` TrainEngine.Instance.OnSpeedChanged ` event. The damage happens every interval. The interval is configurable in the editor.
+
+The box damageable uses the same checks if it is inside the train as the [Hammer](#hammer). Except for the teleporting behaviour.
+
+### Repairables
+To make an interactable repairable, the class should inherit from the interface `IRepairable`. This requires you to implement two methods:
+* `CanBeRepaired()`
+  * This returns a bool with whether the item can be repaired.
+* `Repair()`
+  * This repairs the object.
+
+In these methods custom behaviour can be written for specific Interactables. The default behaviour is routing it to a damageable script.
+
+## Hammer
+The hammer uses the UseableGrabbable class. When used it will find all `IRepairable` interfaces in colliding range and call `Repair()` when `CanBeRepaired()` returns `true`.
+
+The hammer uses the [`TrainGrabbableTeleporter`](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Train/TrainGrabbableTeleporter.cs). This prevents objects from leaving the train. It checks when the parent of the object changes using the [`OnTransformParentChanged()`](https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnTransformParentChanged.html) method. When the parent changes, it searches for a `ObjectParent` script in one of its parents. When the script `ObjectParent` is found, it will check if the layer of that object is the `Train` layer. When this is all true, nothing will happen. When this is false, the object will be dropped from the player’s hands and the object will be teleported to its original position.
+
+## Basic Button
+The basic button class is an abstract class which handles the reference and the `OnClick` event of the button. It has an abstract method `OnButtonPressed()` which all inheriting scripts must implement.
+
+## Trigger Area
+The trigger area is a generic class. The given type will be the target component to search for. It uses standard `OnTriggerEnter()` and `OnTriggerExit()` Unity methods and check if the colliding objects have the given type. Then it will trigger events such as `OnColliderChange`, `OnColliderEnter` and `OnColliderExit`.
+
+In addition to the standard Unity methods, we have a fallback method for when objects are not registered in these events. Every 25 frames it gets the all colliding colliders using the abstract method `GetCollidingColliders()`. Inheriting scripts must implement their own `Physics.Overlap` in that method and return the colliders. This fallback method will run the same events as described above.
+
+## Lobby
+Hosting and Joining over LAN uses the [Fish Network Discovery]( https://fish-networking.gitbook.io/docs/manual/general/add-ons/fish-network-discovery) package. Hosting will advertise the server on the network using `AdvertiseServer()`. Joining will use `SearchForServers()` and connect to the first server it finds. When the game is started, the host will stop advertising the server and joining will not be possible by disabling the joining on the [PlayerInputManager]( https://docs.unity3d.com/Packages/com.unity.inputsystem@1.5/manual/PlayerInputManager.html).
+
+## Popup System
+Popups have 3 configurable values:
+* Fade duration
+* Hover height
+* Hover duration
+
+Fading and hovering is done by the package [DOTween]( https://dotween.demigiant.com/documentation.php). For fading it uses a [Canvas Group]( https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/class-CanvasGroup.html). Hovering uses the `Yoyo` setting of [DOTween](https://dotween.demigiant.com/documentation.php).
+
+The rotation is updated in `LateUpdate()` and has a simple [`Quaternion.LookRotation()`](https://docs.unity3d.com/ScriptReference/Quaternion.LookRotation.html) calculation.
