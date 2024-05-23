@@ -21,6 +21,14 @@ Players have the ability to control the train using the in-game control panel in
 * Right button puts the train in a higher gear.
 * Middle switch to choose the next rail split direction.
 
+## Camera controller
+The camera is resposible to look at every character at all times, this is done by adding all players to a target group where the average center position is calculated. The camera follows this center point and will automatically adjust its field of view to make sure every player is being rendered regardless of distance between players.
+
+## Camera shaker
+The camera shaker add a little bit of random shaking to the camera when the train is moving to emphisize the movement of the train more. The amount of shaking is being scaled with how fast the train is going. 
+
+When the train goes on a bad rail split, the camera shaker will intensify the shaking quite a bit (configurable) to let the players know they are on a bad rail split. 
+
 ## StateMachine
 The StateMachine is responsible for switching to states, going back states and enabling and disabling corresponding UI. States can also be a child of another state. By doing that, the parent state will still be enabled and have all the corresponding UI enabled. This is useful for when you want to add additional UI to the parent state.
 
