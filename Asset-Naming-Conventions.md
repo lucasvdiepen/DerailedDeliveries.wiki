@@ -74,6 +74,7 @@ For most files we use prefixes and/or suffixes.
 | Post Process Volume Profile     | PP_         |
 | User Interface                  | UI_         |
 | Scene                           |             |
+| Cube Map                        | CM_         |
 
 ### Audio
 
