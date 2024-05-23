@@ -140,8 +140,32 @@ The **PlayerMovement** consists only of the input of the player's joystick. The 
 ## Interactable System
 The Interactable system works with a base class that can be extended upon and given different functionality based on what the **Interactable** is supposed to represent. **Interactable**s have a variant that is **Grabbable** and **UseableGrabbable**. The **Grabbable** can of course be grabbed and the **UseableGrabbable** can be used on other **Interactable**s based on if this is set in the class.
 
+### `Interactor` **class** <br>
+The [Interactor](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Player/Interactor.cs) class is the players key to interacting with all interactables. This is the class that looks for other objects that are of type [Interactable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Interactable.cs) and call interaction functions on it.
+
 ### `Interactable` **class** <br>
-The [Interactable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Interactable.cs)
+The [Interactable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Interactable.cs) class is the base class for all interactions. This class is expanded upon by many other classes that inherit it. This is also the base class that the [Interactor](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Player/Interactor.cs) calls to.
+
+#### `ShelfInteractable` **class** <br>
+The [ShelfInteractable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Interactables/ShelfInteractable.cs) is the class that can hold other [UseableGrabbable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Grabbables/UseableGrabbable.cs) objects and also can let them be taken out. These classes can still have additional functionality but they can all be held by the Shelf.
+
+#### `ExitInteractable` **class <br>
+The [ExitInteractable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Interactables/ExitInteractable.cs) class is an interactable that the players interact with to end their session. When a player interacts with the interactable they despawn. When all players are despawned the session concludes and the players get send to the scorescreen.
+
+#### `TrainDirectionLeverInteractable` **class** <br>
+The [TrainDirectionLeverInteractable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Interactables/TrainDirectionLeverInteractable.cs) is a class used for the level in the front of the train that changes the steering direction of the train.
+
+#### `TrainSpeedButtonInteractable` **class** <br>
+The [TrainSpeedButtonInteractable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Interactables/TrainSpeedButtonInteractable.cs) is a class used for the buttons in the front of the train that changes the current gear the engine is in. There is one for reducing/reversing throttle and one for adding throttle.
+
+#### `DeliveryBeltInteractable` **class** <br>
+The [DeliveryBeltInteractable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Interactables/DeliveryBeltInteractable.cs) is a interactable that players can interact with while holding a [BoxGrabbable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Grabbables/BoxGrabbable.cs). This way they can put the box on the belt and they will be rewarded points if this was the destination of the box.
+
+#### `CoalPileInteractable` **class** <br>
+The [CoalPileInteractable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Interactables/CoalPileInteractable.cs) class is a class that is used as a source for players to grab [CoalGrabbable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Grabbables/CoalGrabbable.cs)s from. These can be used to fill the coal oven.
+
+#### `CoalOvenInteractable` **class** <br>
+The [CoalOvenInteractable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Interactables/CoalOvenInteractable.cs) class is a class that will accept the CoalGrabbable class as input and add fuel to the engine of the train. Players can keep the engine going this way and when they don't the engine will turn off and they will have to restart it.
 
 ## LevelTracker
 The **LevelTracker** generates all the packages on the stations and sets the labels on them and the **TrainStation**s. This is done based on settings that are set beforehand and can be changed to suit a level. When a player delivers a package the **LevelTracker** checks if it is the correct destination and adds the points or penalty based on if it was the correct destination. The points that are added consists of a settable bonus or a settable penalty. If it was the correct destination the Health of the package is also added to the total score of the players.
