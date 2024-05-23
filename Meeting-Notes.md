@@ -643,6 +643,22 @@ This will be the final week to work on this project.
 | Joost  🟥 - Happy| Yesterday checked PRs and applied feedback, did usertest. Today want to apply code feedback and documentation.
 | Piter  🟧 - Happy| Yesterday did usertest and documentation. Today have potential fix for the train parking bug and will do some documentation.
 
+### 21-05-2024 09:30 🗡
+
+#### General notes
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Yesterday made end session screen ready for review. Today want to work on documentation and help with merges.
+| Amy    🟩 - Happy| Yesterday worked on rail split smoothing. Today want to check art prs and work on art documentation.
+| Feline 🟩 - Happy| Yesterday made skybox ready for review. Today want to push the shader and documentation.
+| Joep   🟩 - Happy| Today work on bridge.
+| Jill   🟩 - Happy| Yesterday documentation and tutorial sign. Today little fix for that.
+| Joost  🟧 - Happy| Yesterday checked some PRs and wrote some documentation, made HQ ready for review. Today want to work on map.
+| Piter  🟨 - Happy| Yesterday worked sound implementation and fix train braking. Today fix merge conflicts from rail split implementation and make sound system ready for review.
+
 # Stand downs
 
 ## Sprint 1
