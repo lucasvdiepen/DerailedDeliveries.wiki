@@ -1366,9 +1366,11 @@ This will be the final week to work on this project.
 ### What do we want to try next sprint?
 * N/A.
 
-# User test preparations - Sprint 3 - 15/05/2024 🌉
+# User test preparations
 
-## General 
+## User test preparations - Sprint 3 - 15/05/2024 🌉
+
+### General 
 * We are going to do multiple tests one on Thursday and one on Friday.
 * We want to test how it's played with 4 players.
 * We want to test how it's played with 2 players.
@@ -1382,37 +1384,37 @@ This will be the final week to work on this project.
 * Make sure to record one of the laptop screens.
 * Give more questions when the users give a yes or no answer. 
 
-## Roles
+### Roles
 * Lucas - Note taker
 * Piter - Question man
 
-## Questions we would like to ask
+### Questions we would like to ask
 * How does the train feel to control?
 * What do you think about the layout of the platform?
 * What do you think about the length of the play session?
 * Which part of the game felt the least intuitive?
 * What was your experience with the possible activities inside the train?
 
-## Test format
+### Test format
 * Start with small introduction/context about the game.
 * Let them play and look closely at what the users are doing/experiencing.
 * Ask questions.
 * End - ask if the users have anything else to say.
 
-# User test 2 preparations - Sprint 3 - 17/05/2024 🥙
+## User test 2 preparations - Sprint 3 - 17/05/2024 🥙
 
-## General
+### General
 * Our goal is to test intuitivity again but with more users (two to four players). And to test the game values/balancing (coal fuel, train damageable intervals, train braking etc.) Also check if feedback from previous user test is applied.
 
 * Button color hotfix needs to be merged for test.
 * Train braking fix needs to be merged for test.
 * Test input split feature.
  
-## Roles
+### Roles
 * Lucas and Joost both ask questions to two players each and help Piter for any missing important notes.
 * Piter takes the notes and helps with questions.
 
-## Questions we would like to ask.
+### Questions we would like to ask.
 * How does the train feel to control?
 * What do you think about the layout of the platform?
 * What do you think about the length of the play session?
@@ -1422,7 +1424,7 @@ This will be the final week to work on this project.
 * How was your experience with filling up the coal oven? (Burn rate)
 * How was your experience with the camera behaviour?
 
-## Test format
+### Test format
 * Same as previous test.
 
 # Sprint Refinements
