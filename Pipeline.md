@@ -13,7 +13,7 @@
 * All folders, files, code, commits and documentation on GitHub.
 
 ### Dutch
-* All meeting notes, presentations and other files stored on Teams.
+* Presentations and other files stored on Teams.
 * Discord.
 
 ## Code Convention
