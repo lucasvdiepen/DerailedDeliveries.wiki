@@ -121,6 +121,18 @@ To play a song in the background we can call the method `AudioSystem.Instance.Pl
 
 The audio system will keep track of the currently played song, it will tween the currently played song volume to 0 if we try to play another song. The new song volume will also be tweened from 0 to 1. These two tweens will create a cross fade effect to make the transition from the old song to the new song smoother.
 
+## Camera shaker
+The camera shaker is responsible for adding a randomized shake to the camera controller. This camera shaker is attached to the main `CinemachineVirtualCamera` which is used for the gameplay.
+
+The camera shaker listens and subscribes a method called `HandleSpeedChanged` to the action event `TrainEngine.Instance.OnSpeedChanged` which gets invoked when the train speed is changed. We can then calculaye the new shake noise amplitude when `HandleSpeedChanged` is called with the new speed value as a float. 
+
+When called, the HandleSpeedChanged method will dynamically adjusts the camera's shake intensity in response to changes in the train's speed. By lerping between no shake and maximum shake based on the train's speed relative to its maximum speed, the method ensures that the camera shake effect is proportionate to how fast the train is moving. 
+
+``` cs
+float amplitudeGain = Mathf.Lerp(0f, _startCameraNoiseAmplitude, Mathf.Abs(newSpeed) / TrainEngine.Instance.MaxSpeed);
+_multiChannelPerlin.m_AmplitudeGain = amplitudeGain;
+```
+
 ## StateMachine
 When adding new states you can create a new script and inherit from 2 classes:
 * State
