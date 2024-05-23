@@ -19,6 +19,9 @@ Players have the ability to control the train using the in-game control panel in
 * Right button puts the train in a higher gear.
 * Middle switch to choose the next rail split direction.
 
+## Train doors
+The doors in the train will automatically open when a train arrives at a station and the train is slowing down on the neutral gear. When the train leaves a station, the doors will try to automatically close when the speed of the train is higer than a predifined threshold.
+
 ## Rail splits
 The train does not just ride on one long connected rail track, there are some rail splits. The train can change from track on one of these rail splits. This has a big impact on the gameplay because some rail splits will randomly be marked as "bad splits". When the train goes on one of these "bad splits" all possible [train damageables](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Functional-Design#damageables) inside the train will take extra damage and the camera will shake more intensely. It is the players job to plan ahead and constantly choose the correct rail split.
 
