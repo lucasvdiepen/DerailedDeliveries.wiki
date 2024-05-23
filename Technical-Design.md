@@ -181,6 +181,9 @@ The hammer uses the [`TrainGrabbableTeleporter`](https://github.com/lucasvdiepen
 ## Basic Button
 The basic button class is an abstract class which handles the reference and the `OnClick` event of the button. It has an abstract method `OnButtonPressed()` which all inheriting scripts must implement.
 
+## Text Updater
+The text updater has a dictionary with the key as the tag to replace and the value the string to replace it with. This way we can save the last given strings and reuse them when some part of the string needs to be replaced.
+
 ## Trigger Area
 The trigger area is a generic class. The given type will be the target component to search for. It uses standard `OnTriggerEnter()` and `OnTriggerExit()` Unity methods and check if the colliding objects have the given type. Then it will trigger events such as `OnColliderChange`, `OnColliderEnter` and `OnColliderExit`.
 
