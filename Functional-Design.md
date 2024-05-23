@@ -175,6 +175,20 @@ The [CoalPileInteractable](https://github.com/lucasvdiepen/DerailedDeliveries/bl
 #### `CoalOvenInteractable` **class** <br>
 The [CoalOvenInteractable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Interactables/CoalOvenInteractable.cs) class is a class that will accept the CoalGrabbable class as input and add fuel to the engine of the train. Players can keep the engine going this way and when they don't the engine will turn off and they will have to restart it.
 
+### `Grabbable` **class** <br>
+The [Grabbable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Grabbables/Grabbable.cs) class is a class that can be grabbed by players. This class mainly holds the functionality of the grabbing mechanics. It also is the base class for the [UseableGrabbable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Grabbables/UseableGrabbable.cs).
+
+#### `UseableGrabbable` **class** <br>
+The [UseableGrabbable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Grabbables/UseableGrabbable.cs) class is a class that extends the [Grabbable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Grabbables/Grabbable.cs) class and makes it a useable interactable. This mainly means that it can be used on other interactables. For example the following classes:
+
+#### `CoalGrabbable` **class** <br>
+The [CoalGrabbable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Grabbables/CoalGrabbable.cs) is a class that represents the coal that needs to be put in the oven of the train to keep running.
+
+#### `HammerGrabbable` **class** <br>
+The [HammerGrabbable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Grabbables/HammerGrabbable.cs) is used to repair other damageable items and interactables. For example when the shelves break they would need to be repaired with the hammer.
+
+#### `BoxGrabbable` **class** <br>
+The [BoxGrabbable](https://github.com/lucasvdiepen/DerailedDeliveries/blob/develop/Assets/Scripts/Framework/Gameplay/Interactions/Grabbables/BoxGrabbable.cs) class is used to represent a delivery that needs to be delivered. They have a destination and need to be delivered on a delivery belt.
 ## LevelTracker
 The **LevelTracker** generates all the packages on the stations and sets the labels on them and the **TrainStation**s. This is done based on settings that are set beforehand and can be changed to suit a level. When a player delivers a package the **LevelTracker** checks if it is the correct destination and adds the points or penalty based on if it was the correct destination. The points that are added consists of a settable bonus or a settable penalty. If it was the correct destination the Health of the package is also added to the total score of the players.
 
