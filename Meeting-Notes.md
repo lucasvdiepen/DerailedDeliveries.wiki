@@ -1011,6 +1011,18 @@ This will be the final week to work on this project.
 | Joost  🟧 - Happy| Today checked lots of PRs and applied code feedback. Worked on documentation and started working on HQ interactables.
 | Piter  🟧 - Happy| Today added train parking fix, helped Amy with rail splits, implemented tons of new sound effects and worked on some documentation.
 
+### 23-05-2024 15:45 🖼
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy| Today wrote documentation and checked PRs and merged stuff.
+| Amy    🟩 - Happy| Today worked on art documentation and made a quick tutorial sign.
+| Feline 🟩 - Happy| Today made skybox ready for review and leveled terrain with new rails.
+| Joep   🟩 - Happy| Today worked on bridge model and documentation.
+| Jill   🟩 - Happy| Today made lever UI and worked on documentation.
+| Joost  🟧 - Happy| Today worked on feedback from HQ feature and map branch. Merged timer. Fix develop branch.
+| Piter  🟩 - Happy| Today implemented coal oven sounds, added camera waypoint for new map popup.
+
 ### Template
 
 ### 00-00-2024 00:00 
