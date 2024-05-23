@@ -106,7 +106,20 @@ The timer starts as soon as the game has entered the ```GameState```. The timer 
 The **MapManager** is a class that manages all the **MapTrack**s. The **MapTrack**s are classes that hold a list of **RectTransform**s ( variable named ```MapPath``` )that the **MapManager** ```Vector3.Lerp()```s the ```_mapIndicator``` between to represent the players train. When the **TrainController** of the train invokes ```OnTrackSwitch``` the **MapManager** finds a **MapTrack** that matches the track's **TrackID**, this **MapTrack** will be chosen as the current track and it's ```MapPath``` will be used to ```Vector3.Lerp()``` the ```_mapIndicator``` between.
 
 ## AudioSystem
-The **AudioSystem** class is responsible for playing various sounds effects at any time. It makes use of our `AbstractSingleton` class to make it available from any other script by referencing `AudioSystem.Instance`. The audio system is capable to play and randomize sound effects and to play song tracks. Every sound effect is binded to a `AudioCollectionType`. Whe choose an enum instead of a string because an enum is strongly typed, which means we can easily see all the available sound types from any other class when trying to play a sound effect.
+The **AudioSystem** class is responsible for playing various sounds effects at any time. It makes use of our `AbstractSingleton` class to make it available from any other script by referencing `AudioSystem.Instance`. 
+
+To get a more dynamic sound effect we have the ability to either:
+
+* Randomize the pitch level of the audio clip
+* Randomly choose a clip from a list binded to a particular `AudioCollectionType`.
+
+The audio system is capable to play and randomize sound effects and to play song tracks. Every sound effect is binded to a `AudioCollectionType` enum. 
+
+Whe choose an enum instead of a string for the sound binding because an enum is strongly typed, which means we can easily see all the available sound types from any other class when trying to play a sound effect. Also it is way less error prone using enums instead of typing every sound effect as a string when you want to play it.
+
+To play a song in the background we can call the method `AudioSystem.Instance.PlaySound()` 
+
+The audio system will keep track of the currently played song, it will tween the currently played song volume to 0 if we try to play another song. The new song volume will also be tweened from 0 to 1. These two tweens will create a cross fade effect to make the transition from the old song to the new song smoother.
 
 ## StateMachine
 When adding new states you can create a new script and inherit from 2 classes:
