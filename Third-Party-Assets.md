@@ -19,3 +19,6 @@ This is the better way of implementing text meshes in Unity. This replaces the o
 
 ## [Terrain Sample Assets](https://assetstore.unity.com/packages/3d/environments/landscapes/terrain-sample-asset-pack-145808)
 We use some terrain brushes and settings from this asset.
+
+## [Cinemachine](https://unity.com/unity/features/editor/art-and-design/cinemachine)
+Cinemachine is a camera based plugin with handy quality of life features to easily implement complex camera behaviour like group tracking and advanced camera shaking.
