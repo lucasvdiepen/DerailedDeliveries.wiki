@@ -36,6 +36,7 @@ For most files we use prefixes and/or suffixes.
 | Material             | M_          |
 | Material Instance    | MI_         |
 | Physic Material      | PM_         |
+| Skybox Material      | M_          | _SB
 
 ### Sprites
 
