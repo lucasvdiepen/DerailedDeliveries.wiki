@@ -643,7 +643,7 @@ This will be the final week to work on this project.
 | Joost  🟥 - Happy| Yesterday checked PRs and applied feedback, did usertest. Today want to apply code feedback and documentation.
 | Piter  🟧 - Happy| Yesterday did usertest and documentation. Today have potential fix for the train parking bug and will do some documentation.
 
-### 21-05-2024 09:30 🗡
+### 23-05-2024 09:30 🗡
 
 #### General notes
 
