@@ -97,9 +97,4 @@ If new big features are merged. We will build and test it with everyone on tuesd
 * In the project, folders and file names don't have whitespaces, we use `UpperCamelCase` instead.
 
 ## Pull requests
-* We work on seperate branches and make pull requests for every feature or fix.
-* The dev lead checks on all conventions in general and on script logic before it is merged.
-* The art lead checks if all art follows the styleguide before it is merged.
-* The art lead checks if all assets follow the asset naming convention before it is merged.
-* The feature or fix should be tested by the pull request author and someone else before it is merged.
-* The latest version of the develop branch should be merged in the feature or fix branch before it is merged.
+The pull request agreements can be found [here](https://github.com/lucasvdiepen/DerailedDeliveries/wiki/Git-Conventions#agreements).
