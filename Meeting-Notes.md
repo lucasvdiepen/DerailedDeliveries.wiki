@@ -1383,6 +1383,27 @@ This is the last day of this project, we will be focussing on on merging feature
 ### What do we want to try next sprint?
 * N/A.
 
+## Sprint 3 24-05-2024 13:05 ☮
+
+### What can we improve?
+* More strict on checking work status at standups / stand-downs.
+* Keeping trello updated under high workload.
+* Better planning in advance.
+* Thinking more in the perspective of the player.
+* Values/balancing update from usertesting in one single branch.
+* Not merging at the last moment.
+
+### What went well?
+* More art-related PRs.
+* Double-checking scaling, parenting and rotation when exporting to Unity.
+* Using concreter terms for personal status at standups / stand-downs.
+* Lots of PRs checked and merged.
+* More strict on naming conventions.
+* Good team effort and motivation.
+
+### What would we try in a next sprint?
+* A predefined day in the week for a trello check.
+
 # User test preparations
 
 ## User test preparations - Sprint 3 - 15/05/2024 🌉
