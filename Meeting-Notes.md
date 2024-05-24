@@ -636,8 +636,8 @@ This will be the final week to work on this project.
 | Name | Description |
 | ---- | ----------- |
 | Lucas  🟩 - Happy| Yesterday did usertest. Today want to finish the video and continue documentation.
-| Amy    🟩 - Happy| Yesterday worked on some foliage and rail split smoothing. Contineuw it
-| Feline 🟩 - Happy| Yesterday finished package tecture. Today want to finish skybox and work on documentation.
+| Amy    🟩 - Happy| Yesterday worked on some foliage and rail split smoothing. Continue it
+| Feline 🟩 - Happy| Yesterday finished package texture. Today want to finish skybox and work on documentation.
 | Joep   🟩 - Happy| Yesterday worked on train wheels. Today want to work on the bridge model and maybe some art documentation.
 | Jill   🟩 - Happy| Yesterday worked on poster and added home button. Today want to make tutorial sign.
 | Joost  🟥 - Happy| Yesterday checked PRs and applied feedback, did usertest. Today want to apply code feedback and documentation.
@@ -658,6 +658,20 @@ This will be the final week to work on this project.
 | Jill   🟩 - Happy| Yesterday documentation and tutorial sign. Today little fix for that.
 | Joost  🟧 - Happy| Yesterday checked some PRs and wrote some documentation, made HQ ready for review. Today want to work on map.
 | Piter  🟨 - Happy| Yesterday worked sound implementation and fix train braking. Today fix merge conflicts from rail split implementation and make sound system ready for review.
+
+### 24-05-2024 09:31 🛌
+
+#### Standup
+
+| Name | Description |
+| ---- | ----------- |
+| Lucas  🟩 - Happy|| Yesterday checked lots of prs and did merges. Today finish up project.
+| Amy    🟩 - Happy|| Yesterday did art documentation and checked art PRs. Today finish up project and documentation.
+| Feline 🟩 - Happy|| Yesterday worked on terrain smoothing and made lots of art sheets. Today want to prepare presentation.
+| Joep   🟩 - Happy|| Yesterday worked on bridge model and documentation. Today prepare presentation.
+| Jill   🟩 - Happy|| Yesterday worked on lever UI and presnetnatio. Today want to continue with that.
+| Joost  🟧 - Happy|| Yesterday checked prs and did merges and worked on map feature. Today want to merge as much as possible, prepare presentation and all the scrum meetings.
+| Piter  🟩 - Happy|| Yesterday made sound system ready for review and fixed rail split merge conflicts. Today want to apply audio system code feedback and help with presentation. 
 
 # Stand downs
 
