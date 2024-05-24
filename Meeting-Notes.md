@@ -661,6 +661,9 @@ This will be the final week to work on this project.
 
 ### 24-05-2024 09:31 🛌
 
+#### General notes
+This is the last day of this project, we will be focussing on on merging features until 10:30 after that finish up powerpoint presentation.
+
 #### Standup
 
 | Name | Description |
