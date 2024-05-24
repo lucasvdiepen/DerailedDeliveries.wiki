@@ -89,7 +89,7 @@ If new big features are merged. We will build and test it with everyone on tuesd
 * Everyone works in their own Unity scene for every feature or fix.
 * When a feature or fix is ready, it must be implemented in the development environment before it is merged.
 * Generate unity meta files before you commit (use the unity inferface to import assets or keep unity open while importing assets).
-* Unity canvas scalers are set to `Scale With Screen Size` and the reference resolution is set to `1080x1920`.
+* Unity canvas scalers are set to `Scale With Screen Size` and the reference resolution is set to `1920x1080`.
 * Artists implement their own work in Unity and GitHub.
 * In the project, all the folders and file names are in English.
 * In the project, folders and file names don't have whitespaces, we use `UpperCamelCase` instead.
