@@ -3,7 +3,7 @@ All third party assets/plugins used in this project:
 ## [Fishnet Networking](https://github.com/FirstGearGames/FishNet)
 This is a multiplayer plugin for Unity.
 
-We chose to use this plugin because it is the most efficient networking solution for Unity and has many built in features such as prediction and network animators.
+We chose to use this plugin because it is the most efficient networking solution for Unity and has many built in features such as prediction, smoothing and network animators.
 
 ## [Fish Networking Discovery](https://github.com/abdelfattahradwan/Fish-Networking-Discovery)
 This plugin takes care of advertising and finding servers on the same network.
