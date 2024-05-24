@@ -79,7 +79,7 @@
 * Transfering from train to platform needs to be fixed.
 * It is not clear when doors open and close. This needs to be fixed.
 
-# Usertest 22-05-2024
+# Usertest 21-05-2024
 
 |   |   |
 |---|---|
