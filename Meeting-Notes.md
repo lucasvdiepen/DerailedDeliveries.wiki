@@ -1637,7 +1637,7 @@ The sound effect system was a suggestion from the customer due to small sound ef
 The VFX for the train was also a suggestion from the customer, it was made clear that smoke from the train and visuals for the oven would be a nice addition.
 
 
-# Miscellaneous meetings
+# Sprint Review client feedback
 
 ## Sprint Review client feedback - Sprint 1 – 12:00– 05/04/2024 🎤 
 
