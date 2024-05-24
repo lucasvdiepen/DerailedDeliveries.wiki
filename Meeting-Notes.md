@@ -5,6 +5,7 @@ Personal / work color code system (implemented on [08-04-2024](https://github.co
 | ---- | -----------  |
 | 🟩  | On schedule, no help or assistance needed from anyone. Everything is good.
 | 🟨  | Still on schedule, but will need some help or assistance to be able to continue work.             |
+| 🟧  | Slightly behind schedule     |
 | 🟥  | Behind on schedule or completely stuck. Help!       
 | ⬜  | N/A.  
 
