@@ -1640,7 +1640,7 @@ The VFX for the train was also a suggestion from the customer, it was made clear
 
 # Sprint Review client feedback
 
-## Sprint Review client feedback - Sprint 1 – 12:00– 05/04/2024 🎤 
+## Sprint 1 – 12:00– 05/04/2024 🎤 
 
 ### General notes
 * Gray demo scene is a little hard to read on the projector.
@@ -1660,7 +1660,7 @@ The VFX for the train was also a suggestion from the customer, it was made clear
 * So how does the fail-state work when there are sheep on the road?
 * Do you think you have enough things to do for six players? 
 
-## Sprint Review client feedback - Sprint 1 – 12:00– 26/04/2024 ⏱ 
+## Sprint 2 – 12:00– 26/04/2024 ⏱ 
 
 ### General notes
 * Difficult to see the walls. 
@@ -1687,7 +1687,7 @@ The VFX for the train was also a suggestion from the customer, it was made clear
 ### Questions
 * Players run slowly, maybe a sprint or dash would be helpful? 
 
-## Sprint Review client feedback - Sprint 3 – 12:00– 24/05/2024 🐏  
+## Sprint 3 – 12:00– 24/05/2024 🐏  
 
 ### General notes
 * Can have infinite players join . 
