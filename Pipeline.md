@@ -38,7 +38,7 @@ We use threads on Discord to discuss in subject categories. For example, a threa
 ## Files
 We store documents related to the project on Teams. Such as sprint review presentations and usertest video's.
 
-Our the location of our files is [Teams > SDGA examen 2023 2024 > Channel Team 04 - Paladin > Files](https://mediacollegeamsterdam.sharepoint.com/:f:/r/teams/SDGAexamen20232024-Team04/Gedeelde%20documenten/Team%2004%20-%20Paladin?csf=1&web=1&e=tnCJvf).
+The location of our files is [Teams > SDGA examen 2023 2024 > Channel Team 04 - Paladin > Files](https://mediacollegeamsterdam.sharepoint.com/:f:/r/teams/SDGAexamen20232024-Team04/Gedeelde%20documenten/Team%2004%20-%20Paladin?csf=1&web=1&e=tnCJvf).
 
 ## Trello
 We use Trello for project management.
