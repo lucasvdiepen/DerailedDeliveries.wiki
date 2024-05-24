@@ -1224,6 +1224,7 @@ This is the last day of this project, we will be focussing on on merging feature
 ### US.012
 * Consumed 31 of the 40 points.
 * Only need shader style.
+* Not done.
 
 ### US.014
 * Consumed 8 of the 9 points.
@@ -1319,6 +1320,139 @@ This is the last day of this project, we will be focussing on on merging feature
 ### US.034
 * Consumed 24 of the 56 points.
 * Bench not done.
+* Not done.
+
+## Sprint 3 05-04-2024 13:32 ❌🍕
+
+### US.002
+* Done
+
+### US.006
+* Done
+
+### US.012
+* Done.
+
+### US.014
+* Done.
+
+### US.016
+* Done.
+
+### US.017
+* Done.
+
+### US.018
+* Done.
+
+### US.019
+* Done.
+
+### US.021
+* Done.
+
+### US.022
+* Done.
+
+### US.023
+* Done.
+
+### US.025
+* Done.
+
+### US.027
+* Done.
+
+### US.028
+* Done.
+
+### US.029
+* Done.
+
+### US.031
+* Done.
+
+### US.032
+* Done.
+
+### US.033
+* Done.
+
+### US.034
+* Bench needs to be implemented.
+* Not done.
+
+### US.035
+* Done.
+
+### US.036
+* Make todos for the implementation.
+* Not done.
+
+### US.037
+* Done.
+
+### US.038
+* Done.
+
+### US.039
+* Done.
+
+### US.040
+* Done.
+
+### US.041
+* Has not started.
+* Not done.
+
+### US.042
+* Make implementation todo.
+* Not done.
+
+### US.043
+* Done.
+
+### US.044
+* Todo for implementation.
+* Not done.
+
+### US.045
+* Done.
+
+### US.046
+* Done.
+
+### US.047
+* Make more todos for other train sound implementations.
+* Not done.
+
+### US.048
+* Make todo for implementation
+* Not done.
+
+### US.049
+* Done.
+
+### US.050
+* Done.
+
+### US.051
+* Done.
+
+### US.052
+* Not done.
+
+### US.053
+* Create missing todos.
+* Done.
+
+### US.054
+* Unknown status.
+
+### US.055
+* Done.
+
+### US.056
 * Not done.
 
 # Build reviews
