@@ -1455,6 +1455,12 @@ This is the last day of this project, we will be focussing on on merging feature
 ### US.056
 * Not done.
 
+### US.057
+* Done.
+
+### US.058
+* 
+
 # Build reviews
 
 ## Build review sprint 1 09-04-2024 🐱‍🐉
@@ -1629,3 +1635,83 @@ The sound effect system was a suggestion from the customer due to small sound ef
 
 * VFX for the train. <br>
 The VFX for the train was also a suggestion from the customer, it was made clear that smoke from the train and visuals for the oven would be a nice addition.
+
+
+# Miscellaneous meetings
+
+## Sprint Review - Sprint 1 – 12:00– 05/04/2024 🎤 
+
+### General notes
+* Gray demo scene is a little hard to read on the projector.
+* Generally gray objects in gifs/photos hard to see on the beamer.
+* It might be nicer if the fail-state of time/damages at come together more. 
+
+### Comments
+* In sprint planning, I believe the stations and usable items are most important for the gameplay loop. Otherwise, it's kind of hard to test if it works well, of course. 
+* I believe it is helpful that the camera moves as little as possible between cuts. Otherwise, it's a bit disorienting. 
+* It's all still very vague. For example, how do you deliver packages to stations. Do you throw them out the window, for example? 
+
+### Questions
+* Is the player going to take anything from the rails/track as the perspective? 
+* It is still a little unclear to me what the game will look like, what exactly do you see? 
+* How exactly does the track choosing mechanic work? 
+* We talked about the fail-state last time, can you talk a little bit more about that?
+* So how does the fail-state work when there are sheep on the road?
+* Do you think you have enough things to do for six players? 
+
+## Sprint Review - Sprint 1 – 12:00– 26/04/2024 ⏱ 
+
+### General notes
+* Difficult to see the walls. 
+* Teleportation works well. 
+* Running belt is fun. 
+* Players had a lot of fun while playing. 
+
+### Comments
+* You can still easily walk off the train. 
+* Doorway is very difficult to get through, maybe that could be adjusted. 
+* Maybe nice to have a separate animation if you fell off the train. 
+* Repairables break down very quickly. 
+* I can't see my player very well because of my color. 
+* Maybe the map could be more abstract. For example, always show on the screen where a station and/or rail split is. 
+* Maybe it is indeed better to drop the sheep feature because the prototype already feels pretty complete. 
+* LAN and discovery is not a super high priority. 
+* In terms of sound effects, it would be cool if there were some simple sounds in the game. 
+* The camera was a bit disorienting, perhaps you could look at a more static solution. 
+* Player movement still feels a little awkward at times. 
+* Train fantasy could perhaps be more polished. (add sounds / vfx)
+* Maybe nice to have players be able to push each other a bit. 
+* It would be much nicer if the interact and use keybinds were separate. 
+
+### Questions
+* Players run slowly, maybe a sprint or dash would be helpful? 
+
+## Sprint Review - Sprint 3 – 12:00– 24/05/2024 🐏  
+
+### General notes
+* Can have infinite players join . 
+* Not clear that the oven needs to be turned on. 
+* The speed meter looks more like a point score.  
+* Map works as intended.  
+* It is quite difficult to read the labels on the packets.  
+* The tutorial sign is hard to read through the camera. 
+* The perspective of choosing the next split is different than on the map. 
+* The concept is well tested. 
+
+### Comments
+* Camera is very chaotic.  
+* Coal box location is irritating.  
+* Not enough feedback for filling coals at furnace. 
+* Still a little too cryptic for what to do next. 
+* Nice that sound effects were already added. 
+* UX did not give enough feedback (e.g. repairing the cabinets). 
+* Maybe it is not necessary that there were two input buttons. 
+* 2D art does not match the 3D art. 
+* Player speed was not nice, took very long. So gameplay is a bit slow. 
+* My character keeps snagging on the walls and other players.   
+
+### Questions
+* Can I also hit other people with the hammer?  
+* Why does the train break down all the time?  
+* What is the endgame/purpose of the game?  
+* I don't understand what breaks when the hammer icon hits a cabinet? 
